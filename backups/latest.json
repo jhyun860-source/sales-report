@@ -42134,6 +42134,76 @@
       "netProfit": "-180000",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410718,
+      "branchId": 6,
+      "date": "2026-11-28",
+      "posStartAmount": "123000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "0",
+      "cardTotal": "1201000",
+      "posEndAmount": "123000",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-11-30 12:11:12",
+      "createdAt": "2026-11-30 12:11:11",
+      "updatedAt": "2026-11-30 12:15:13",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "180000",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "0",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "180000",
+      "netProfit": "-180000",
+      "staffCount": 0,
+      "partTimeCount": 0
+    },
+    {
+      "id": 10410719,
+      "branchId": 6,
+      "date": "2026-11-27",
+      "posStartAmount": "123000",
+      "cash": "0",
+      "card": "176000",
+      "cashTotal": "0",
+      "cardTotal": "1201000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-11-30 12:15:13",
+      "createdAt": "2026-11-30 12:12:05",
+      "updatedAt": "2026-11-30 12:15:14",
+      "totalRevenue": "176000",
+      "commissionExpense": "29920",
+      "rentExpense": "180000",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "100000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "309920",
+      "netProfit": "-133920",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -54170,6 +54240,17 @@
       "notes": null,
       "createdAt": "2026-11-30 10:51:55",
       "updatedAt": "2026-11-30 10:51:55"
+    },
+    {
+      "id": 10380653,
+      "branchId": 6,
+      "date": "2026-11-27",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "176000",
+      "notes": null,
+      "createdAt": "2026-11-30 12:12:05",
+      "updatedAt": "2026-11-30 12:15:13"
     }
   ],
   "tableItems": [
@@ -127126,6 +127207,48 @@
       "createdAt": "2026-11-30 10:51:55",
       "updatedAt": "2026-11-30 10:51:55",
       "designatedStaff": null
+    },
+    {
+      "id": 16263316,
+      "tableReportId": 10380653,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "20000",
+      "paymentMethod": "card",
+      "memo": "음료(1), 칵테일 단품(1)",
+      "sortOrder": 0,
+      "createdAt": "2026-11-30 12:12:05",
+      "updatedAt": "2026-11-30 12:14:12",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263317,
+      "tableReportId": 10380653,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "56000",
+      "paymentMethod": "card",
+      "memo": "칵테일 단품(2), 글렌피딕12y잔술(1)",
+      "sortOrder": 1,
+      "createdAt": "2026-11-30 12:14:12",
+      "updatedAt": "2026-11-30 12:14:42",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263318,
+      "tableReportId": 10380653,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "100000",
+      "paymentMethod": "card",
+      "memo": "1시간 무제한(3), 테이블 연장30분(서브X)(3)",
+      "sortOrder": 2,
+      "createdAt": "2026-11-30 12:14:42",
+      "updatedAt": "2026-11-30 12:15:13",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -175656,6 +175779,22 @@
       "createdAt": "2026-11-30 10:51:55",
       "updatedAt": "2026-11-30 10:51:55",
       "wageExempt": 0
+    },
+    {
+      "id": 11311968,
+      "tableReportId": 10380653,
+      "staffName": "이로(임동아)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "19:00",
+      "workEnd": "00:00",
+      "sortOrder": 0,
+      "createdAt": "2026-11-30 12:12:05",
+      "updatedAt": "2026-11-30 12:12:05",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -177567,8 +177706,8 @@
       "id": 30048,
       "branchId": 2,
       "liquorItemId": 17,
-      "currentStock": "2.00",
-      "updatedAt": "2026-10-20 19:21:06"
+      "currentStock": "1.00",
+      "updatedAt": "2026-11-30 13:54:23"
     },
     {
       "id": 30050,
@@ -179058,8 +179197,8 @@
       "id": 30322,
       "branchId": 3,
       "liquorItemId": 17,
-      "currentStock": "2.00",
-      "updatedAt": "2026-11-04 10:19:15"
+      "currentStock": "1.00",
+      "updatedAt": "2026-11-30 13:24:16"
     },
     {
       "id": 30323,
@@ -179590,8 +179729,8 @@
       "id": 30417,
       "branchId": 1,
       "liquorItemId": 17,
-      "currentStock": "1.00",
-      "updatedAt": "2026-11-25 10:08:51"
+      "currentStock": "2.00",
+      "updatedAt": "2026-11-30 13:41:54"
     },
     {
       "id": 30418,
@@ -251127,6 +251266,48 @@
       "createdBy": 5,
       "createdAt": "2026-11-30 10:51:29",
       "updatedAt": "2026-11-30 10:51:29"
+    },
+    {
+      "id": 12873100,
+      "branchId": 3,
+      "liquorItemId": 17,
+      "date": "2026-11-28",
+      "type": "ADJUST",
+      "quantity": "-1.00",
+      "unitCost": "180000",
+      "totalCost": "180000",
+      "memo": "선릉으로 1병이동",
+      "createdBy": 3,
+      "createdAt": "2026-11-30 13:24:16",
+      "updatedAt": "2026-11-30 13:24:16"
+    },
+    {
+      "id": 12873101,
+      "branchId": 1,
+      "liquorItemId": 17,
+      "date": "2026-11-30",
+      "type": "ADJUST",
+      "quantity": "1.00",
+      "unitCost": "180000",
+      "totalCost": "180000",
+      "memo": "삼성 > 선릉 이동",
+      "createdBy": 6,
+      "createdAt": "2026-11-30 13:41:54",
+      "updatedAt": "2026-11-30 13:41:54"
+    },
+    {
+      "id": 12873102,
+      "branchId": 2,
+      "liquorItemId": 17,
+      "date": "2026-11-30",
+      "type": "ADJUST",
+      "quantity": "-1.00",
+      "unitCost": "180000",
+      "totalCost": "180000",
+      "memo": "대치 > 선릉 1병이동",
+      "createdBy": 6,
+      "createdAt": "2026-11-30 13:54:23",
+      "updatedAt": "2026-11-30 13:54:23"
     }
   ],
   "liquorHiddenItems": [
