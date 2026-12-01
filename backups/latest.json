@@ -178259,8 +178259,8 @@
       "id": 30006,
       "branchId": 2,
       "liquorItemId": 8,
-      "currentStock": "4.00",
-      "updatedAt": "2026-12-01 10:25:38"
+      "currentStock": "6.00",
+      "updatedAt": "2026-12-01 14:03:11"
     },
     {
       "id": 30007,
@@ -180338,8 +180338,8 @@
       "id": 30382,
       "branchId": 1,
       "liquorItemId": 8,
-      "currentStock": "9.00",
-      "updatedAt": "2026-11-26 09:39:15"
+      "currentStock": "7.00",
+      "updatedAt": "2026-12-01 13:35:16"
     },
     {
       "id": 30384,
@@ -252505,6 +252505,34 @@
       "createdBy": 2,
       "createdAt": "2026-12-01 10:25:38",
       "updatedAt": "2026-12-01 10:25:38"
+    },
+    {
+      "id": 12873129,
+      "branchId": 1,
+      "liquorItemId": 8,
+      "date": "2026-12-01",
+      "type": "ADJUST",
+      "quantity": "-2.00",
+      "unitCost": "140000",
+      "totalCost": "280000",
+      "memo": "선릉-> 대치로 2병이동",
+      "createdBy": 1,
+      "createdAt": "2026-12-01 13:35:16",
+      "updatedAt": "2026-12-01 13:35:16"
+    },
+    {
+      "id": 12873130,
+      "branchId": 2,
+      "liquorItemId": 8,
+      "date": "2026-12-01",
+      "type": "ADJUST",
+      "quantity": "2.00",
+      "unitCost": "140000",
+      "totalCost": "280000",
+      "memo": "선릉 > 대치 이동",
+      "createdBy": 6,
+      "createdAt": "2026-12-01 14:03:11",
+      "updatedAt": "2026-12-01 14:03:11"
     }
   ],
   "liquorHiddenItems": [
