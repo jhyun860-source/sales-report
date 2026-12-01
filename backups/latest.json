@@ -42239,6 +42239,41 @@
       "netProfit": "4551200",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410721,
+      "branchId": 1,
+      "date": "2026-11-30",
+      "posStartAmount": "9000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "8209000",
+      "cardTotal": "53205003",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-01 03:36:04",
+      "createdAt": "2026-12-01 03:36:03",
+      "updatedAt": "2026-12-01 03:36:04",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "280000",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "136363",
+      "managerWageExpense": "272727",
+      "partTimeWageExpense": "0",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "689090",
+      "netProfit": "-689090",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -54308,6 +54343,17 @@
       "notes": null,
       "createdAt": "2026-11-30 18:24:25",
       "updatedAt": "2026-11-30 18:36:27"
+    },
+    {
+      "id": 10380656,
+      "branchId": 1,
+      "date": "2026-11-30",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-01 03:36:03",
+      "updatedAt": "2026-12-01 03:36:03"
     }
   ],
   "tableItems": [
@@ -127572,6 +127618,20 @@
       "createdAt": "2026-11-30 18:26:34",
       "updatedAt": "2026-11-30 18:36:27",
       "designatedStaff": null
+    },
+    {
+      "id": 16263346,
+      "tableReportId": 10380656,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-01 03:36:03",
+      "updatedAt": "2026-12-01 03:36:03",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -176197,6 +176257,38 @@
       "sortOrder": 4,
       "createdAt": "2026-11-30 18:29:52",
       "updatedAt": "2026-11-30 18:36:56",
+      "wageExempt": 0
+    },
+    {
+      "id": 11311974,
+      "tableReportId": 10380656,
+      "staffName": "시현(이주현)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "manager",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-01 03:36:03",
+      "updatedAt": "2026-12-01 03:36:03",
+      "wageExempt": 0
+    },
+    {
+      "id": 11311975,
+      "tableReportId": 10380656,
+      "staffName": "리즈(김수빈)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "staff",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-01 03:36:03",
+      "updatedAt": "2026-12-01 03:36:03",
       "wageExempt": 0
     }
   ],
