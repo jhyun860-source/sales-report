@@ -42223,7 +42223,7 @@
       "submittedBy": null,
       "submittedAt": "2026-12-01 10:38:46",
       "createdAt": "2026-11-30 18:24:26",
-      "updatedAt": "2026-12-01 10:38:46",
+      "updatedAt": "2026-12-01 14:40:42",
       "totalRevenue": "6663000",
       "commissionExpense": "1132710",
       "rentExpense": "360000",
@@ -42231,12 +42231,12 @@
       "staffWageExpense": "136363",
       "managerWageExpense": "272727",
       "partTimeWageExpense": "460000",
-      "liquorCostExpense": "902500",
+      "liquorCostExpense": "1182500",
       "staffDrinkExpense": "145000",
       "salesIncentiveExpense": "0",
       "otherExpense": "40000",
-      "totalExpenses": "3449300",
-      "netProfit": "3213700",
+      "totalExpenses": "3729300",
+      "netProfit": "2933700",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -42307,6 +42307,41 @@
       "otherExpense": "24000",
       "totalExpenses": "1008671",
       "netProfit": "170329",
+      "staffCount": 0,
+      "partTimeCount": 0
+    },
+    {
+      "id": 10410723,
+      "branchId": 6,
+      "date": "2026-11-30",
+      "posStartAmount": "123000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "0",
+      "cardTotal": "1201000",
+      "posEndAmount": "123000",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-01 14:43:12",
+      "createdAt": "2026-12-01 14:42:42",
+      "updatedAt": "2026-12-01 14:43:12",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "180000",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "95000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "275000",
+      "netProfit": "-275000",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -54400,6 +54435,17 @@
       "notes": null,
       "createdAt": "2026-12-01 10:01:42",
       "updatedAt": "2026-12-01 10:06:14"
+    },
+    {
+      "id": 10380658,
+      "branchId": 6,
+      "date": "2026-11-30",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-01 14:42:55",
+      "updatedAt": "2026-12-01 14:42:55"
     }
   ],
   "tableItems": [
@@ -127874,6 +127920,20 @@
       "createdAt": "2026-12-01 10:05:55",
       "updatedAt": "2026-12-01 10:06:14",
       "designatedStaff": null
+    },
+    {
+      "id": 16263361,
+      "tableReportId": 10380658,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-01 14:42:55",
+      "updatedAt": "2026-12-01 14:42:55",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -176628,6 +176688,22 @@
       "createdAt": "2026-12-01 10:03:41",
       "updatedAt": "2026-12-01 10:04:55",
       "wageExempt": 0
+    },
+    {
+      "id": 11311983,
+      "tableReportId": 10380658,
+      "staffName": "이로(임동아)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "19:15",
+      "workEnd": "00:00",
+      "sortOrder": 0,
+      "createdAt": "2026-12-01 14:42:55",
+      "updatedAt": "2026-12-01 14:43:12",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -178259,8 +178335,8 @@
       "id": 30006,
       "branchId": 2,
       "liquorItemId": 8,
-      "currentStock": "6.00",
-      "updatedAt": "2026-12-01 14:03:11"
+      "currentStock": "4.00",
+      "updatedAt": "2026-12-01 14:40:42"
     },
     {
       "id": 30007,
@@ -252456,13 +252532,13 @@
       "liquorItemId": 8,
       "date": "2026-11-30",
       "type": "OUT",
-      "quantity": "-2.00",
+      "quantity": "-4.00",
       "unitCost": "140000",
-      "totalCost": "280000",
+      "totalCost": "560000",
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-01 10:25:38",
-      "updatedAt": "2026-12-01 10:25:38"
+      "updatedAt": "2026-12-01 14:40:42"
     },
     {
       "id": 12873126,
