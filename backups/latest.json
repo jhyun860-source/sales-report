@@ -42363,7 +42363,7 @@
       "submittedBy": null,
       "submittedAt": "2026-12-02 11:41:21",
       "createdAt": "2026-12-01 18:48:55",
-      "updatedAt": "2026-12-02 11:41:21",
+      "updatedAt": "2026-12-02 15:08:08",
       "totalRevenue": "6361000",
       "commissionExpense": "1081370",
       "rentExpense": "333333",
@@ -42371,12 +42371,12 @@
       "staffWageExpense": "136363",
       "managerWageExpense": "272727",
       "partTimeWageExpense": "540000",
-      "liquorCostExpense": "1179400",
+      "liquorCostExpense": "1199400",
       "staffDrinkExpense": "141000",
       "salesIncentiveExpense": "0",
       "otherExpense": "37037",
-      "totalExpenses": "3721230",
-      "netProfit": "2639770",
+      "totalExpenses": "3741230",
+      "netProfit": "2619770",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -42536,22 +42536,22 @@
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-02 11:46:41",
+      "submittedAt": "2026-12-02 15:53:47",
       "createdAt": "2026-12-02 11:46:41",
-      "updatedAt": "2026-12-02 11:46:41",
+      "updatedAt": "2026-12-02 15:53:47",
       "totalRevenue": "0",
       "commissionExpense": "0",
       "rentExpense": "166667",
       "managementFeeExpense": "0",
       "staffWageExpense": "0",
       "managerWageExpense": "204545",
-      "partTimeWageExpense": "800000",
+      "partTimeWageExpense": "313333",
       "liquorCostExpense": "0",
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "1171212",
-      "netProfit": "-1171212",
+      "totalExpenses": "684545",
+      "netProfit": "-684545",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -177702,11 +177702,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "00:30",
       "sortOrder": 1,
       "createdAt": "2026-12-02 11:46:41",
-      "updatedAt": "2026-12-02 11:46:41",
+      "updatedAt": "2026-12-02 15:53:29",
       "wageExempt": 0
     },
     {
@@ -177718,11 +177718,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "19:30",
+      "workEnd": "23:30",
       "sortOrder": 2,
       "createdAt": "2026-12-02 11:46:41",
-      "updatedAt": "2026-12-02 11:46:41",
+      "updatedAt": "2026-12-02 15:53:29",
       "wageExempt": 0
     },
     {
@@ -177734,11 +177734,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "23:00",
       "sortOrder": 3,
       "createdAt": "2026-12-02 11:46:41",
-      "updatedAt": "2026-12-02 11:46:41",
+      "updatedAt": "2026-12-02 15:53:29",
       "wageExempt": 0
     },
     {
@@ -177750,11 +177750,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
+      "workStart": "21:00",
       "workEnd": null,
       "sortOrder": 4,
       "createdAt": "2026-12-02 11:46:41",
-      "updatedAt": "2026-12-02 11:46:41",
+      "updatedAt": "2026-12-02 15:53:29",
       "wageExempt": 0
     },
     {
@@ -177766,11 +177766,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "00:10",
       "sortOrder": 5,
       "createdAt": "2026-12-02 11:46:41",
-      "updatedAt": "2026-12-02 11:46:41",
+      "updatedAt": "2026-12-02 15:53:46",
       "wageExempt": 0
     }
   ],
@@ -179788,8 +179788,8 @@
       "id": 30070,
       "branchId": 2,
       "liquorItemId": 30,
-      "currentStock": "4.00",
-      "updatedAt": "2026-11-25 20:06:30"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-02 15:08:08"
     },
     {
       "id": 30071,
@@ -254068,7 +254068,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873161,
@@ -254082,7 +254082,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873162,
@@ -254096,7 +254096,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873163,
@@ -254110,7 +254110,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873164,
@@ -254124,7 +254124,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873165,
@@ -254138,7 +254138,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873166,
@@ -254152,7 +254152,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873167,
@@ -254166,7 +254166,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-02 10:50:56",
-      "updatedAt": "2026-12-02 10:50:56"
+      "updatedAt": "2026-12-02 15:08:10"
     },
     {
       "id": 12873168,
@@ -254237,6 +254237,20 @@
       "createdBy": 2,
       "createdAt": "2026-12-01 10:25:38",
       "updatedAt": "2026-12-02 11:00:50"
+    },
+    {
+      "id": 12873173,
+      "branchId": 2,
+      "liquorItemId": 30,
+      "date": "2026-12-01",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 2,
+      "createdAt": "2026-12-02 10:50:56",
+      "updatedAt": "2026-12-02 15:08:08"
     }
   ],
   "liquorHiddenItems": [
