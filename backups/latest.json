@@ -42561,32 +42561,32 @@
       "date": "2026-12-02",
       "posStartAmount": "100000",
       "cash": "0",
-      "card": "2328000",
+      "card": "3098000",
       "cashTotal": "0",
-      "cardTotal": "8689000",
-      "posEndAmount": "0",
-      "cashDeposit": "0",
+      "cardTotal": "9459000",
+      "posEndAmount": "180000",
+      "cashDeposit": "80000",
       "paymentChangeNote": null,
       "paymentChangeDate": null,
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-02 19:08:17",
+      "submittedAt": "2026-12-02 21:07:15",
       "createdAt": "2026-12-02 19:07:23",
-      "updatedAt": "2026-12-02 19:08:17",
-      "totalRevenue": "2328000",
-      "commissionExpense": "395760",
+      "updatedAt": "2026-12-02 21:07:15",
+      "totalRevenue": "3098000",
+      "commissionExpense": "526660",
       "rentExpense": "333333",
       "managementFeeExpense": "0",
       "staffWageExpense": "136363",
       "managerWageExpense": "272727",
-      "partTimeWageExpense": "480000",
-      "liquorCostExpense": "0",
+      "partTimeWageExpense": "290000",
+      "liquorCostExpense": "654000",
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "37037",
-      "totalExpenses": "1655220",
-      "netProfit": "672780",
+      "totalExpenses": "2250120",
+      "netProfit": "847880",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -54764,10 +54764,10 @@
       "date": "2026-12-02",
       "teamCount": 0,
       "cashAmount": "0",
-      "cardAmount": "2328000",
+      "cardAmount": "3098000",
       "notes": null,
       "createdAt": "2026-12-02 19:07:23",
-      "updatedAt": "2026-12-02 19:08:00"
+      "updatedAt": "2026-12-02 20:23:17"
     }
   ],
   "tableItems": [
@@ -128739,12 +128739,12 @@
       "tableNumber": "",
       "guestType": "walking",
       "guestName": null,
-      "amount": "0",
+      "amount": "770000",
       "paymentMethod": "card",
-      "memo": null,
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">모엣 샹동 로제 임페리얼 (Moet &amp; Chandon Rose)(2)</mark>, 외부(1)",
       "sortOrder": 2,
       "createdAt": "2026-12-02 19:07:23",
-      "updatedAt": "2026-12-02 19:07:23",
+      "updatedAt": "2026-12-02 20:23:17",
       "designatedStaff": null
     }
   ],
@@ -177942,11 +177942,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "staff",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "02:30",
       "sortOrder": 1,
       "createdAt": "2026-12-02 19:08:16",
-      "updatedAt": "2026-12-02 19:08:16",
+      "updatedAt": "2026-12-02 21:07:09",
       "wageExempt": 0
     },
     {
@@ -177958,11 +177958,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "02:30",
       "sortOrder": 2,
       "createdAt": "2026-12-02 19:08:16",
-      "updatedAt": "2026-12-02 19:08:16",
+      "updatedAt": "2026-12-02 21:07:09",
       "wageExempt": 0
     },
     {
@@ -177974,11 +177974,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "00:00",
       "sortOrder": 3,
       "createdAt": "2026-12-02 19:08:16",
-      "updatedAt": "2026-12-02 19:08:16",
+      "updatedAt": "2026-12-02 21:07:09",
       "wageExempt": 0
     },
     {
@@ -177990,11 +177990,11 @@
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
-      "workStart": null,
-      "workEnd": null,
+      "workStart": "20:00",
+      "workEnd": "00:00",
       "sortOrder": 4,
       "createdAt": "2026-12-02 19:08:16",
-      "updatedAt": "2026-12-02 19:08:16",
+      "updatedAt": "2026-12-02 21:07:09",
       "wageExempt": 0
     }
   ],
@@ -179732,8 +179732,8 @@
       "id": 30021,
       "branchId": 2,
       "liquorItemId": 79,
-      "currentStock": "2.00",
-      "updatedAt": "2026-10-09 10:25:32"
+      "currentStock": "1.00",
+      "updatedAt": "2026-12-02 20:36:50"
     },
     {
       "id": 30022,
@@ -179795,8 +179795,8 @@
       "id": 30031,
       "branchId": 2,
       "liquorItemId": 25,
-      "currentStock": "1.00",
-      "updatedAt": "2026-06-09 12:01:13"
+      "currentStock": "0.00",
+      "updatedAt": "2026-12-02 20:36:50"
     },
     {
       "id": 30032,
@@ -179837,8 +179837,8 @@
       "id": 30037,
       "branchId": 2,
       "liquorItemId": 39,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-02 10:52:48"
+      "currentStock": "0.00",
+      "updatedAt": "2026-12-02 20:36:50"
     },
     {
       "id": 30038,
@@ -254531,6 +254531,48 @@
       "createdBy": 4,
       "createdAt": "2026-12-02 16:53:20",
       "updatedAt": "2026-12-02 16:53:20"
+    },
+    {
+      "id": 12873178,
+      "branchId": 2,
+      "liquorItemId": 39,
+      "date": "2026-12-02",
+      "type": "OUT",
+      "quantity": "-2.00",
+      "unitCost": "92000",
+      "totalCost": "184000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-02 20:36:50",
+      "updatedAt": "2026-12-02 20:36:50"
+    },
+    {
+      "id": 12873179,
+      "branchId": 2,
+      "liquorItemId": 25,
+      "date": "2026-12-02",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "450000",
+      "totalCost": "450000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-02 20:36:50",
+      "updatedAt": "2026-12-02 20:36:50"
+    },
+    {
+      "id": 12873180,
+      "branchId": 2,
+      "liquorItemId": 79,
+      "date": "2026-12-02",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-02 20:36:50",
+      "updatedAt": "2026-12-02 20:36:50"
     }
   ],
   "liquorHiddenItems": [
