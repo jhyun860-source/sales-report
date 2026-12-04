@@ -42853,9 +42853,9 @@
       "date": "2026-12-04",
       "posStartAmount": "60000",
       "cash": "0",
-      "card": "1261000",
+      "card": "1651000",
       "cashTotal": "920000",
-      "cardTotal": "4826000",
+      "cardTotal": "5216000",
       "posEndAmount": "60000",
       "cashDeposit": "0",
       "paymentChangeNote": null,
@@ -42863,11 +42863,11 @@
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-04 16:05:56",
+      "submittedAt": "2026-12-04 16:17:34",
       "createdAt": "2026-12-04 09:48:57",
-      "updatedAt": "2026-12-04 16:05:56",
-      "totalRevenue": "1261000",
-      "commissionExpense": "214370",
+      "updatedAt": "2026-12-04 16:17:35",
+      "totalRevenue": "1651000",
+      "commissionExpense": "280670",
       "rentExpense": "166667",
       "managementFeeExpense": "0",
       "staffWageExpense": "0",
@@ -42877,8 +42877,8 @@
       "staffDrinkExpense": "5000",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "760582",
-      "netProfit": "500418",
+      "totalExpenses": "826882",
+      "netProfit": "824118",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -55214,10 +55214,10 @@
       "date": "2026-12-04",
       "teamCount": 0,
       "cashAmount": "0",
-      "cardAmount": "1261000",
+      "cardAmount": "1651000",
       "notes": null,
       "createdAt": "2026-12-04 10:46:25",
-      "updatedAt": "2026-12-04 14:48:46"
+      "updatedAt": "2026-12-04 16:17:34"
     },
     {
       "id": 10380674,
@@ -129862,6 +129862,20 @@
       "createdAt": "2026-12-04 14:56:25",
       "updatedAt": "2026-12-04 14:57:41",
       "designatedStaff": null
+    },
+    {
+      "id": 16263447,
+      "tableReportId": 10380673,
+      "tableNumber": "",
+      "guestType": "named",
+      "guestName": "교찬",
+      "amount": "390000",
+      "paymentMethod": "card",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">글렌리벳 12y (700ml) / [Glenlivet 12 Year](1)</mark>",
+      "sortOrder": 5,
+      "createdAt": "2026-12-04 16:17:34",
+      "updatedAt": "2026-12-04 16:17:34",
+      "designatedStaff": "[\"보라(김보라)\"]"
     }
   ],
   "staffIncentives": [
