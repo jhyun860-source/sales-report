@@ -86,7 +86,8 @@ export function registerRestoreRoutes(app: Express) {
     try {
       conn = await getConn();
       const [rows]: any = await conn.query(
-        `SELECT s.staffName, SUM(s.glassCount) AS glass, SUM(s.bottleCount) AS bottle, SUM(s.beerBottleCount) AS beer, COUNT(*) AS days
+        `SELECT s.staffName, SUM(s.glassCount) AS glass, SUM(s.bottleCount) AS bottle, SUM(s.beerBottleCount) AS beer,
+                SUM(CAST(NULLIF(s.salesIncentive, '') AS DECIMAL(15,0))) AS sales, COUNT(*) AS days
          FROM staffIncentives s JOIN tableReports r ON r.id = s.tableReportId
          WHERE r.branchId = ? AND r.date LIKE ? GROUP BY s.staffName`,
         [branchId, prefix]
@@ -102,7 +103,7 @@ export function registerRestoreRoutes(app: Express) {
         branchId, year, month,
         matches: matched.map((r: any) => ({
           staffName: r.staffName, glassCount: Number(r.glass || 0), bottleCount: Number(r.bottle || 0),
-          beerBottleCount: Number(r.beer || 0), days: Number(r.days || 0),
+          beerBottleCount: Number(r.beer || 0), salesIncentive: Number(r.sales || 0), days: Number(r.days || 0),
         })),
       });
     } catch (e: any) {
