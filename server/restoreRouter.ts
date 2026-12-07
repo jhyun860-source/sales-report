@@ -385,6 +385,40 @@ export function registerRestoreRoutes(app: Express) {
         return res.json({ mode, applied: !dryrun, plan });
       }
 
+      if (mode === "setstaffdrinks") {
+        // 직원 인센(잔/맥주) 개수를 지정한 값으로 맞춤. 기본은 미리보기(dryrun=1).
+        // 사용: &rows=11311970:6:1,11311972:3,11311971:2&dryrun=1  (형식 id:잔수[:맥주수], 실제 적용은 dryrun=0)
+        // 병 개수는 건드리지 않음. 실행 후: 해당 날짜 테이블기록 화면에서 [저장]을 눌러 정산 재계산할 것
+        const rowsParam = String(req.query.rows || "");
+        const dryrun = String(req.query.dryrun ?? "1") !== "0";
+        const targets = rowsParam.split(",").map((t) => t.trim()).filter(Boolean).map((t) => {
+          const [id, glass, beer] = t.split(":");
+          return { id: Number(id), glass: Number(glass), beer: beer === undefined || beer === "" ? null : Number(beer) };
+        });
+        if (!targets.length || targets.some((t) => !t.id || Number.isNaN(t.glass) || (t.beer !== null && Number.isNaN(t.beer)))) {
+          return res.status(400).json({ error: "rows 필요. 형식: id:잔수[:맥주수],id:잔수 ..." });
+        }
+        const plan: any[] = [];
+        for (const t of targets) {
+          const [found]: any = await conn.query(
+            `SELECT s.id, s.staffName, s.glassCount, s.bottleCount, s.beerBottleCount, r.branchId, r.date
+             FROM staffIncentives s JOIN tableReports r ON r.id = s.tableReportId WHERE s.id = ? LIMIT 1`,
+            [t.id]
+          );
+          const cur = found[0];
+          if (!cur) { plan.push({ id: t.id, result: "기록 없음" }); continue; }
+          const newBeer = t.beer === null ? Number(cur.beerBottleCount) : t.beer;
+          plan.push({
+            id: t.id, 지점: cur.branchId, 날짜: cur.date, 이름: cur.staffName,
+            잔: `${cur.glassCount} → ${t.glass}`, 병: `${cur.bottleCount} (그대로)`, 맥주: `${cur.beerBottleCount} → ${newBeer}`,
+          });
+          if (!dryrun) {
+            await conn.query(`UPDATE staffIncentives SET glassCount = ?, beerBottleCount = ? WHERE id = ?`, [t.glass, newBeer, t.id]);
+          }
+        }
+        return res.json({ mode, applied: !dryrun, plan });
+      }
+
       if (mode === "fixposchain") {
         // 시제(시작금/마감금) 이어붙이기 보정. from 날짜 "다음 날"부터 연쇄 재계산.
         // apply=1 이 없으면 미리보기만 하고 DB는 바꾸지 않는다.
