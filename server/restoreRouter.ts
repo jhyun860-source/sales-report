@@ -7,6 +7,7 @@
 import type { Express } from "express";
 import fs from "node:fs";
 import path from "node:path";
+import { timingSafeEqual } from "node:crypto";
 import mysql from "mysql2/promise";
 import { runDailyBackup, getBackupStatus } from "./backup-scheduler";
 import { cascadeUpdatePosAmounts } from "./db";
@@ -61,6 +62,53 @@ export function registerRestoreRoutes(app: Express) {
       return res.json({ ...st, stale: st.hoursSinceSuccess === null || st.hoursSinceSuccess > 4 });
     } catch (e: any) {
       return res.json({ lastAttemptAt: null, lastSuccessAt: null, lastError: (e?.message || String(e)).slice(0, 200), hoursSinceSuccess: null, stale: true });
+    }
+  });
+
+  // [정산표 앱 연동] 직원 1명의 월 인센 개수 합계(읽기 전용). 헤더 x-sync-key가 환경변수 INCENTIVE_SYNC_KEY와 같아야 함.
+  // 사용: GET /api/incentive-sync?branchId=2&year=2026&month=11&names=도정민,수정
+  app.get("/api/incentive-sync", async (req, res) => {
+    res.setHeader("Cache-Control", "no-store");
+    const secret = process.env.INCENTIVE_SYNC_KEY || "";
+    if (secret.length < 16) return res.status(503).json({ error: "연동 키가 설정되지 않았습니다." });
+    const given = String(req.headers["x-sync-key"] || "");
+    const a = Buffer.from(given), b = Buffer.from(secret);
+    if (a.length !== b.length || !timingSafeEqual(a, b)) return res.status(403).json({ error: "invalid key" });
+    const branchId = Number(req.query.branchId);
+    const year = Number(req.query.year);
+    const month = Number(req.query.month);
+    const names = String(req.query.names || "").split(",").map((s) => s.trim()).filter(Boolean);
+    if (!Number.isInteger(branchId) || !Number.isInteger(year) || !Number.isInteger(month) || month < 1 || month > 12 || !names.length) {
+      return res.status(400).json({ error: "branchId, year, month, names 필요" });
+    }
+    const prefix = `${year}-${String(month).padStart(2, "0")}-%`;
+    let conn: mysql.Connection | null = null;
+    try {
+      conn = await getConn();
+      const [rows]: any = await conn.query(
+        `SELECT s.staffName, SUM(s.glassCount) AS glass, SUM(s.bottleCount) AS bottle, SUM(s.beerBottleCount) AS beer, COUNT(*) AS days
+         FROM staffIncentives s JOIN tableReports r ON r.id = s.tableReportId
+         WHERE r.branchId = ? AND r.date LIKE ? GROUP BY s.staffName`,
+        [branchId, prefix]
+      );
+      // staffName 형식: 가명(본명). 본명 또는 가명이 받은 이름과 정확히 같은 줄만 선택
+      const matched = rows.filter((r: any) => {
+        const m = String(r.staffName).match(/^(.*?)\((.*)\)$/);
+        const alias = m ? m[1].trim() : String(r.staffName).trim();
+        const real = m ? m[2].trim() : "";
+        return names.includes(alias) || (real !== "" && names.includes(real));
+      });
+      return res.json({
+        branchId, year, month,
+        matches: matched.map((r: any) => ({
+          staffName: r.staffName, glassCount: Number(r.glass || 0), bottleCount: Number(r.bottle || 0),
+          beerBottleCount: Number(r.beer || 0), days: Number(r.days || 0),
+        })),
+      });
+    } catch (e: any) {
+      return res.status(500).json({ error: "조회 실패" });
+    } finally {
+      if (conn) await conn.end().catch(() => {});
     }
   });
 
