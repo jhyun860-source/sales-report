@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { eq, and } from 'drizzle-orm';
+import { eq, and, ne, sql } from 'drizzle-orm';
 import { router, publicProcedure } from './_core/trpc';
 import { getDb, getStoreAccountById } from './db';
 import { branchStaff } from '../drizzle/schema';
@@ -118,9 +118,27 @@ export const staffAdminRouter = router({
       const wagePatch = wageAdmin && input.personalWage !== undefined
         ? { personalWage: String(input.personalWage) }
         : {};
+      const [before] = await db.select().from(branchStaff)
+        .where(and(eq(branchStaff.id, input.id), eq(branchStaff.branchId, effectiveBranchId))).limit(1);
       await db.update(branchStaff)
         .set({ realName: input.realName, alias: input.alias, staffType: input.staffType, ...wagePatch })
         .where(and(eq(branchStaff.id, input.id), eq(branchStaff.branchId, effectiveBranchId)));
+      // 이름(가명/실명)을 고치면 같은 사람의 과거 기록(인센·출근 체크/표시)에 저장된 이름도 함께 바꾼다.
+      // 같은 이름의 다른 직원이 이미 있으면 기록이 섞이므로 바꾸지 않는다.
+      if (before) {
+        const oldName = `${before.alias}(${before.realName})`;
+        const newName = `${input.alias}(${input.realName})`;
+        if (oldName !== newName) {
+          const [clash] = await db.select({ id: branchStaff.id }).from(branchStaff)
+            .where(and(eq(branchStaff.branchId, effectiveBranchId), eq(branchStaff.alias, input.alias), eq(branchStaff.realName, input.realName), ne(branchStaff.id, input.id))).limit(1);
+          if (!clash) {
+            await db.execute(sql`UPDATE staffIncentives s JOIN tableReports r ON r.id = s.tableReportId SET s.staffName = ${newName} WHERE r.branchId = ${effectiveBranchId} AND s.staffName = ${oldName}`);
+            // 출근부를 한 번도 열지 않아 표가 없으면 건너뜀
+            try { await db.execute(sql`UPDATE IGNORE attendanceChecks SET staffName = ${newName} WHERE branchId = ${effectiveBranchId} AND staffName = ${oldName}`); } catch { /* 표 없음 */ }
+            try { await db.execute(sql`UPDATE IGNORE attendanceMarks SET staffName = ${newName} WHERE branchId = ${effectiveBranchId} AND staffName = ${oldName}`); } catch { /* 표 없음 */ }
+          }
+        }
+      }
       return { ok: true };
     }),
 

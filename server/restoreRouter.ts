@@ -434,6 +434,49 @@ export function registerRestoreRoutes(app: Express) {
         return res.json({ mode, applied: !dryrun, plan });
       }
 
+      if (mode === "renamestaffrecords") {
+        // 이미 저장된 기록의 직원 이름을 한꺼번에 바꿈. 기본은 미리보기(dryrun=1).
+        // 사용: &branchId=1&from=시현(이주현)&to=시현(이시현)&dryrun=1  (실제 적용은 dryrun=0)
+        const branchId = Number(req.query.branchId);
+        const from = String(req.query.from || "");
+        const to = String(req.query.to || "");
+        const dryrun = String(req.query.dryrun ?? "1") !== "0";
+        if (!Number.isInteger(branchId) || !from || !to || from === to) {
+          return res.status(400).json({ error: "branchId, from, to 필요 (from과 to는 달라야 함)" });
+        }
+        const [cnt]: any = await conn.query(
+          `SELECT COUNT(*) AS n, MIN(r.date) AS firstDate, MAX(r.date) AS lastDate FROM staffIncentives s JOIN tableReports r ON r.id = s.tableReportId WHERE r.branchId = ? AND s.staffName = ?`,
+          [branchId, from]
+        );
+        const [already]: any = await conn.query(
+          `SELECT COUNT(*) AS n FROM staffIncentives s JOIN tableReports r ON r.id = s.tableReportId WHERE r.branchId = ? AND s.staffName = ?`,
+          [branchId, to]
+        );
+        // 같은 날 같은 보고서에 두 이름이 모두 있으면 합쳐질 수 있으므로 알려줌
+        const [dups]: any = await conn.query(
+          `SELECT COUNT(*) AS n FROM staffIncentives a JOIN staffIncentives b ON a.tableReportId = b.tableReportId AND a.staffName = ? AND b.staffName = ? JOIN tableReports r ON r.id = a.tableReportId WHERE r.branchId = ?`,
+          [from, to, branchId]
+        );
+        const result: any = { mode, applied: false, branchId, from, to, 바뀔인센기록: Number(cnt[0].n), 기간: `${cnt[0].firstDate ?? "-"} ~ ${cnt[0].lastDate ?? "-"}`, 이미_to이름으로_저장된기록: Number(already[0].n), 같은보고서에_두이름_함께: Number(dups[0].n) };
+        const checkTables = ["attendanceChecks", "attendanceMarks"];
+        for (const t of checkTables) {
+          try {
+            const [c]: any = await conn.query(`SELECT COUNT(*) AS n FROM ${t} WHERE branchId = ? AND staffName = ?`, [branchId, from]);
+            result[`바뀔_${t}`] = Number(c[0].n);
+          } catch { result[`바뀔_${t}`] = "표 없음"; }
+        }
+        if (!dryrun && Number(dups[0].n) === 0) {
+          await conn.query(`UPDATE staffIncentives s JOIN tableReports r ON r.id = s.tableReportId SET s.staffName = ? WHERE r.branchId = ? AND s.staffName = ?`, [to, branchId, from]);
+          for (const t of checkTables) {
+            try { await conn.query(`UPDATE IGNORE ${t} SET staffName = ? WHERE branchId = ? AND staffName = ?`, [to, branchId, from]); } catch { /* 표 없음 */ }
+          }
+          result.applied = true;
+        } else if (!dryrun) {
+          result.중단 = "같은 보고서에 두 이름이 함께 있어 적용하지 않았습니다.";
+        }
+        return res.json(result);
+      }
+
       if (mode === "setstaffdrinks") {
         // 직원 인센(잔/맥주) 개수를 지정한 값으로 맞춤. 기본은 미리보기(dryrun=1).
         // 사용: &rows=11311970:6:1,11311972:3,11311971:2&dryrun=1  (형식 id:잔수[:맥주수], 실제 적용은 dryrun=0)
