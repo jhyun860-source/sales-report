@@ -44211,6 +44211,41 @@
       "netProfit": "-286667",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410777,
+      "branchId": 2,
+      "date": "2026-12-11",
+      "posStartAmount": "150000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "0",
+      "cardTotal": "19852000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-11 11:23:57",
+      "createdAt": "2026-12-11 11:23:56",
+      "updatedAt": "2026-12-11 11:23:58",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "333333",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "136363",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "320000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "5000",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "37037",
+      "totalExpenses": "831733",
+      "netProfit": "-831733",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -56874,6 +56909,17 @@
       "notes": null,
       "createdAt": "2026-12-11 10:58:59",
       "updatedAt": "2026-12-11 10:58:59"
+    },
+    {
+      "id": 10380710,
+      "branchId": 2,
+      "date": "2026-12-11",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-11 11:23:54",
+      "updatedAt": "2026-12-11 11:23:54"
     }
   ],
   "tableItems": [
@@ -133162,6 +133208,20 @@
       "createdAt": "2026-12-11 10:58:59",
       "updatedAt": "2026-12-11 10:58:59",
       "designatedStaff": null
+    },
+    {
+      "id": 16263569,
+      "tableReportId": 10380710,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-11 11:23:54",
+      "updatedAt": "2026-12-11 11:23:54",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -143872,7 +143932,7 @@
     {
       "id": 5880006,
       "tableReportId": 5670002,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -143882,7 +143942,7 @@
       "workEnd": null,
       "sortOrder": 1,
       "createdAt": "2026-06-04 09:31:14",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -144256,7 +144316,7 @@
     {
       "id": 5970001,
       "tableReportId": 5400001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -144266,13 +144326,13 @@
       "workEnd": null,
       "sortOrder": 3,
       "createdAt": "2026-06-04 14:08:57",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
       "id": 5970002,
       "tableReportId": 5670001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -144282,7 +144342,7 @@
       "workEnd": null,
       "sortOrder": 4,
       "createdAt": "2026-06-04 14:09:14",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -144304,7 +144364,7 @@
     {
       "id": 5970004,
       "tableReportId": 5730001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -144314,7 +144374,7 @@
       "workEnd": null,
       "sortOrder": 1,
       "createdAt": "2026-06-04 14:09:56",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -144992,7 +145052,7 @@
     {
       "id": 6450001,
       "tableReportId": 6120001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -145002,7 +145062,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-08 13:42:42",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -145312,7 +145372,7 @@
     {
       "id": 6660001,
       "tableReportId": 6300001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -145322,7 +145382,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-10 09:40:39",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -145600,7 +145660,7 @@
     {
       "id": 6840001,
       "tableReportId": 6480001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -145610,7 +145670,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-10 17:43:57",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -145808,7 +145868,7 @@
     {
       "id": 6930001,
       "tableReportId": 6540001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -145818,7 +145878,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-11 10:27:50",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -146176,7 +146236,7 @@
     {
       "id": 7080001,
       "tableReportId": 6720001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -146186,7 +146246,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-13 09:53:55",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -146288,7 +146348,7 @@
     {
       "id": 7170001,
       "tableReportId": 6780001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -146298,7 +146358,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-15 10:01:58",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -146368,7 +146428,7 @@
     {
       "id": 7230001,
       "tableReportId": 6840001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -146378,7 +146438,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-15 15:07:11",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -146864,7 +146924,7 @@
     {
       "id": 7560001,
       "tableReportId": 7110001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -146874,7 +146934,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-17 10:41:27",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -147072,7 +147132,7 @@
     {
       "id": 7710001,
       "tableReportId": 7200001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -147082,7 +147142,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-17 17:51:54",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -147392,7 +147452,7 @@
     {
       "id": 7890001,
       "tableReportId": 7290001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -147402,7 +147462,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-18 16:47:20",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -147712,7 +147772,7 @@
     {
       "id": 8040001,
       "tableReportId": 7500001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -147722,7 +147782,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-20 10:13:04",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -148064,7 +148124,7 @@
     {
       "id": 8370001,
       "tableReportId": 7680001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -148074,7 +148134,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-23 09:59:57",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -148224,7 +148284,7 @@
     {
       "id": 8520001,
       "tableReportId": 7800001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -148234,7 +148294,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-23 16:00:07",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -148672,7 +148732,7 @@
     {
       "id": 8760001,
       "tableReportId": 8040001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -148682,7 +148742,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-25 09:38:52",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -148848,7 +148908,7 @@
     {
       "id": 8850001,
       "tableReportId": 8130001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -148858,7 +148918,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-25 16:07:26",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -149040,7 +149100,7 @@
     {
       "id": 9060001,
       "tableReportId": 8220001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -149050,7 +149110,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-26 10:12:06",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -149440,7 +149500,7 @@
     {
       "id": 9420001,
       "tableReportId": 5880001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -149450,7 +149510,7 @@
       "workEnd": null,
       "sortOrder": 4,
       "createdAt": "2026-06-29 15:10:18",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -149584,7 +149644,7 @@
     {
       "id": 9570001,
       "tableReportId": 8670001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -149594,7 +149654,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-06-30 09:51:47",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -149856,7 +149916,7 @@
     {
       "id": 9780001,
       "tableReportId": 8820001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -149866,7 +149926,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-01 09:54:00",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -150176,7 +150236,7 @@
     {
       "id": 9960001,
       "tableReportId": 9030001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -150186,7 +150246,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-02 10:12:42",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -151216,7 +151276,7 @@
     {
       "id": 10620001,
       "tableReportId": 9840001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -151226,7 +151286,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-07 16:27:03",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -152160,7 +152220,7 @@
     {
       "id": 11160001,
       "tableReportId": 9000001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -152170,7 +152230,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-10 10:54:53",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -152304,7 +152364,7 @@
     {
       "id": 11310001,
       "tableReportId": 10200001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -152314,7 +152374,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-11 05:40:10",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -153440,7 +153500,7 @@
     {
       "id": 11310075,
       "tableReportId": 10380026,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -153450,7 +153510,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-16 16:02:48",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -153472,7 +153532,7 @@
     {
       "id": 11310077,
       "tableReportId": 10380027,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -153482,7 +153542,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-16 16:05:21",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -153536,7 +153596,7 @@
     {
       "id": 11310081,
       "tableReportId": 10380028,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -153546,7 +153606,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-16 16:10:46",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -153664,7 +153724,7 @@
     {
       "id": 11310089,
       "tableReportId": 10380029,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -153674,7 +153734,7 @@
       "workEnd": null,
       "sortOrder": 3,
       "createdAt": "2026-07-16 16:24:27",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -153792,7 +153852,7 @@
     {
       "id": 11310098,
       "tableReportId": 10380001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -153802,7 +153862,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-18 04:57:23",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -154176,7 +154236,7 @@
     {
       "id": 11310123,
       "tableReportId": 10380050,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -154186,7 +154246,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-21 10:25:05",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -154736,7 +154796,7 @@
     {
       "id": 11310160,
       "tableReportId": 10380060,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -154746,7 +154806,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-23 10:10:05",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -154784,7 +154844,7 @@
     {
       "id": 11310163,
       "tableReportId": 10380061,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -154794,7 +154854,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-23 10:13:31",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -155184,7 +155244,7 @@
     {
       "id": 11310189,
       "tableReportId": 10380068,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -155194,7 +155254,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-24 09:58:37",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -155424,7 +155484,7 @@
     {
       "id": 11310204,
       "tableReportId": 10380073,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -155434,7 +155494,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-24 17:08:07",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -156176,7 +156236,7 @@
     {
       "id": 11310251,
       "tableReportId": 10380088,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -156186,7 +156246,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-29 10:13:27",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -156224,7 +156284,7 @@
     {
       "id": 11310254,
       "tableReportId": 10380089,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -156234,7 +156294,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-29 10:17:06",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -156528,7 +156588,7 @@
     {
       "id": 11310273,
       "tableReportId": 10380095,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -156538,7 +156598,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-30 10:14:04",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -156832,7 +156892,7 @@
     {
       "id": 11310292,
       "tableReportId": 10380101,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -156842,7 +156902,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-07-31 11:24:57",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -156960,7 +157020,7 @@
     {
       "id": 11310300,
       "tableReportId": 9420001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -156970,13 +157030,13 @@
       "workEnd": null,
       "sortOrder": 3,
       "createdAt": "2026-07-31 14:02:14",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
       "id": 11310301,
       "tableReportId": 9660001,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -156986,7 +157046,7 @@
       "workEnd": null,
       "sortOrder": 2,
       "createdAt": "2026-07-31 14:02:43",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -157504,7 +157564,7 @@
     {
       "id": 11310336,
       "tableReportId": 10380117,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -157514,7 +157574,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-04 10:19:34",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -157648,7 +157708,7 @@
     {
       "id": 11310345,
       "tableReportId": 10380120,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -157658,7 +157718,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-04 16:30:37",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -157968,7 +158028,7 @@
     {
       "id": 11310365,
       "tableReportId": 10380127,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -157978,7 +158038,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-06 09:44:06",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -158176,7 +158236,7 @@
     {
       "id": 11310378,
       "tableReportId": 10380131,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -158186,7 +158246,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-07 09:37:18",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -158624,7 +158684,7 @@
     {
       "id": 11310417,
       "tableReportId": 10380143,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -158634,7 +158694,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-10 09:45:00",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -159472,7 +159532,7 @@
     {
       "id": 11310477,
       "tableReportId": 10380164,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -159482,7 +159542,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-13 09:45:23",
-      "updatedAt": "2026-08-21 13:20:34",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -160000,7 +160060,7 @@
     {
       "id": 11310519,
       "tableReportId": 10380178,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -160010,7 +160070,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-18 02:40:10",
-      "updatedAt": "2026-08-18 02:40:10",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -160528,7 +160588,7 @@
     {
       "id": 11310554,
       "tableReportId": 10380190,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -160538,7 +160598,7 @@
       "workEnd": null,
       "sortOrder": 2,
       "createdAt": "2026-08-19 10:20:38",
-      "updatedAt": "2026-08-19 10:20:38",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -160784,7 +160844,7 @@
     {
       "id": 11310570,
       "tableReportId": 10380195,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -160794,7 +160854,7 @@
       "workEnd": null,
       "sortOrder": 4,
       "createdAt": "2026-08-20 09:53:09",
-      "updatedAt": "2026-08-20 09:53:09",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -161088,7 +161148,7 @@
     {
       "id": 11310592,
       "tableReportId": 10380201,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -161098,7 +161158,7 @@
       "workEnd": null,
       "sortOrder": 3,
       "createdAt": "2026-08-21 09:57:29",
-      "updatedAt": "2026-08-21 09:57:29",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -161184,7 +161244,7 @@
     {
       "id": 11310600,
       "tableReportId": 10380169,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -161194,7 +161254,7 @@
       "workEnd": null,
       "sortOrder": 2,
       "createdAt": "2026-08-21 13:13:17",
-      "updatedAt": "2026-08-21 13:13:17",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -161216,7 +161276,7 @@
     {
       "id": 11310602,
       "tableReportId": 10380158,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -161226,7 +161286,7 @@
       "workEnd": null,
       "sortOrder": 5,
       "createdAt": "2026-08-21 13:14:32",
-      "updatedAt": "2026-08-21 13:14:32",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -161248,7 +161308,7 @@
     {
       "id": 11310604,
       "tableReportId": 10380150,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -161258,7 +161318,7 @@
       "workEnd": null,
       "sortOrder": 3,
       "createdAt": "2026-08-21 13:16:57",
-      "updatedAt": "2026-08-21 13:16:57",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -161296,7 +161356,7 @@
     {
       "id": 11310607,
       "tableReportId": 10380203,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -161306,7 +161366,7 @@
       "workEnd": null,
       "sortOrder": 2,
       "createdAt": "2026-08-21 16:40:41",
-      "updatedAt": "2026-08-21 16:40:41",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -162000,7 +162060,7 @@
     {
       "id": 11310652,
       "tableReportId": 10380222,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -162010,7 +162070,7 @@
       "workEnd": null,
       "sortOrder": 1,
       "createdAt": "2026-08-26 09:50:06",
-      "updatedAt": "2026-08-26 09:50:06",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -162048,7 +162108,7 @@
     {
       "id": 11310655,
       "tableReportId": 10380223,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -162058,7 +162118,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-26 09:56:09",
-      "updatedAt": "2026-08-26 09:56:09",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -162416,7 +162476,7 @@
     {
       "id": 11310678,
       "tableReportId": 10380229,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -162426,7 +162486,7 @@
       "workEnd": null,
       "sortOrder": 1,
       "createdAt": "2026-08-27 11:59:05",
-      "updatedAt": "2026-08-27 11:59:05",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -162688,7 +162748,7 @@
     {
       "id": 11310696,
       "tableReportId": 10380235,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -162698,7 +162758,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-28 09:53:04",
-      "updatedAt": "2026-08-28 09:53:04",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -162976,7 +163036,7 @@
     {
       "id": 11310714,
       "tableReportId": 10380242,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -162986,7 +163046,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-08-31 09:53:15",
-      "updatedAt": "2026-08-31 09:53:15",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -163200,7 +163260,7 @@
     {
       "id": 11310728,
       "tableReportId": 10380249,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -163210,7 +163270,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-01 09:55:00",
-      "updatedAt": "2026-09-01 09:55:00",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -163248,7 +163308,7 @@
     {
       "id": 11310731,
       "tableReportId": 10380250,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -163258,7 +163318,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-01 09:56:41",
-      "updatedAt": "2026-09-01 09:56:41",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -163520,7 +163580,7 @@
     {
       "id": 11310752,
       "tableReportId": 10380250,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -163530,7 +163590,7 @@
       "workEnd": null,
       "sortOrder": 5,
       "createdAt": "2026-09-02 10:10:36",
-      "updatedAt": "2026-09-02 10:10:36",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -163904,7 +163964,7 @@
     {
       "id": 11310776,
       "tableReportId": 10380262,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -163914,7 +163974,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-03 10:04:42",
-      "updatedAt": "2026-09-03 10:04:42",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -164224,7 +164284,7 @@
     {
       "id": 11310800,
       "tableReportId": 10380268,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -164234,7 +164294,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-04 11:20:05",
-      "updatedAt": "2026-09-04 11:20:05",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -164512,7 +164572,7 @@
     {
       "id": 11310818,
       "tableReportId": 10380275,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -164522,7 +164582,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-07 10:04:05",
-      "updatedAt": "2026-09-07 10:04:05",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -164736,7 +164796,7 @@
     {
       "id": 11310833,
       "tableReportId": 10380282,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -164746,7 +164806,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-07 16:14:28",
-      "updatedAt": "2026-09-07 16:14:28",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -164960,7 +165020,7 @@
     {
       "id": 11310850,
       "tableReportId": 10380290,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -164970,7 +165030,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-09 09:55:29",
-      "updatedAt": "2026-09-09 09:55:29",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -165200,7 +165260,7 @@
     {
       "id": 11310866,
       "tableReportId": 10380295,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -165210,7 +165270,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-09 17:57:17",
-      "updatedAt": "2026-09-09 17:57:17",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -165472,7 +165532,7 @@
     {
       "id": 11310883,
       "tableReportId": 10380301,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -165482,7 +165542,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-11 09:58:08",
-      "updatedAt": "2026-09-11 09:58:08",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -165792,7 +165852,7 @@
     {
       "id": 11310909,
       "tableReportId": 10380313,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -165802,7 +165862,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-14 11:02:22",
-      "updatedAt": "2026-09-14 11:02:22",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -166016,7 +166076,7 @@
     {
       "id": 11310923,
       "tableReportId": 10380319,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -166026,7 +166086,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-15 09:45:04",
-      "updatedAt": "2026-09-15 09:45:04",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -166208,7 +166268,7 @@
     {
       "id": 11310935,
       "tableReportId": 90011,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -166218,7 +166278,7 @@
       "workEnd": null,
       "sortOrder": 1,
       "createdAt": "2026-09-15 15:49:47",
-      "updatedAt": "2026-09-15 15:49:47",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -166336,7 +166396,7 @@
     {
       "id": 11310944,
       "tableReportId": 10380324,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -166346,7 +166406,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-15 18:30:20",
-      "updatedAt": "2026-09-15 18:30:20",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -166704,7 +166764,7 @@
     {
       "id": 11310968,
       "tableReportId": 10380330,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -166714,7 +166774,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-17 09:41:49",
-      "updatedAt": "2026-09-17 09:41:49",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -167056,7 +167116,7 @@
     {
       "id": 11310993,
       "tableReportId": 10380337,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -167066,7 +167126,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-18 11:19:28",
-      "updatedAt": "2026-09-18 11:19:28",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -167296,7 +167356,7 @@
     {
       "id": 11311009,
       "tableReportId": 10380343,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -167306,7 +167366,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-21 09:43:24",
-      "updatedAt": "2026-09-21 09:43:24",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -167600,7 +167660,7 @@
     {
       "id": 11311031,
       "tableReportId": 10380351,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -167610,7 +167670,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-22 09:57:59",
-      "updatedAt": "2026-09-22 09:57:59",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -167856,7 +167916,7 @@
     {
       "id": 11311050,
       "tableReportId": 10380357,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -167866,7 +167926,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-23 09:51:03",
-      "updatedAt": "2026-09-23 09:51:03",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -168128,7 +168188,7 @@
     {
       "id": 11311067,
       "tableReportId": 10380365,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -168138,7 +168198,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-24 09:45:56",
-      "updatedAt": "2026-09-24 09:45:56",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -168272,7 +168332,7 @@
     {
       "id": 11311076,
       "tableReportId": 10380367,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -168282,7 +168342,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-24 13:41:32",
-      "updatedAt": "2026-09-24 13:41:32",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -168448,7 +168508,7 @@
     {
       "id": 11311088,
       "tableReportId": 10380376,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -168458,7 +168518,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-28 13:59:29",
-      "updatedAt": "2026-09-28 13:59:29",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -168992,7 +169052,7 @@
     {
       "id": 11311125,
       "tableReportId": 10380388,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -169002,7 +169062,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-30 14:23:02",
-      "updatedAt": "2026-09-30 14:23:02",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -169072,7 +169132,7 @@
     {
       "id": 11311130,
       "tableReportId": 10380390,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -169082,7 +169142,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-09-30 16:34:59",
-      "updatedAt": "2026-09-30 16:34:59",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -169280,7 +169340,7 @@
     {
       "id": 11311143,
       "tableReportId": 10380394,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -169290,7 +169350,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-02 09:40:42",
-      "updatedAt": "2026-10-02 09:40:42",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -169456,7 +169516,7 @@
     {
       "id": 11311154,
       "tableReportId": 10380399,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -169466,7 +169526,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-02 16:07:29",
-      "updatedAt": "2026-10-02 16:07:29",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -170240,7 +170300,7 @@
     {
       "id": 11311209,
       "tableReportId": 10380423,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -170250,7 +170310,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-08 09:45:45",
-      "updatedAt": "2026-10-08 09:45:45",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -170320,7 +170380,7 @@
     {
       "id": 11311214,
       "tableReportId": 10380424,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -170330,7 +170390,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-08 09:49:49",
-      "updatedAt": "2026-10-08 09:49:49",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -170464,7 +170524,7 @@
     {
       "id": 11311223,
       "tableReportId": 10380426,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -170474,7 +170534,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-08 16:43:19",
-      "updatedAt": "2026-10-08 16:43:19",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -170912,7 +170972,7 @@
     {
       "id": 11311255,
       "tableReportId": 10380443,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -170922,7 +170982,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-13 09:58:35",
-      "updatedAt": "2026-10-13 09:58:35",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -171312,7 +171372,7 @@
     {
       "id": 11311282,
       "tableReportId": 10380450,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -171322,7 +171382,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-14 09:58:59",
-      "updatedAt": "2026-10-14 09:58:59",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -171696,7 +171756,7 @@
     {
       "id": 11311312,
       "tableReportId": 10380451,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -171706,7 +171766,7 @@
       "workEnd": null,
       "sortOrder": 5,
       "createdAt": "2026-10-15 09:42:46",
-      "updatedAt": "2026-10-15 09:42:46",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -171904,7 +171964,7 @@
     {
       "id": 11311327,
       "tableReportId": 10380461,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -171914,7 +171974,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-16 10:05:54",
-      "updatedAt": "2026-10-16 10:05:54",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -172240,7 +172300,7 @@
     {
       "id": 11311348,
       "tableReportId": 10380470,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -172250,7 +172310,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-19 10:03:22",
-      "updatedAt": "2026-10-19 10:03:22",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -172576,7 +172636,7 @@
     {
       "id": 11311370,
       "tableReportId": 10380476,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -172586,7 +172646,7 @@
       "workEnd": null,
       "sortOrder": 3,
       "createdAt": "2026-10-20 09:41:24",
-      "updatedAt": "2026-10-20 09:41:24",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -172880,7 +172940,7 @@
     {
       "id": 11311390,
       "tableReportId": 10380483,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -172890,7 +172950,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-21 10:02:33",
-      "updatedAt": "2026-10-21 10:02:33",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -173152,7 +173212,7 @@
     {
       "id": 11311407,
       "tableReportId": 10380489,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -173162,7 +173222,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-22 09:57:30",
-      "updatedAt": "2026-10-22 09:57:30",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -173408,7 +173468,7 @@
     {
       "id": 11311424,
       "tableReportId": 10380493,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -173418,7 +173478,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-23 09:42:18",
-      "updatedAt": "2026-10-23 09:42:18",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -173760,7 +173820,7 @@
     {
       "id": 11311446,
       "tableReportId": 10380502,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -173770,7 +173830,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-26 09:57:38",
-      "updatedAt": "2026-10-26 09:57:38",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -174080,7 +174140,7 @@
     {
       "id": 11311467,
       "tableReportId": 10380508,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -174090,7 +174150,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-26 17:32:43",
-      "updatedAt": "2026-10-26 17:32:43",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -174544,7 +174604,7 @@
     {
       "id": 11311497,
       "tableReportId": 10380516,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -174554,7 +174614,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-28 09:44:52",
-      "updatedAt": "2026-10-28 09:44:52",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -174624,7 +174684,7 @@
     {
       "id": 11311502,
       "tableReportId": 10380517,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -174634,7 +174694,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-28 14:27:10",
-      "updatedAt": "2026-10-28 14:27:10",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -174784,7 +174844,7 @@
     {
       "id": 11311512,
       "tableReportId": 10380521,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -174794,7 +174854,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-10-29 14:44:19",
-      "updatedAt": "2026-10-29 14:44:19",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -175360,7 +175420,7 @@
     {
       "id": 11311549,
       "tableReportId": 10380534,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -175370,7 +175430,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-02 09:40:28",
-      "updatedAt": "2026-11-02 09:40:28",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -175664,7 +175724,7 @@
     {
       "id": 11311568,
       "tableReportId": 10380541,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -175674,7 +175734,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-03 09:44:08",
-      "updatedAt": "2026-11-03 09:44:08",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -176016,7 +176076,7 @@
     {
       "id": 11311591,
       "tableReportId": 10380546,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -176026,7 +176086,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-04 09:57:02",
-      "updatedAt": "2026-11-04 09:57:02",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -176400,7 +176460,7 @@
     {
       "id": 11311618,
       "tableReportId": 10380552,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -176410,7 +176470,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-05 10:57:36",
-      "updatedAt": "2026-11-05 10:57:36",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -176560,7 +176620,7 @@
     {
       "id": 11311629,
       "tableReportId": 10380556,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -176570,7 +176630,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-06 09:35:13",
-      "updatedAt": "2026-11-06 09:35:13",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -177152,7 +177212,7 @@
     {
       "id": 11311682,
       "tableReportId": 10380567,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -177162,7 +177222,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-10 09:31:40",
-      "updatedAt": "2026-11-10 09:31:40",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -177376,7 +177436,7 @@
     {
       "id": 11311696,
       "tableReportId": 10380571,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -177386,7 +177446,7 @@
       "workEnd": null,
       "sortOrder": 1,
       "createdAt": "2026-11-11 09:50:19",
-      "updatedAt": "2026-11-11 09:50:19",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -177872,7 +177932,7 @@
     {
       "id": 11311727,
       "tableReportId": 10380579,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -177882,7 +177942,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-12 10:07:44",
-      "updatedAt": "2026-11-12 10:07:44",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -178112,7 +178172,7 @@
     {
       "id": 11311742,
       "tableReportId": 10380583,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -178122,7 +178182,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-13 09:39:32",
-      "updatedAt": "2026-11-13 09:39:32",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -178544,7 +178604,7 @@
     {
       "id": 11311770,
       "tableReportId": 10380591,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -178554,7 +178614,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-16 09:46:19",
-      "updatedAt": "2026-11-16 09:46:19",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -178768,7 +178828,7 @@
     {
       "id": 11311784,
       "tableReportId": 10380596,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -178778,7 +178838,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-17 09:31:12",
-      "updatedAt": "2026-11-17 09:31:12",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -179136,7 +179196,7 @@
     {
       "id": 11311807,
       "tableReportId": 10380602,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -179146,7 +179206,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-18 09:33:15",
-      "updatedAt": "2026-11-18 09:33:15",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -179376,7 +179436,7 @@
     {
       "id": 11311822,
       "tableReportId": 10380607,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -179386,7 +179446,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-19 09:48:51",
-      "updatedAt": "2026-11-19 09:48:51",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -179808,7 +179868,7 @@
     {
       "id": 11311849,
       "tableReportId": 10380613,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -179818,7 +179878,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-20 09:30:52",
-      "updatedAt": "2026-11-20 09:30:52",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -179984,7 +180044,7 @@
     {
       "id": 11311860,
       "tableReportId": 10380620,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -179994,7 +180054,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-23 09:33:50",
-      "updatedAt": "2026-11-23 09:33:50",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -180192,7 +180252,7 @@
     {
       "id": 11311873,
       "tableReportId": 10380625,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -180202,7 +180262,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-23 16:02:43",
-      "updatedAt": "2026-11-23 16:02:43",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -180688,7 +180748,7 @@
     {
       "id": 11311904,
       "tableReportId": 10380632,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -180698,7 +180758,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-25 10:05:31",
-      "updatedAt": "2026-11-25 10:05:31",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -180928,7 +180988,7 @@
     {
       "id": 11311919,
       "tableReportId": 10380638,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -180938,7 +180998,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-26 09:32:09",
-      "updatedAt": "2026-11-26 09:32:09",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -181200,7 +181260,7 @@
     {
       "id": 11311937,
       "tableReportId": 10380641,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -181210,7 +181270,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-27 09:20:37",
-      "updatedAt": "2026-11-27 09:20:37",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -181456,7 +181516,7 @@
     {
       "id": 11311953,
       "tableReportId": 10380645,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -181466,7 +181526,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-11-27 15:41:12",
-      "updatedAt": "2026-11-27 15:41:12",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -181792,7 +181852,7 @@
     {
       "id": 11311974,
       "tableReportId": 10380656,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -181802,7 +181862,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-01 03:36:03",
-      "updatedAt": "2026-12-01 03:36:03",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -181856,7 +181916,7 @@
     {
       "id": 11311979,
       "tableReportId": 10380656,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -181866,7 +181926,7 @@
       "workEnd": null,
       "sortOrder": 2,
       "createdAt": "2026-12-01 10:03:41",
-      "updatedAt": "2026-12-01 10:03:41",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -182160,7 +182220,7 @@
     {
       "id": 11312002,
       "tableReportId": 10380663,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -182170,7 +182230,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-02 10:14:17",
-      "updatedAt": "2026-12-02 10:14:17",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -182544,7 +182604,7 @@
     {
       "id": 11312026,
       "tableReportId": 10380668,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -182554,7 +182614,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-03 10:50:30",
-      "updatedAt": "2026-12-03 10:50:30",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -182688,7 +182748,7 @@
     {
       "id": 11312035,
       "tableReportId": 10380671,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -182698,7 +182758,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-04 09:39:14",
-      "updatedAt": "2026-12-04 09:39:14",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -183040,7 +183100,7 @@
     {
       "id": 11312057,
       "tableReportId": 10380683,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -183050,7 +183110,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-07 10:08:57",
-      "updatedAt": "2026-12-07 10:08:57",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -183392,7 +183452,7 @@
     {
       "id": 11312079,
       "tableReportId": 10380689,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -183402,7 +183462,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-08 10:08:41",
-      "updatedAt": "2026-12-08 10:08:41",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -183712,7 +183772,7 @@
     {
       "id": 11312103,
       "tableReportId": 10380697,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -183722,7 +183782,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-09 10:31:11",
-      "updatedAt": "2026-12-09 10:31:11",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -183888,7 +183948,7 @@
     {
       "id": 11312114,
       "tableReportId": 10380700,
-      "staffName": "시현(이주현)",
+      "staffName": "시현(이시현)",
       "glassCount": 0,
       "bottleCount": 0,
       "beerBottleCount": 0,
@@ -183898,7 +183958,7 @@
       "workEnd": null,
       "sortOrder": 0,
       "createdAt": "2026-12-09 12:31:55",
-      "updatedAt": "2026-12-09 12:31:55",
+      "updatedAt": "2026-12-11 11:20:59",
       "wageExempt": 0
     },
     {
@@ -184283,6 +184343,54 @@
       "sortOrder": 0,
       "createdAt": "2026-12-11 10:58:59",
       "updatedAt": "2026-12-11 10:58:59",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312140,
+      "tableReportId": 10380710,
+      "staffName": "유빈(이나경)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "staff",
+      "workStart": "19:00",
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-11 11:23:55",
+      "updatedAt": "2026-12-11 11:23:55",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312141,
+      "tableReportId": 10380710,
+      "staffName": "유주(정예지)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-11 11:23:55",
+      "updatedAt": "2026-12-11 11:23:55",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312142,
+      "tableReportId": 10380710,
+      "staffName": "유미(이승미)",
+      "glassCount": 1,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 2,
+      "createdAt": "2026-12-11 11:23:55",
+      "updatedAt": "2026-12-11 11:23:55",
       "wageExempt": 0
     }
   ],
