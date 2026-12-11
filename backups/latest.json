@@ -44246,6 +44246,41 @@
       "netProfit": "-831733",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410778,
+      "branchId": 5,
+      "date": "2026-12-11",
+      "posStartAmount": "53200",
+      "cash": "0",
+      "card": "110000",
+      "cashTotal": "0",
+      "cardTotal": "2730000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-11 14:47:28",
+      "createdAt": "2026-12-11 14:46:01",
+      "updatedAt": "2026-12-11 14:47:30",
+      "totalRevenue": "110000",
+      "commissionExpense": "18700",
+      "rentExpense": "166667",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "0",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "185367",
+      "netProfit": "-75367",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -56920,6 +56955,17 @@
       "notes": null,
       "createdAt": "2026-12-11 11:23:54",
       "updatedAt": "2026-12-11 11:23:54"
+    },
+    {
+      "id": 10380711,
+      "branchId": 5,
+      "date": "2026-12-11",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "110000",
+      "notes": null,
+      "createdAt": "2026-12-11 14:45:59",
+      "updatedAt": "2026-12-11 14:46:00"
     }
   ],
   "tableItems": [
@@ -133249,6 +133295,34 @@
       "sortOrder": 2,
       "createdAt": "2026-12-11 12:33:17",
       "updatedAt": "2026-12-11 12:45:44",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263572,
+      "tableReportId": 10380711,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "110000",
+      "paymentMethod": "card",
+      "memo": "바탑 1시간 무제한(2), 아이스크림(1),<mark style=\"background: rgb(255, 179, 209); border-radius: 2px; padding: 0px 1px;\"> *이나(3)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
+      "sortOrder": 0,
+      "createdAt": "2026-12-11 14:45:59",
+      "updatedAt": "2026-12-11 14:47:27",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263573,
+      "tableReportId": 10380711,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-11 14:45:59",
+      "updatedAt": "2026-12-11 14:45:59",
       "designatedStaff": null
     }
   ],
