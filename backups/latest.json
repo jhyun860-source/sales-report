@@ -44463,9 +44463,9 @@
       "date": "2026-12-14",
       "posStartAmount": "60000",
       "cash": "0",
-      "card": "36000",
+      "card": "726000",
       "cashTotal": "2000000",
-      "cardTotal": "11769000",
+      "cardTotal": "12459000",
       "posEndAmount": "60000",
       "cashDeposit": "0",
       "paymentChangeNote": null,
@@ -44473,22 +44473,22 @@
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-14 12:54:02",
+      "submittedAt": "2026-12-14 15:32:11",
       "createdAt": "2026-12-14 10:37:33",
-      "updatedAt": "2026-12-14 12:54:03",
-      "totalRevenue": "36000",
-      "commissionExpense": "6120",
+      "updatedAt": "2026-12-14 15:32:13",
+      "totalRevenue": "726000",
+      "commissionExpense": "123420",
       "rentExpense": "166667",
       "managementFeeExpense": "0",
       "staffWageExpense": "0",
       "managerWageExpense": "204545",
-      "partTimeWageExpense": "640000",
+      "partTimeWageExpense": "350000",
       "liquorCostExpense": "0",
-      "staffDrinkExpense": "0",
+      "staffDrinkExpense": "30000",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "1017332",
-      "netProfit": "-981332",
+      "totalExpenses": "874632",
+      "netProfit": "-148632",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -44532,9 +44532,9 @@
       "branchId": 5,
       "date": "2026-12-14",
       "posStartAmount": "53200",
-      "cash": "0",
+      "cash": "275000",
       "card": "0",
-      "cashTotal": "75000",
+      "cashTotal": "350000",
       "cardTotal": "3375000",
       "posEndAmount": "53200",
       "cashDeposit": "0",
@@ -44543,11 +44543,11 @@
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-14 11:18:21",
+      "submittedAt": "2026-12-14 15:29:36",
       "createdAt": "2026-12-14 11:18:21",
-      "updatedAt": "2026-12-14 11:18:23",
-      "totalRevenue": "0",
-      "commissionExpense": "0",
+      "updatedAt": "2026-12-14 15:29:38",
+      "totalRevenue": "275000",
+      "commissionExpense": "46750",
       "rentExpense": "166667",
       "managementFeeExpense": "0",
       "staffWageExpense": "0",
@@ -44557,8 +44557,8 @@
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "166667",
-      "netProfit": "-166667",
+      "totalExpenses": "213417",
+      "netProfit": "61583",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -57308,10 +57308,10 @@
       "date": "2026-12-14",
       "teamCount": 0,
       "cashAmount": "0",
-      "cardAmount": "36000",
+      "cardAmount": "726000",
       "notes": null,
       "createdAt": "2026-12-14 10:37:30",
-      "updatedAt": "2026-12-14 12:54:01"
+      "updatedAt": "2026-12-14 14:40:13"
     },
     {
       "id": 10380718,
@@ -57323,6 +57323,17 @@
       "notes": null,
       "createdAt": "2026-12-14 10:38:51",
       "updatedAt": "2026-12-14 10:40:52"
+    },
+    {
+      "id": 10380719,
+      "branchId": 5,
+      "date": "2026-12-14",
+      "teamCount": 0,
+      "cashAmount": "275000",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-14 15:11:40",
+      "updatedAt": "2026-12-14 15:11:41"
     }
   ],
   "tableItems": [
@@ -134304,12 +134315,40 @@
       "tableNumber": "",
       "guestType": "walking",
       "guestName": null,
-      "amount": "0",
+      "amount": "350000",
       "paymentMethod": "card",
-      "memo": null,
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발렌타인 17y (500ml) + 과일 SET(1)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
       "sortOrder": 1,
       "createdAt": "2026-12-14 12:54:00",
-      "updatedAt": "2026-12-14 12:54:00",
+      "updatedAt": "2026-12-14 14:22:42",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263622,
+      "tableReportId": 10380717,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "340000",
+      "paymentMethod": "card",
+      "memo": "바탑 연장 30분(2), 바탑 1시간 무제한(4), <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">* 시연(6)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>, <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">* 이나(6)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
+      "sortOrder": 2,
+      "createdAt": "2026-12-14 14:22:32",
+      "updatedAt": "2026-12-14 14:40:28",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263623,
+      "tableReportId": 10380719,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "275000",
+      "paymentMethod": "cash",
+      "memo": "바탑 1시간 무제한(1), 바탑 연장 30분(1), <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">주영(6)</mark>, <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">아라(7)</mark>, <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">시연(1)</mark>, <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">이나(1)</mark>",
+      "sortOrder": 0,
+      "createdAt": "2026-12-14 15:11:40",
+      "updatedAt": "2026-12-14 15:11:40",
       "designatedStaff": null
     }
   ],
@@ -185678,16 +185717,16 @@
       "id": 11312157,
       "tableReportId": 10380717,
       "staffName": "주영(방소이)",
-      "glassCount": 0,
+      "glassCount": 6,
       "bottleCount": 0,
       "beerBottleCount": 0,
       "salesIncentive": "0",
       "staffType": "parttime",
       "workStart": "20:00",
-      "workEnd": null,
+      "workEnd": "00:00",
       "sortOrder": 1,
       "createdAt": "2026-12-14 10:37:31",
-      "updatedAt": "2026-12-14 12:53:38",
+      "updatedAt": "2026-12-14 15:32:10",
       "wageExempt": 0
     },
     {
@@ -185700,10 +185739,10 @@
       "salesIncentive": "0",
       "staffType": "parttime",
       "workStart": "20:00",
-      "workEnd": null,
+      "workEnd": "00:30",
       "sortOrder": 2,
       "createdAt": "2026-12-14 10:37:31",
-      "updatedAt": "2026-12-14 12:53:38",
+      "updatedAt": "2026-12-14 15:30:23",
       "wageExempt": 0
     },
     {
@@ -185716,10 +185755,10 @@
       "salesIncentive": "0",
       "staffType": "parttime",
       "workStart": "20:00",
-      "workEnd": null,
+      "workEnd": "00:30",
       "sortOrder": 3,
       "createdAt": "2026-12-14 10:37:31",
-      "updatedAt": "2026-12-14 12:53:38",
+      "updatedAt": "2026-12-14 15:30:23",
       "wageExempt": 0
     },
     {
@@ -185732,10 +185771,10 @@
       "salesIncentive": "0",
       "staffType": "parttime",
       "workStart": "20:00",
-      "workEnd": null,
+      "workEnd": "00:30",
       "sortOrder": 4,
       "createdAt": "2026-12-14 10:37:31",
-      "updatedAt": "2026-12-14 12:53:38",
+      "updatedAt": "2026-12-14 15:30:31",
       "wageExempt": 0
     },
     {
@@ -187683,8 +187722,8 @@
       "id": 30046,
       "branchId": 2,
       "liquorItemId": 3,
-      "currentStock": "1.00",
-      "updatedAt": "2026-12-11 17:53:46"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-14 15:19:13"
     },
     {
       "id": 30048,
@@ -187774,8 +187813,8 @@
       "id": 30067,
       "branchId": 2,
       "liquorItemId": 20,
-      "currentStock": "0.00",
-      "updatedAt": "2026-12-11 17:53:45"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-14 15:19:12"
     },
     {
       "id": 30068,
@@ -187802,8 +187841,8 @@
       "id": 30071,
       "branchId": 2,
       "liquorItemId": 58,
-      "currentStock": "1.00",
-      "updatedAt": "2026-12-11 17:53:47"
+      "currentStock": "4.00",
+      "updatedAt": "2026-12-14 15:19:13"
     },
     {
       "id": 30072,
@@ -265373,6 +265412,48 @@
       "createdBy": 5,
       "createdAt": "2026-12-14 11:18:17",
       "updatedAt": "2026-12-14 11:18:17"
+    },
+    {
+      "id": 12873397,
+      "branchId": 2,
+      "liquorItemId": 20,
+      "date": "2026-12-14",
+      "type": "IN",
+      "quantity": "3.00",
+      "unitCost": "40000",
+      "totalCost": "120000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 15:19:12",
+      "updatedAt": "2026-12-14 15:19:12"
+    },
+    {
+      "id": 12873398,
+      "branchId": 2,
+      "liquorItemId": 58,
+      "date": "2026-12-14",
+      "type": "IN",
+      "quantity": "3.00",
+      "unitCost": "7000",
+      "totalCost": "21000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 15:19:12",
+      "updatedAt": "2026-12-14 15:19:12"
+    },
+    {
+      "id": 12873399,
+      "branchId": 2,
+      "liquorItemId": 3,
+      "date": "2026-12-14",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "50000",
+      "totalCost": "50000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 15:19:13",
+      "updatedAt": "2026-12-14 15:19:13"
     }
   ],
   "liquorHiddenItems": [
