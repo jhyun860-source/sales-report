@@ -44615,7 +44615,7 @@
       "submittedBy": null,
       "submittedAt": "2026-12-14 15:40:05",
       "createdAt": "2026-12-14 15:40:04",
-      "updatedAt": "2026-12-14 15:40:06",
+      "updatedAt": "2026-12-14 17:05:44",
       "totalRevenue": "0",
       "commissionExpense": "0",
       "rentExpense": "333333",
@@ -44623,12 +44623,12 @@
       "staffWageExpense": "0",
       "managerWageExpense": "0",
       "partTimeWageExpense": "0",
-      "liquorCostExpense": "0",
+      "liquorCostExpense": "267900",
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "43478",
-      "totalExpenses": "376811",
-      "netProfit": "-376811",
+      "totalExpenses": "644711",
+      "netProfit": "-644711",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -187540,8 +187540,8 @@
       "id": 30016,
       "branchId": 2,
       "liquorItemId": 85,
-      "currentStock": "46.00",
-      "updatedAt": "2026-12-11 17:53:48"
+      "currentStock": "37.00",
+      "updatedAt": "2026-12-14 17:05:42"
     },
     {
       "id": 30017,
@@ -187673,8 +187673,8 @@
       "id": 30036,
       "branchId": 2,
       "liquorItemId": 38,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-04 09:42:44"
+      "currentStock": "1.00",
+      "updatedAt": "2026-12-14 17:05:43"
     },
     {
       "id": 30037,
@@ -187722,8 +187722,8 @@
       "id": 30043,
       "branchId": 2,
       "liquorItemId": 1,
-      "currentStock": "13.00",
-      "updatedAt": "2026-12-11 17:53:46"
+      "currentStock": "12.00",
+      "updatedAt": "2026-12-14 17:05:43"
     },
     {
       "id": 30044,
@@ -187771,8 +187771,8 @@
       "id": 30053,
       "branchId": 2,
       "liquorItemId": 78,
-      "currentStock": "3.00",
-      "updatedAt": "2026-10-09 10:35:55"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-14 17:05:44"
     },
     {
       "id": 30054,
@@ -187925,8 +187925,8 @@
       "id": 30088,
       "branchId": 2,
       "liquorItemId": 83,
-      "currentStock": "20.00",
-      "updatedAt": "2026-12-08 16:05:21"
+      "currentStock": "15.00",
+      "updatedAt": "2026-12-14 17:05:42"
     },
     {
       "id": 30090,
@@ -265503,6 +265503,76 @@
       "createdBy": 4,
       "createdAt": "2026-12-14 16:28:49",
       "updatedAt": "2026-12-14 16:28:49"
+    },
+    {
+      "id": 12873402,
+      "branchId": 2,
+      "liquorItemId": 83,
+      "date": "2026-12-14",
+      "type": "OUT",
+      "quantity": "-5.00",
+      "unitCost": "3300",
+      "totalCost": "16500",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 17:05:42",
+      "updatedAt": "2026-12-14 17:05:42"
+    },
+    {
+      "id": 12873403,
+      "branchId": 2,
+      "liquorItemId": 85,
+      "date": "2026-12-14",
+      "type": "OUT",
+      "quantity": "-9.00",
+      "unitCost": "4600",
+      "totalCost": "41400",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 17:05:42",
+      "updatedAt": "2026-12-14 17:05:42"
+    },
+    {
+      "id": 12873404,
+      "branchId": 2,
+      "liquorItemId": 1,
+      "date": "2026-12-14",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "114000",
+      "totalCost": "114000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 17:05:43",
+      "updatedAt": "2026-12-14 17:05:43"
+    },
+    {
+      "id": 12873405,
+      "branchId": 2,
+      "liquorItemId": 38,
+      "date": "2026-12-14",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "74000",
+      "totalCost": "74000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 17:05:43",
+      "updatedAt": "2026-12-14 17:05:43"
+    },
+    {
+      "id": 12873406,
+      "branchId": 2,
+      "liquorItemId": 78,
+      "date": "2026-12-14",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "22000",
+      "totalCost": "22000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-14 17:05:44",
+      "updatedAt": "2026-12-14 17:05:44"
     }
   ],
   "liquorHiddenItems": [
