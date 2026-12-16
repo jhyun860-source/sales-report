@@ -44812,6 +44812,41 @@
       "netProfit": "-166667",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410794,
+      "branchId": 3,
+      "date": "2026-12-15",
+      "posStartAmount": "93000",
+      "cash": "40000",
+      "card": "1277000",
+      "cashTotal": "255000",
+      "cardTotal": "13032000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-16 12:20:58",
+      "createdAt": "2026-12-16 12:14:51",
+      "updatedAt": "2026-12-16 12:21:00",
+      "totalRevenue": "1317000",
+      "commissionExpense": "223890",
+      "rentExpense": "240741",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "159090",
+      "managerWageExpense": "181818",
+      "partTimeWageExpense": "70000",
+      "liquorCostExpense": "360500",
+      "staffDrinkExpense": "10000",
+      "salesIncentiveExpense": "89300",
+      "otherExpense": "22222",
+      "totalExpenses": "1357561",
+      "netProfit": "-40561",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -57640,6 +57675,17 @@
       "notes": null,
       "createdAt": "2026-12-15 16:52:24",
       "updatedAt": "2026-12-15 17:08:11"
+    },
+    {
+      "id": 10380725,
+      "branchId": 3,
+      "date": "2026-12-15",
+      "teamCount": 0,
+      "cashAmount": "40000",
+      "cardAmount": "1277000",
+      "notes": null,
+      "createdAt": "2026-12-16 12:14:49",
+      "updatedAt": "2026-12-16 12:18:36"
     }
   ],
   "tableItems": [
@@ -134824,6 +134870,62 @@
       "createdAt": "2026-12-15 17:07:34",
       "updatedAt": "2026-12-15 17:08:11",
       "designatedStaff": null
+    },
+    {
+      "id": 16263644,
+      "tableReportId": 10380725,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "154000",
+      "paymentMethod": "card",
+      "memo": "바탐 1시간 무제한(3), <mark style=\"background: rgb(255, 179, 209); border-radius: 2px; padding: 0px 1px;\">스탬음료(1), <button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark><mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">스탭j(2)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>, 칼루아 밀크 (Kahlua &amp; Milk)(1)",
+      "sortOrder": 0,
+      "createdAt": "2026-12-16 12:14:49",
+      "updatedAt": "2026-12-16 12:16:41",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263645,
+      "tableReportId": 10380725,
+      "tableNumber": "",
+      "guestType": "named",
+      "guestName": "인하",
+      "amount": "893000",
+      "paymentMethod": "card",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">하이네캔 (330ml)(3)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>, 프리미엄(1), <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">로얄살루트 21y (700ml)(1)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>, 육포 &amp; 모듬안주(1), <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">기네스 드래프트 (330m<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>l)(1)",
+      "sortOrder": 1,
+      "createdAt": "2026-12-16 12:15:04",
+      "updatedAt": "2026-12-16 12:17:27",
+      "designatedStaff": "[\"세정(이세희)\"]"
+    },
+    {
+      "id": 16263646,
+      "tableReportId": 10380725,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "230000",
+      "paymentMethod": "card",
+      "memo": "맥주, 칵테일, 위스키 무제한(4), 계절과일(1), 위스키(5)",
+      "sortOrder": 2,
+      "createdAt": "2026-12-16 12:17:27",
+      "updatedAt": "2026-12-16 12:18:05",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263647,
+      "tableReportId": 10380725,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "40000",
+      "paymentMethod": "cash",
+      "memo": "칵테일(2), 아이스크림(2)",
+      "sortOrder": 3,
+      "createdAt": "2026-12-16 12:18:36",
+      "updatedAt": "2026-12-16 12:18:36",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -186602,6 +186704,54 @@
       "createdAt": "2026-12-15 16:52:25",
       "updatedAt": "2026-12-15 16:53:37",
       "wageExempt": 0
+    },
+    {
+      "id": 11312183,
+      "tableReportId": 10380725,
+      "staffName": "지우(정해선)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "manager",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-16 12:14:50",
+      "updatedAt": "2026-12-16 12:14:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312184,
+      "tableReportId": 10380725,
+      "staffName": "세정(이세희)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "89300",
+      "staffType": "staff",
+      "workStart": "20:00",
+      "workEnd": "01:30",
+      "sortOrder": 1,
+      "createdAt": "2026-12-16 12:14:50",
+      "updatedAt": "2026-12-16 12:20:57",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312185,
+      "tableReportId": 10380725,
+      "staffName": "지연(김현지)",
+      "glassCount": 2,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "21:00",
+      "workEnd": "00:30",
+      "sortOrder": 2,
+      "createdAt": "2026-12-16 12:14:50",
+      "updatedAt": "2026-12-16 12:15:20",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -189797,8 +189947,8 @@
       "id": 30288,
       "branchId": 3,
       "liquorItemId": 85,
-      "currentStock": "34.00",
-      "updatedAt": "2026-12-10 10:22:04"
+      "currentStock": "33.00",
+      "updatedAt": "2026-12-16 12:20:33"
     },
     {
       "id": 30289,
@@ -189874,8 +190024,8 @@
       "id": 30300,
       "branchId": 3,
       "liquorItemId": 19,
-      "currentStock": "3.00",
-      "updatedAt": "2026-12-16 10:09:52"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-16 12:20:32"
     },
     {
       "id": 30302,
@@ -190175,8 +190325,8 @@
       "id": 30354,
       "branchId": 3,
       "liquorItemId": 74,
-      "currentStock": "3.00",
-      "updatedAt": "2026-12-16 10:09:54"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-16 12:20:34"
     },
     {
       "id": 30358,
@@ -190210,8 +190360,8 @@
       "id": 30363,
       "branchId": 3,
       "liquorItemId": 83,
-      "currentStock": "30.00",
-      "updatedAt": "2026-11-27 10:24:48"
+      "currentStock": "27.00",
+      "updatedAt": "2026-12-16 12:20:32"
     },
     {
       "id": 30365,
@@ -190805,8 +190955,8 @@
       "id": 330001,
       "branchId": 3,
       "liquorItemId": 210001,
-      "currentStock": "5.00",
-      "updatedAt": "2026-12-16 10:09:53"
+      "currentStock": "4.00",
+      "updatedAt": "2026-12-16 12:20:33"
     },
     {
       "id": 330002,
@@ -266626,6 +266776,76 @@
       "createdBy": 5,
       "createdAt": "2026-12-16 10:39:34",
       "updatedAt": "2026-12-16 10:39:34"
+    },
+    {
+      "id": 12873427,
+      "branchId": 3,
+      "liquorItemId": 19,
+      "date": "2026-12-15",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "296000",
+      "totalCost": "296000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 12:20:31",
+      "updatedAt": "2026-12-16 12:20:31"
+    },
+    {
+      "id": 12873428,
+      "branchId": 3,
+      "liquorItemId": 83,
+      "date": "2026-12-15",
+      "type": "OUT",
+      "quantity": "-3.00",
+      "unitCost": "3300",
+      "totalCost": "9900",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 12:20:32",
+      "updatedAt": "2026-12-16 12:20:32"
+    },
+    {
+      "id": 12873429,
+      "branchId": 3,
+      "liquorItemId": 85,
+      "date": "2026-12-15",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "4600",
+      "totalCost": "4600",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 12:20:32",
+      "updatedAt": "2026-12-16 12:20:32"
+    },
+    {
+      "id": 12873430,
+      "branchId": 3,
+      "liquorItemId": 210001,
+      "date": "2026-12-15",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 12:20:33",
+      "updatedAt": "2026-12-16 12:20:33"
+    },
+    {
+      "id": 12873431,
+      "branchId": 3,
+      "liquorItemId": 74,
+      "date": "2026-12-15",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "30000",
+      "totalCost": "30000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 12:20:33",
+      "updatedAt": "2026-12-16 12:20:33"
     }
   ],
   "liquorHiddenItems": [
