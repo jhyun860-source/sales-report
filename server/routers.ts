@@ -5727,6 +5727,10 @@ ${pinkGuide}${userExcludeNote}${examplesGuide}`,
             if (isGlassUnit && it.highlight === 'yellow') {
               it.highlight = 'none';
             }
+            // 병 맥주(호가든/기네스/하이네켄/카스)는 AI 판단·학습 제외와 상관없이 항상 노란 형광펜 (잔 단위·논알콜은 제외)
+            if (!isGlassUnit && /호가든|기네스|하이네켄|(?<![가-힣])카스(?![가-힣])/.test(nm) && !/논알콜|논알코올/.test(nm)) {
+              it.highlight = 'yellow';
+            }
           }
         }
 
