@@ -44761,9 +44761,44 @@
       "submittedBy": null,
       "submittedAt": "2026-12-15 16:10:30",
       "createdAt": "2026-12-15 16:09:42",
-      "updatedAt": "2026-12-15 16:10:32",
+      "updatedAt": "2026-12-16 10:39:35",
       "totalRevenue": "65000",
       "commissionExpense": "11050",
+      "rentExpense": "166667",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "0",
+      "liquorCostExpense": "20000",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "197717",
+      "netProfit": "-132717",
+      "staffCount": 0,
+      "partTimeCount": 0
+    },
+    {
+      "id": 10410793,
+      "branchId": 4,
+      "date": "2026-12-16",
+      "posStartAmount": "60000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "2000000",
+      "cardTotal": "12804000",
+      "posEndAmount": "60000",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-16 10:38:23",
+      "createdAt": "2026-12-16 10:38:23",
+      "updatedAt": "2026-12-16 10:38:25",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
       "rentExpense": "166667",
       "managementFeeExpense": "0",
       "staffWageExpense": "0",
@@ -44773,8 +44808,8 @@
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "177717",
-      "netProfit": "-112717",
+      "totalExpenses": "166667",
+      "netProfit": "-166667",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -188845,8 +188880,8 @@
       "id": 30118,
       "branchId": 4,
       "liquorItemId": 59,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-15 16:19:38"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 09:54:57"
     },
     {
       "id": 30119,
@@ -188971,8 +189006,8 @@
       "id": 30136,
       "branchId": 4,
       "liquorItemId": 35,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-15 16:17:23"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 09:54:56"
     },
     {
       "id": 30137,
@@ -188992,8 +189027,8 @@
       "id": 30139,
       "branchId": 4,
       "liquorItemId": 57,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-15 16:19:27"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 09:54:57"
     },
     {
       "id": 30140,
@@ -189615,8 +189650,8 @@
       "id": 30256,
       "branchId": 5,
       "liquorItemId": 30,
-      "currentStock": "4.00",
-      "updatedAt": "2026-11-17 10:47:07"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 10:39:34"
     },
     {
       "id": 30257,
@@ -189839,8 +189874,8 @@
       "id": 30300,
       "branchId": 3,
       "liquorItemId": 19,
-      "currentStock": "2.00",
-      "updatedAt": "2026-08-24 10:28:26"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 10:09:52"
     },
     {
       "id": 30302,
@@ -189972,8 +190007,8 @@
       "id": 30321,
       "branchId": 3,
       "liquorItemId": 16,
-      "currentStock": "1.00",
-      "updatedAt": "2026-12-15 10:27:04"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 10:09:53"
     },
     {
       "id": 30322,
@@ -190112,8 +190147,8 @@
       "id": 30349,
       "branchId": 3,
       "liquorItemId": 58,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-15 10:27:06"
+      "currentStock": "4.00",
+      "updatedAt": "2026-12-16 10:09:54"
     },
     {
       "id": 30350,
@@ -190140,8 +190175,8 @@
       "id": 30354,
       "branchId": 3,
       "liquorItemId": 74,
-      "currentStock": "2.00",
-      "updatedAt": "2026-09-17 10:42:30"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-16 10:09:54"
     },
     {
       "id": 30358,
@@ -190770,8 +190805,8 @@
       "id": 330001,
       "branchId": 3,
       "liquorItemId": 210001,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-02 10:07:56"
+      "currentStock": "5.00",
+      "updatedAt": "2026-12-16 10:09:53"
     },
     {
       "id": 330002,
@@ -266465,6 +266500,132 @@
       "createdBy": 2,
       "createdAt": "2026-12-15 17:00:35",
       "updatedAt": "2026-12-15 17:00:35"
+    },
+    {
+      "id": 12873418,
+      "branchId": 4,
+      "liquorItemId": 35,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2026-12-16 09:54:56",
+      "updatedAt": "2026-12-16 09:54:56"
+    },
+    {
+      "id": 12873419,
+      "branchId": 4,
+      "liquorItemId": 57,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "7000",
+      "totalCost": "7000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2026-12-16 09:54:56",
+      "updatedAt": "2026-12-16 09:54:56"
+    },
+    {
+      "id": 12873420,
+      "branchId": 4,
+      "liquorItemId": 59,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "8000",
+      "totalCost": "8000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2026-12-16 09:54:57",
+      "updatedAt": "2026-12-16 09:54:57"
+    },
+    {
+      "id": 12873421,
+      "branchId": 3,
+      "liquorItemId": 19,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "296000",
+      "totalCost": "296000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 10:09:52",
+      "updatedAt": "2026-12-16 10:09:52"
+    },
+    {
+      "id": 12873422,
+      "branchId": 3,
+      "liquorItemId": 16,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "2.00",
+      "unitCost": "110000",
+      "totalCost": "220000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 10:09:52",
+      "updatedAt": "2026-12-16 10:09:52"
+    },
+    {
+      "id": 12873423,
+      "branchId": 3,
+      "liquorItemId": 210001,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "3.00",
+      "unitCost": "20000",
+      "totalCost": "60000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 10:09:53",
+      "updatedAt": "2026-12-16 10:09:53"
+    },
+    {
+      "id": 12873424,
+      "branchId": 3,
+      "liquorItemId": 74,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "30000",
+      "totalCost": "30000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 10:09:53",
+      "updatedAt": "2026-12-16 10:09:53"
+    },
+    {
+      "id": 12873425,
+      "branchId": 3,
+      "liquorItemId": 58,
+      "date": "2026-12-16",
+      "type": "IN",
+      "quantity": "2.00",
+      "unitCost": "7000",
+      "totalCost": "14000",
+      "memo": null,
+      "createdBy": 3,
+      "createdAt": "2026-12-16 10:09:54",
+      "updatedAt": "2026-12-16 10:09:54"
+    },
+    {
+      "id": 12873426,
+      "branchId": 5,
+      "liquorItemId": 30,
+      "date": "2026-12-15",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 5,
+      "createdAt": "2026-12-16 10:39:34",
+      "updatedAt": "2026-12-16 10:39:34"
     }
   ],
   "liquorHiddenItems": [
