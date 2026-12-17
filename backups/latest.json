@@ -45344,9 +45344,9 @@
       "date": "2026-12-17",
       "posStartAmount": "380000",
       "cash": "0",
-      "card": "2710000",
+      "card": "4420000",
       "cashTotal": "0",
-      "cardTotal": "34266000",
+      "cardTotal": "35976000",
       "posEndAmount": "380000",
       "cashDeposit": "0",
       "paymentChangeNote": null,
@@ -45354,22 +45354,22 @@
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-17 17:17:25",
+      "submittedAt": "2026-12-17 19:27:51",
       "createdAt": "2026-12-17 17:13:11",
-      "updatedAt": "2026-12-17 19:14:55",
-      "totalRevenue": "2710000",
-      "commissionExpense": "460700",
+      "updatedAt": "2026-12-17 19:27:51",
+      "totalRevenue": "4420000",
+      "commissionExpense": "751400",
       "rentExpense": "333333",
       "managementFeeExpense": "0",
       "staffWageExpense": "0",
       "managerWageExpense": "272727",
       "partTimeWageExpense": "216667",
-      "liquorCostExpense": "637600",
+      "liquorCostExpense": "642200",
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "37037",
-      "totalExpenses": "1958064",
-      "netProfit": "751936",
+      "totalExpenses": "2253364",
+      "netProfit": "2166636",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -58396,10 +58396,10 @@
       "date": "2026-12-17",
       "teamCount": 0,
       "cashAmount": "0",
-      "cardAmount": "2710000",
+      "cardAmount": "4420000",
       "notes": null,
       "createdAt": "2026-12-17 17:13:11",
-      "updatedAt": "2026-12-17 17:16:26"
+      "updatedAt": "2026-12-17 19:27:51"
     }
   ],
   "tableItems": [
@@ -136634,6 +136634,20 @@
       "createdAt": "2026-12-17 17:32:08",
       "updatedAt": "2026-12-17 17:32:34",
       "designatedStaff": null
+    },
+    {
+      "id": 16263725,
+      "tableReportId": 10380739,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "1710000",
+      "paymentMethod": "card",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">돔 페리뇽 블랑 (Dom perignon Blanc)(1)</mark>, <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">모엣 샹동 로제 임페리얼 (Moet &amp; Chandon Rose)(2)</mark>",
+      "sortOrder": 7,
+      "createdAt": "2026-12-17 19:26:50",
+      "updatedAt": "2026-12-17 19:27:51",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -190795,8 +190809,8 @@
       "id": 30016,
       "branchId": 2,
       "liquorItemId": 85,
-      "currentStock": "53.00",
-      "updatedAt": "2026-12-17 19:13:37"
+      "currentStock": "52.00",
+      "updatedAt": "2026-12-17 19:25:47"
     },
     {
       "id": 30017,
@@ -270039,13 +270053,13 @@
       "liquorItemId": 85,
       "date": "2026-12-17",
       "type": "OUT",
-      "quantity": "-16.00",
+      "quantity": "-17.00",
       "unitCost": "4600",
-      "totalCost": "73600",
+      "totalCost": "78200",
       "memo": null,
       "createdBy": 6,
       "createdAt": "2026-12-17 19:13:37",
-      "updatedAt": "2026-12-17 19:13:37"
+      "updatedAt": "2026-12-17 19:25:47"
     }
   ],
   "liquorHiddenItems": [
