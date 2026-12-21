@@ -46194,6 +46194,41 @@
       "netProfit": "-1061212",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410833,
+      "branchId": 2,
+      "date": "2026-12-21",
+      "posStartAmount": "380000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "0",
+      "cardTotal": "39300000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-21 14:24:04",
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "333333",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "0",
+      "partTimeWageExpense": "70000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "37037",
+      "totalExpenses": "440370",
+      "netProfit": "-440370",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -59418,6 +59453,17 @@
       "notes": null,
       "createdAt": "2026-12-21 12:23:39",
       "updatedAt": "2026-12-21 12:23:39"
+    },
+    {
+      "id": 10380761,
+      "branchId": 2,
+      "date": "2026-12-21",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04"
     }
   ],
   "tableItems": [
@@ -138408,6 +138454,20 @@
       "createdAt": "2026-12-21 12:23:39",
       "updatedAt": "2026-12-21 12:23:39",
       "designatedStaff": null
+    },
+    {
+      "id": 16263781,
+      "tableReportId": 10380761,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -191370,6 +191430,86 @@
       "createdAt": "2026-12-21 12:23:39",
       "updatedAt": "2026-12-21 12:23:39",
       "wageExempt": 0
+    },
+    {
+      "id": 11312265,
+      "tableReportId": 10380761,
+      "staffName": "예나(손아정)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "19:00",
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312266,
+      "tableReportId": 10380761,
+      "staffName": "유주(정예지)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312267,
+      "tableReportId": 10380761,
+      "staffName": "유미(이승미)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 2,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312268,
+      "tableReportId": 10380761,
+      "staffName": "윤서(이세윤)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 3,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312269,
+      "tableReportId": 10380761,
+      "staffName": "새미(안새미)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": "23:30",
+      "sortOrder": 4,
+      "createdAt": "2026-12-21 14:24:04",
+      "updatedAt": "2026-12-21 14:24:04",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -192746,12 +192886,12 @@
     {
       "id": 630009,
       "name": "크렘 드 카카오",
-      "category": "위스키",
-      "unitCost": "0",
+      "category": "리큐르",
+      "unitCost": "21000",
       "isActive": 1,
       "sortOrder": 138,
       "createdAt": "2026-05-31 01:48:51",
-      "updatedAt": "2026-05-31 01:48:51"
+      "updatedAt": "2026-12-21 15:07:51"
     },
     {
       "id": 630010,
@@ -193210,8 +193350,8 @@
       "id": 30034,
       "branchId": 2,
       "liquorItemId": 37,
-      "currentStock": "0.00",
-      "updatedAt": "2026-05-03 04:49:37"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-21 15:06:19"
     },
     {
       "id": 30035,
@@ -195926,8 +196066,8 @@
       "id": 840014,
       "branchId": 2,
       "liquorItemId": 630009,
-      "currentStock": "1.00",
-      "updatedAt": "2026-05-31 01:48:51"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-21 15:07:05"
     },
     {
       "id": 840015,
@@ -273119,6 +273259,34 @@
       "createdBy": 5,
       "createdAt": "2026-12-21 12:01:08",
       "updatedAt": "2026-12-21 12:01:08"
+    },
+    {
+      "id": 12873550,
+      "branchId": 2,
+      "liquorItemId": 37,
+      "date": "2026-12-22",
+      "type": "IN",
+      "quantity": "2.00",
+      "unitCost": "92000",
+      "totalCost": "184000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-21 15:06:19",
+      "updatedAt": "2026-12-21 15:06:19"
+    },
+    {
+      "id": 12873551,
+      "branchId": 2,
+      "liquorItemId": 630009,
+      "date": "2026-12-22",
+      "type": "IN",
+      "quantity": "1.00",
+      "unitCost": "21000",
+      "totalCost": "21000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-21 15:06:19",
+      "updatedAt": "2026-12-21 15:07:51"
     }
   ],
   "liquorHiddenItems": [
