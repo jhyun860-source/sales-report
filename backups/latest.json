@@ -46176,9 +46176,9 @@
         }
       ],
       "submittedBy": null,
-      "submittedAt": "2026-12-22 00:42:42",
+      "submittedAt": "2026-12-22 04:22:59",
       "createdAt": "2026-12-21 11:28:26",
-      "updatedAt": "2026-12-22 00:42:42",
+      "updatedAt": "2026-12-22 05:01:17",
       "totalRevenue": "2563000",
       "commissionExpense": "435710",
       "rentExpense": "166667",
@@ -46186,12 +46186,12 @@
       "staffWageExpense": "0",
       "managerWageExpense": "204545",
       "partTimeWageExpense": "405000",
-      "liquorCostExpense": "509000",
-      "staffDrinkExpense": "41000",
+      "liquorCostExpense": "609000",
+      "staffDrinkExpense": "46000",
       "salesIncentiveExpense": "0",
       "otherExpense": "50000",
-      "totalExpenses": "1811922",
-      "netProfit": "751078",
+      "totalExpenses": "1916922",
+      "netProfit": "646078",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -138633,10 +138633,10 @@
       "guestName": null,
       "amount": "515000",
       "paymentMethod": "card",
-      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발베니 12y (700ml)(<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>1), 치즈 플레이팅(1)",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발베니 12y (700ml)(1)</mark>, 치즈 플레이팅(1)",
       "sortOrder": 0,
       "createdAt": "2026-12-21 12:23:39",
-      "updatedAt": "2026-12-21 16:37:39",
+      "updatedAt": "2026-12-22 04:16:49",
       "designatedStaff": null
     },
     {
@@ -138675,10 +138675,10 @@
       "guestName": null,
       "amount": "120000",
       "paymentMethod": "cash",
-      "memo": "맥주, 칵테일, 위스키 무제한(2), 치즈 플레이팅(1), <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">* 이나(2)</mark>",
+      "memo": "맥주, 칵테일, 위스키 무제한(2), 치즈 플레이팅(1), <mark style=\"background: rgb(255, 179, 209); border-radius: 2px; padding: 0px 1px;\">* 이나(2)</mark>",
       "sortOrder": 1,
       "createdAt": "2026-12-21 16:37:28",
-      "updatedAt": "2026-12-21 16:43:22",
+      "updatedAt": "2026-12-22 04:16:49",
       "designatedStaff": null
     },
     {
@@ -138689,10 +138689,10 @@
       "guestName": null,
       "amount": "480000",
       "paymentMethod": "cash",
-      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발베니 12y (700ml)(1)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발베니 12y (700ml)(1)</mark>",
       "sortOrder": 2,
       "createdAt": "2026-12-21 16:37:29",
-      "updatedAt": "2026-12-21 16:38:22",
+      "updatedAt": "2026-12-22 04:16:49",
       "designatedStaff": null
     },
     {
@@ -138703,10 +138703,10 @@
       "guestName": null,
       "amount": "135000",
       "paymentMethod": "card",
-      "memo": "바타 1시간 무제한(3), <mark style=\"background: rgb(255, 179, 209); border-radius: 2px; padding: 0px 1px;\">가은(3)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
+      "memo": "바타 1시간 무제한(3), <mark style=\"background: rgb(255, 179, 209); border-radius: 2px; padding: 0px 1px;\">가은(3)</mark>",
       "sortOrder": 3,
       "createdAt": "2026-12-21 16:37:29",
-      "updatedAt": "2026-12-21 16:38:46",
+      "updatedAt": "2026-12-22 04:16:49",
       "designatedStaff": null
     },
     {
@@ -138759,10 +138759,10 @@
       "guestName": null,
       "amount": "435000",
       "paymentMethod": "card",
-      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발렌타인 17y (500ml) + 과일 SET(1), <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">호가든 (<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark><button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark><mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">330ml)(3)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>, <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">기네스 드레프트 (330ml)(1)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">발렌타인 17y (500ml) + 과일 SET(1)</mark>, <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">호가든 (330ml)(3)</mark>, <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">기네스 드레프트 (330ml)(1)</mark>",
       "sortOrder": 7,
       "createdAt": "2026-12-21 16:40:04",
-      "updatedAt": "2026-12-21 16:41:15",
+      "updatedAt": "2026-12-22 04:16:49",
       "designatedStaff": null
     },
     {
@@ -138773,10 +138773,10 @@
       "guestName": null,
       "amount": "71000",
       "paymentMethod": "card",
-      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">호가든 (330ml)(1), 기네스 드레프트 (330<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>ml)(1), 글렌모렌지 오리지널 Glass(1)",
+      "memo": "<mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">호가든 (330ml)(1)</mark>, <mark style=\"background: rgb(255, 224, 102); border-radius: 2px; padding: 0px 1px;\">기네스 드레프트 (330ml)(1)</mark>, 글렌모렌지 오리지널 Glass(1)",
       "sortOrder": 8,
       "createdAt": "2026-12-21 16:40:04",
-      "updatedAt": "2026-12-21 16:42:09",
+      "updatedAt": "2026-12-22 04:16:50",
       "designatedStaff": null
     },
     {
@@ -191865,7 +191865,7 @@
       "id": 11312262,
       "tableReportId": 10380760,
       "staffName": "이나(홍수빈)",
-      "glassCount": 2,
+      "glassCount": 3,
       "bottleCount": 0,
       "beerBottleCount": 1,
       "salesIncentive": "0",
@@ -191874,7 +191874,7 @@
       "workEnd": "01:30",
       "sortOrder": 2,
       "createdAt": "2026-12-21 12:23:39",
-      "updatedAt": "2026-12-22 00:42:41",
+      "updatedAt": "2026-12-22 04:22:39",
       "wageExempt": 0
     },
     {
@@ -196203,8 +196203,8 @@
       "id": 270002,
       "branchId": 4,
       "liquorItemId": 120001,
-      "currentStock": "2.00",
-      "updatedAt": "2026-12-08 10:18:06"
+      "currentStock": "1.00",
+      "updatedAt": "2026-12-22 05:01:17"
     },
     {
       "id": 300001,
@@ -273893,6 +273893,20 @@
       "createdBy": 4,
       "createdAt": "2026-12-21 16:52:43",
       "updatedAt": "2026-12-21 16:52:43"
+    },
+    {
+      "id": 12873560,
+      "branchId": 4,
+      "liquorItemId": 120001,
+      "date": "2026-12-21",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "100000",
+      "totalCost": "100000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2026-12-21 16:52:43",
+      "updatedAt": "2026-12-22 05:01:17"
     }
   ],
   "liquorHiddenItems": [
