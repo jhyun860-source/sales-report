@@ -45712,7 +45712,7 @@
       "submittedBy": null,
       "submittedAt": "2026-12-20 04:07:15",
       "createdAt": "2026-12-19 19:00:54",
-      "updatedAt": "2026-12-20 04:07:15",
+      "updatedAt": "2026-12-22 11:22:56",
       "totalRevenue": "2421000",
       "commissionExpense": "411570",
       "rentExpense": "333333",
@@ -45720,12 +45720,12 @@
       "staffWageExpense": "0",
       "managerWageExpense": "272727",
       "partTimeWageExpense": "0",
-      "liquorCostExpense": "599400",
+      "liquorCostExpense": "514400",
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "37037",
-      "totalExpenses": "1654067",
-      "netProfit": "766933",
+      "totalExpenses": "1569067",
+      "netProfit": "851933",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -46367,6 +46367,76 @@
       "otherExpense": "0",
       "totalExpenses": "166667",
       "netProfit": "-166667",
+      "staffCount": 0,
+      "partTimeCount": 0
+    },
+    {
+      "id": 10410838,
+      "branchId": 2,
+      "date": "2026-12-22",
+      "posStartAmount": "380000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "0",
+      "cardTotal": "40995000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-22 10:57:51",
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:51",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "333333",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "272727",
+      "partTimeWageExpense": "800000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "37037",
+      "totalExpenses": "1443097",
+      "netProfit": "-1443097",
+      "staffCount": 0,
+      "partTimeCount": 0
+    },
+    {
+      "id": 10410839,
+      "branchId": 4,
+      "date": "2026-12-22",
+      "posStartAmount": "10000",
+      "cash": "0",
+      "card": "0",
+      "cashTotal": "2694000",
+      "cardTotal": "20548000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-22 11:02:42",
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:42",
+      "totalRevenue": "0",
+      "commissionExpense": "0",
+      "rentExpense": "166667",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "204545",
+      "partTimeWageExpense": "800000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "1171212",
+      "netProfit": "-1171212",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -59648,6 +59718,28 @@
       "notes": null,
       "createdAt": "2026-12-22 00:31:17",
       "updatedAt": "2026-12-22 00:31:17"
+    },
+    {
+      "id": 10380766,
+      "branchId": 2,
+      "date": "2026-12-22",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50"
+    },
+    {
+      "id": 10380767,
+      "branchId": 4,
+      "date": "2026-12-22",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "0",
+      "notes": null,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41"
     }
   ],
   "tableItems": [
@@ -138946,6 +139038,48 @@
       "createdAt": "2026-12-22 00:33:48",
       "updatedAt": "2026-12-22 00:34:06",
       "designatedStaff": null
+    },
+    {
+      "id": 16263803,
+      "tableReportId": 10380766,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263804,
+      "tableReportId": 10380767,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263805,
+      "tableReportId": 10380767,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "0",
+      "paymentMethod": "card",
+      "memo": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -192068,6 +192202,198 @@
       "createdAt": "2026-12-22 09:57:49",
       "updatedAt": "2026-12-22 09:58:11",
       "wageExempt": 0
+    },
+    {
+      "id": 11312277,
+      "tableReportId": 10380766,
+      "staffName": "아름(하신원)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "manager",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312278,
+      "tableReportId": 10380766,
+      "staffName": "유주(정예지)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312279,
+      "tableReportId": 10380766,
+      "staffName": "수정(도정민)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 2,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312280,
+      "tableReportId": 10380766,
+      "staffName": "유미(이승미)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 3,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312281,
+      "tableReportId": 10380766,
+      "staffName": "윤서(이세윤)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 4,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312282,
+      "tableReportId": 10380766,
+      "staffName": "예나(손아정)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 5,
+      "createdAt": "2026-12-22 10:57:50",
+      "updatedAt": "2026-12-22 10:57:50",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312283,
+      "tableReportId": 10380767,
+      "staffName": "보라(김보라)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "manager",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312284,
+      "tableReportId": 10380767,
+      "staffName": "윤아(고요나)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312285,
+      "tableReportId": 10380767,
+      "staffName": "주영(방소이)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 2,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312286,
+      "tableReportId": 10380767,
+      "staffName": "이나(홍수빈)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 3,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312287,
+      "tableReportId": 10380767,
+      "staffName": "시연(김지연)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 4,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312288,
+      "tableReportId": 10380767,
+      "staffName": "아라(고아라)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 5,
+      "createdAt": "2026-12-22 11:02:41",
+      "updatedAt": "2026-12-22 11:02:41",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -193824,8 +194150,8 @@
       "id": 30021,
       "branchId": 2,
       "liquorItemId": 79,
-      "currentStock": "1.00",
-      "updatedAt": "2026-12-02 20:36:50"
+      "currentStock": "7.00",
+      "updatedAt": "2026-12-22 11:20:18"
     },
     {
       "id": 30022,
@@ -193971,8 +194297,8 @@
       "id": 30043,
       "branchId": 2,
       "liquorItemId": 1,
-      "currentStock": "8.00",
-      "updatedAt": "2026-12-19 19:22:23"
+      "currentStock": "9.00",
+      "updatedAt": "2026-12-22 11:21:22"
     },
     {
       "id": 30044,
@@ -194111,8 +194437,8 @@
       "id": 30071,
       "branchId": 2,
       "liquorItemId": 58,
-      "currentStock": "4.00",
-      "updatedAt": "2026-12-14 15:19:13"
+      "currentStock": "3.00",
+      "updatedAt": "2026-12-22 11:22:56"
     },
     {
       "id": 30072,
@@ -194153,8 +194479,8 @@
       "id": 30085,
       "branchId": 2,
       "liquorItemId": 76,
-      "currentStock": "6.00",
-      "updatedAt": "2026-11-23 20:09:04"
+      "currentStock": "5.00",
+      "updatedAt": "2026-12-22 11:21:04"
     },
     {
       "id": 30086,
@@ -273452,7 +273778,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-19 19:22:22",
-      "updatedAt": "2026-12-19 19:22:22"
+      "updatedAt": "2026-12-22 11:22:58"
     },
     {
       "id": 12873524,
@@ -273466,7 +273792,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-19 19:22:22",
-      "updatedAt": "2026-12-19 19:22:22"
+      "updatedAt": "2026-12-22 11:22:58"
     },
     {
       "id": 12873525,
@@ -273480,7 +273806,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-19 19:22:22",
-      "updatedAt": "2026-12-19 19:22:22"
+      "updatedAt": "2026-12-22 11:22:58"
     },
     {
       "id": 12873526,
@@ -273494,7 +273820,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-19 19:22:23",
-      "updatedAt": "2026-12-19 19:22:23"
+      "updatedAt": "2026-12-22 11:22:58"
     },
     {
       "id": 12873527,
@@ -273508,21 +273834,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-19 19:22:23",
-      "updatedAt": "2026-12-19 19:22:23"
-    },
-    {
-      "id": 12873528,
-      "branchId": 2,
-      "liquorItemId": 1,
-      "date": "2026-12-19",
-      "type": "OUT",
-      "quantity": "-1.00",
-      "unitCost": "114000",
-      "totalCost": "114000",
-      "memo": null,
-      "createdBy": 2,
-      "createdAt": "2026-12-19 19:22:23",
-      "updatedAt": "2026-12-19 19:22:23"
+      "updatedAt": "2026-12-22 11:22:58"
     },
     {
       "id": 12873529,
@@ -273536,7 +273848,7 @@
       "memo": null,
       "createdBy": 2,
       "createdAt": "2026-12-19 19:22:23",
-      "updatedAt": "2026-12-19 19:22:23"
+      "updatedAt": "2026-12-22 11:22:58"
     },
     {
       "id": 12873530,
@@ -274027,6 +274339,48 @@
       "createdBy": 4,
       "createdAt": "2026-12-22 10:01:54",
       "updatedAt": "2026-12-22 10:01:54"
+    },
+    {
+      "id": 12873565,
+      "branchId": 2,
+      "liquorItemId": 79,
+      "date": "2026-12-22",
+      "type": "IN",
+      "quantity": "6.00",
+      "unitCost": "20000",
+      "totalCost": "120000",
+      "memo": null,
+      "createdBy": 2,
+      "createdAt": "2026-12-22 11:20:18",
+      "updatedAt": "2026-12-22 11:20:18"
+    },
+    {
+      "id": 12873566,
+      "branchId": 2,
+      "liquorItemId": 76,
+      "date": "2026-12-19",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "22000",
+      "totalCost": "22000",
+      "memo": null,
+      "createdBy": 2,
+      "createdAt": "2026-12-19 19:22:22",
+      "updatedAt": "2026-12-22 11:22:58"
+    },
+    {
+      "id": 12873567,
+      "branchId": 2,
+      "liquorItemId": 58,
+      "date": "2026-12-19",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "7000",
+      "totalCost": "7000",
+      "memo": null,
+      "createdBy": 2,
+      "createdAt": "2026-12-19 19:22:22",
+      "updatedAt": "2026-12-22 11:22:56"
     }
   ],
   "liquorHiddenItems": [
