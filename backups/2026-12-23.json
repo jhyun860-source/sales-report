@@ -197552,8 +197552,8 @@
       "id": 90001,
       "branchId": 3,
       "liquorItemId": 44,
-      "currentStock": "2.00",
-      "updatedAt": "2026-11-03 16:49:28"
+      "currentStock": "0.00",
+      "updatedAt": "2026-12-23 13:16:33"
     },
     {
       "id": 150001,
@@ -276278,6 +276278,20 @@
       "createdBy": 5,
       "createdAt": "2026-12-23 10:53:58",
       "updatedAt": "2026-12-23 10:53:58"
+    },
+    {
+      "id": 12873633,
+      "branchId": 3,
+      "liquorItemId": 44,
+      "date": "2026-12-23",
+      "type": "ADJUST",
+      "quantity": "-2.00",
+      "unitCost": "90000",
+      "totalCost": "180000",
+      "memo": "대치로 2병이동",
+      "createdBy": 3,
+      "createdAt": "2026-12-23 13:16:33",
+      "updatedAt": "2026-12-23 13:16:33"
     }
   ],
   "liquorHiddenItems": [
