@@ -46859,6 +46859,41 @@
       "netProfit": "-1188349",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410852,
+      "branchId": 4,
+      "date": "2026-12-24",
+      "posStartAmount": "50000",
+      "cash": "0",
+      "card": "551000",
+      "cashTotal": "2799000",
+      "cardTotal": "24398000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2026-12-24 14:29:29",
+      "createdAt": "2026-12-24 13:37:59",
+      "updatedAt": "2026-12-24 14:29:29",
+      "totalRevenue": "551000",
+      "commissionExpense": "93670",
+      "rentExpense": "166667",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "204545",
+      "partTimeWageExpense": "320000",
+      "liquorCostExpense": "0",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "784882",
+      "netProfit": "-233882",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -60292,6 +60327,17 @@
       "notes": null,
       "createdAt": "2026-12-24 12:18:40",
       "updatedAt": "2026-12-24 12:18:40"
+    },
+    {
+      "id": 10380780,
+      "branchId": 4,
+      "date": "2026-12-24",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "551000",
+      "notes": null,
+      "createdAt": "2026-12-24 13:37:59",
+      "updatedAt": "2026-12-24 14:17:07"
     }
   ],
   "tableItems": [
@@ -140598,6 +140644,76 @@
       "createdAt": "2026-12-24 12:18:40",
       "updatedAt": "2026-12-24 12:18:40",
       "designatedStaff": null
+    },
+    {
+      "id": 16263877,
+      "tableReportId": 10380780,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "38000",
+      "paymentMethod": "card",
+      "memo": "칵테일 단품(1), 조니워커 블랙 glass(1)",
+      "sortOrder": 0,
+      "createdAt": "2026-12-24 13:37:59",
+      "updatedAt": "2026-12-24 13:46:56",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263878,
+      "tableReportId": 10380780,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "59000",
+      "paymentMethod": "card",
+      "memo": "맥주, 칵테일, 위스키 무제한(1), 칵테일 단품(1), 외부음식 세팅비(1), 피나 콜라다 (Piña Colada)(1)",
+      "sortOrder": 1,
+      "createdAt": "2026-12-24 13:46:56",
+      "updatedAt": "2026-12-24 13:47:18",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263879,
+      "tableReportId": 10380780,
+      "tableNumber": "",
+      "guestType": "named",
+      "guestName": "준",
+      "amount": "250000",
+      "paymentMethod": "card",
+      "memo": "바탑 1시간 무제한(2), 스텝음료(4)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button>, 바탑 연장 30분(2), 스텝음료(1)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button>, <mark style=\"background: rgb(255, 179, 209); border-radius: 2px; padding: 0px 1px;\">아라(5)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button></mark>",
+      "sortOrder": 2,
+      "createdAt": "2026-12-24 13:46:56",
+      "updatedAt": "2026-12-24 14:16:32",
+      "designatedStaff": "[\"보라(김보라)\"]"
+    },
+    {
+      "id": 16263880,
+      "tableReportId": 10380780,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "90000",
+      "paymentMethod": "card",
+      "memo": "맥주, 칵테일, 위스키 무제한(3)",
+      "sortOrder": 3,
+      "createdAt": "2026-12-24 13:47:18",
+      "updatedAt": "2026-12-24 13:48:14",
+      "designatedStaff": null
+    },
+    {
+      "id": 16263881,
+      "tableReportId": 10380780,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "114000",
+      "paymentMethod": "card",
+      "memo": "바탑 1시간 무제한(1), 피나 콜라다 (Piña Colada)(1), 바탑 연장 30분(1), <mark style=\"background: rgb(216, 180, 254); border-radius: 2px; padding: 0px 1px;\">* 아라(4)</mark>",
+      "sortOrder": 4,
+      "createdAt": "2026-12-24 13:47:18",
+      "updatedAt": "2026-12-24 14:17:07",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -194536,6 +194652,54 @@
       "createdAt": "2026-12-24 12:18:40",
       "updatedAt": "2026-12-24 12:18:40",
       "wageExempt": 0
+    },
+    {
+      "id": 11312329,
+      "tableReportId": 10380780,
+      "staffName": "보라(김보라)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "manager",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2026-12-24 13:37:59",
+      "updatedAt": "2026-12-24 13:37:59",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312330,
+      "tableReportId": 10380780,
+      "staffName": "윤아(고요나)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 1,
+      "createdAt": "2026-12-24 13:37:59",
+      "updatedAt": "2026-12-24 13:37:59",
+      "wageExempt": 0
+    },
+    {
+      "id": 11312331,
+      "tableReportId": 10380780,
+      "staffName": "아라(고아라)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "parttime",
+      "workStart": "20:00",
+      "workEnd": null,
+      "sortOrder": 2,
+      "createdAt": "2026-12-24 13:37:59",
+      "updatedAt": "2026-12-24 13:37:59",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -196985,8 +197149,8 @@
       "id": 30141,
       "branchId": 4,
       "liquorItemId": 1,
-      "currentStock": "5.00",
-      "updatedAt": "2026-12-24 10:20:32"
+      "currentStock": "4.00",
+      "updatedAt": "2026-12-24 13:36:17"
     },
     {
       "id": 30142,
@@ -197475,8 +197639,8 @@
       "id": 30230,
       "branchId": 5,
       "liquorItemId": 1,
-      "currentStock": "1.00",
-      "updatedAt": "2026-12-24 04:47:05"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-24 13:36:53"
     },
     {
       "id": 30231,
@@ -278175,6 +278339,34 @@
       "createdBy": 1,
       "createdAt": "2026-12-24 11:21:12",
       "updatedAt": "2026-12-24 11:21:12"
+    },
+    {
+      "id": 12873690,
+      "branchId": 4,
+      "liquorItemId": 1,
+      "date": "2026-12-24",
+      "type": "ADJUST",
+      "quantity": "-1.00",
+      "unitCost": "114000",
+      "totalCost": "114000",
+      "memo": "2호점으로 1병 이동",
+      "createdBy": 4,
+      "createdAt": "2026-12-24 13:36:17",
+      "updatedAt": "2026-12-24 13:36:17"
+    },
+    {
+      "id": 12873691,
+      "branchId": 5,
+      "liquorItemId": 1,
+      "date": "2026-12-24",
+      "type": "ADJUST",
+      "quantity": "1.00",
+      "unitCost": "114000",
+      "totalCost": "114000",
+      "memo": "1호점에서 1병 이동",
+      "createdBy": 5,
+      "createdAt": "2026-12-24 13:36:53",
+      "updatedAt": "2026-12-24 13:36:53"
     }
   ],
   "liquorHiddenItems": [
