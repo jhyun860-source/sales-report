@@ -47158,7 +47158,7 @@
       "submittedBy": null,
       "submittedAt": "2026-12-26 10:02:04",
       "createdAt": "2026-12-25 21:23:32",
-      "updatedAt": "2026-12-26 11:20:28",
+      "updatedAt": "2026-12-26 16:45:20",
       "totalRevenue": "1604000",
       "commissionExpense": "272680",
       "rentExpense": "166667",
@@ -47226,9 +47226,9 @@
       "paymentChangeAmount": "0",
       "expenses": [],
       "submittedBy": null,
-      "submittedAt": "2026-12-26 10:03:59",
+      "submittedAt": "2026-12-26 15:58:12",
       "createdAt": "2026-12-26 10:03:58",
-      "updatedAt": "2026-12-26 11:20:28",
+      "updatedAt": "2026-12-26 16:45:20",
       "totalRevenue": "0",
       "commissionExpense": "0",
       "rentExpense": "166667",
@@ -47236,12 +47236,12 @@
       "staffWageExpense": "0",
       "managerWageExpense": "204545",
       "partTimeWageExpense": "0",
-      "liquorCostExpense": "0",
+      "liquorCostExpense": "20000",
       "staffDrinkExpense": "0",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "371212",
-      "netProfit": "-371212",
+      "totalExpenses": "391212",
+      "netProfit": "-391212",
       "staffCount": 0,
       "partTimeCount": 0
     }
@@ -200027,8 +200027,8 @@
       "id": 210001,
       "branchId": 4,
       "liquorItemId": 90001,
-      "currentStock": "3.00",
-      "updatedAt": "2026-12-14 10:36:58"
+      "currentStock": "2.00",
+      "updatedAt": "2026-12-26 16:45:06"
     },
     {
       "id": 210002,
@@ -279747,6 +279747,20 @@
       "createdBy": 3,
       "createdAt": "2026-12-26 07:38:42",
       "updatedAt": "2026-12-26 07:38:42"
+    },
+    {
+      "id": 12873708,
+      "branchId": 4,
+      "liquorItemId": 90001,
+      "date": "2026-12-26",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2026-12-26 16:45:06",
+      "updatedAt": "2026-12-26 16:45:21"
     }
   ],
   "liquorHiddenItems": [
