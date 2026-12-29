@@ -47864,7 +47864,7 @@
       "submittedBy": null,
       "submittedAt": "2026-12-29 02:30:08",
       "createdAt": "2026-12-28 21:45:43",
-      "updatedAt": "2026-12-29 02:30:28",
+      "updatedAt": "2026-12-29 13:48:15",
       "totalRevenue": "165000",
       "commissionExpense": "28050",
       "rentExpense": "166667",
@@ -47872,12 +47872,12 @@
       "staffWageExpense": "0",
       "managerWageExpense": "0",
       "partTimeWageExpense": "110000",
-      "liquorCostExpense": "49600",
+      "liquorCostExpense": "24800",
       "staffDrinkExpense": "25000",
       "salesIncentiveExpense": "0",
       "otherExpense": "0",
-      "totalExpenses": "379317",
-      "netProfit": "-214317",
+      "totalExpenses": "354517",
+      "netProfit": "-189517",
       "staffCount": 0,
       "partTimeCount": 0
     },
@@ -201301,8 +201301,8 @@
       "id": 30317,
       "branchId": 3,
       "liquorItemId": 1,
-      "currentStock": "8.00",
-      "updatedAt": "2026-12-24 10:37:04"
+      "currentStock": "7.00",
+      "updatedAt": "2026-12-29 13:47:38"
     },
     {
       "id": 30318,
@@ -203422,8 +203422,8 @@
       "id": 1230019,
       "branchId": 6,
       "liquorItemId": 1,
-      "currentStock": "0.00",
-      "updatedAt": "2026-12-21 15:48:45"
+      "currentStock": "1.00",
+      "updatedAt": "2026-12-29 13:47:57"
     },
     {
       "id": 1230020,
@@ -203597,8 +203597,8 @@
       "id": 1350014,
       "branchId": 6,
       "liquorItemId": 62,
-      "currentStock": "3.00",
-      "updatedAt": "2026-12-29 02:30:28"
+      "currentStock": "4.00",
+      "updatedAt": "2026-12-29 13:48:15"
     },
     {
       "id": 1350015,
@@ -282386,13 +282386,13 @@
       "liquorItemId": 62,
       "date": "2026-12-28",
       "type": "OUT",
-      "quantity": "-2.00",
+      "quantity": "-1.00",
       "unitCost": "24800",
-      "totalCost": "49600",
+      "totalCost": "24800",
       "memo": null,
       "createdBy": 6,
       "createdAt": "2026-12-29 02:30:28",
-      "updatedAt": "2026-12-29 02:30:28"
+      "updatedAt": "2026-12-29 13:48:16"
     },
     {
       "id": 12873751,
@@ -282603,6 +282603,34 @@
       "createdBy": 6,
       "createdAt": "2026-12-29 13:15:38",
       "updatedAt": "2026-12-29 13:15:38"
+    },
+    {
+      "id": 12873766,
+      "branchId": 3,
+      "liquorItemId": 1,
+      "date": "2026-12-29",
+      "type": "ADJUST",
+      "quantity": "-1.00",
+      "unitCost": "114000",
+      "totalCost": "114000",
+      "memo": "삼성 > 방이 이동",
+      "createdBy": 6,
+      "createdAt": "2026-12-29 13:47:38",
+      "updatedAt": "2026-12-29 13:47:38"
+    },
+    {
+      "id": 12873767,
+      "branchId": 6,
+      "liquorItemId": 1,
+      "date": "2026-12-29",
+      "type": "ADJUST",
+      "quantity": "1.00",
+      "unitCost": "114000",
+      "totalCost": "114000",
+      "memo": "삼성 > 방이 이동",
+      "createdBy": 6,
+      "createdAt": "2026-12-29 13:47:57",
+      "updatedAt": "2026-12-29 13:47:57"
     }
   ],
   "liquorHiddenItems": [
