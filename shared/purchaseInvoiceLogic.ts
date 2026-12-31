@@ -89,24 +89,36 @@ function containment(a: string, b: string): number {
   return 0.6 + 0.4 * (short.length / long.length);
 }
 
+/** 이름을 "구분 이름(core)"과 "연수 표기(years)"로 나눈다. 예: 글랜피딕12y → core 글랜피딕, years [12y] */
+function splitCoreAndYears(norm: string): { core: string; years: string[] } {
+  const years = norm.match(/\d+y/g) ?? [];
+  return { core: norm.replace(/\d+y/g, ""), years };
+}
+
 /**
  * 명세서 품명 → 우리 품목 후보(점수 높은 순, 최대 3개).
- * 용량이 양쪽에 다 있고 서로 다르면 후보에서 제외한다(500ml와 700ml를 섞지 않기 위해).
+ * 1) 구분 이름(core) 전체를 비교한다. "글렌"처럼 여러 품목에 공통인 앞부분만 같으면 후보가 되지 않는다
+ *    (글렌피딕 ≠ 글렌리벳).
+ * 2) 연수가 양쪽에 있는데 다르면 제외한다(12년 ≠ 15년).
+ * 3) 용량이 양쪽에 있는데 다르면 제외한다(500ml ≠ 700ml). 논알콜과 일반 맥주도 섞지 않는다.
  */
 export function matchCandidates(
   rawName: string,
   volumeMl: number,
   items: { id: number; name: string }[],
 ): MatchCandidate[] {
-  const rawNorm = normalizeName(rawName);
+  const raw = splitCoreAndYears(normalizeName(rawName));
   const rawVol = volumeMl || extractVolumeMl(rawName);
   const scored: MatchCandidate[] = [];
   for (const it of items) {
     const itVol = extractVolumeMl(it.name);
     if (rawVol && itVol && rawVol !== itVol) continue;
-    const itNorm = normalizeName(it.name);
-    if (isNonAlcohol(rawName) !== isNonAlcohol(it.name)) continue; // 논알콜과 일반 맥주는 섞지 않는다
-    const s = Math.max(similarity(rawNorm, itNorm), containment(rawNorm, itNorm));
+    if (isNonAlcohol(rawName) !== isNonAlcohol(it.name)) continue;
+    const cand = splitCoreAndYears(normalizeName(it.name));
+    if (raw.years.length && cand.years.length && !raw.years.some((y) => cand.years.includes(y))) continue;
+    let s = Math.max(similarity(raw.core, cand.core), containment(raw.core, cand.core));
+    // 한쪽에만 연수가 적혀 있으면 확신이 조금 낮다
+    if (raw.years.length !== cand.years.length && (raw.years.length === 0 || cand.years.length === 0)) s *= 0.95;
     if (s >= 0.55) scored.push({ id: it.id, name: it.name, score: Math.round(s * 1000) / 1000 });
   }
   scored.sort((x, y) => y.score - x.score);

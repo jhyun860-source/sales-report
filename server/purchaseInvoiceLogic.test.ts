@@ -111,6 +111,38 @@ describe("위스키 이름 맞추기 (실제 품목 표기: 글랜피딕 12y)", 
   });
 });
 
+describe("글렌 계열 구분 (앞 글렌 + 뒤 구분 단어 + 연수)", () => {
+  const g = [
+    { id: 1, name: "글랜피딕 12y (700ml)" },
+    { id: 2, name: "글랜피딕 15y (700ml)" },
+    { id: 3, name: "글랜리벳 12y (700ml)" },
+    { id: 4, name: "글랜버기 12y (700ml)" },
+    { id: 5, name: "글랜모렌지 시그넷" },
+  ];
+  it("글렌 뒤의 피딕/리벳으로 구분한다", () => {
+    expect(pickAutoMatch(matchCandidates("글렌피딕 12년 700ml", 700, g))?.id).toBe(1);
+    expect(pickAutoMatch(matchCandidates("글렌리벳 12년 700ml", 700, g))?.id).toBe(3);
+    expect(pickAutoMatch(matchCandidates("글렌버기 12년", 700, g))?.id).toBe(4);
+  });
+  it("글렌만 같고 뒤가 다른 품목은 후보에도 올리지 않는다", () => {
+    const c = matchCandidates("글렌리벳 12년", 700, g);
+    expect(c.map((x) => x.id)).toEqual([3]);
+  });
+  it("연수가 다르면(12년 vs 15년) 제외한다", () => {
+    const c = matchCandidates("글렌피딕 12년", 700, g);
+    expect(c.map((x) => x.id)).toEqual([1]);
+    expect(matchCandidates("글렌피딕 15년", 700, g).map((x) => x.id)).toEqual([2]);
+  });
+  it("목록에 없는 글렌 품목은 비슷한 글렌 품목으로 억지로 맞추지 않는다", () => {
+    expect(matchCandidates("글렌알라키 12년", 700, g)).toEqual([]);
+  });
+  it("연수가 안 적혀 있으면 연수별 후보를 보여주고 자동 선택은 하지 않는다", () => {
+    const c = matchCandidates("글렌피딕", 700, g);
+    expect(c.map((x) => x.id).sort((p, q) => p - q)).toEqual([1, 2]);
+    expect(pickAutoMatch(c)).toBeNull();
+  });
+});
+
 describe("맥주 박스 수량 변환", () => {
   it("2.0 = 2박스 = 48병 (호가든·기네스·하이네켄·카스 24병)", () => {
     expect(convertQuantity("2.0", 2, "호가든").quantity).toBe(48);
