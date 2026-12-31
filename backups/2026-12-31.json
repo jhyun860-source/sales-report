@@ -203640,8 +203640,8 @@
       "id": 60001,
       "branchId": 2,
       "liquorItemId": 44,
-      "currentStock": "1.00",
-      "updatedAt": "2026-12-30 17:15:08"
+      "currentStock": "6.00",
+      "updatedAt": "2026-12-31 07:56:01"
     },
     {
       "id": 90001,
@@ -284865,6 +284865,20 @@
       "createdBy": 6,
       "createdAt": "2026-12-31 02:16:57",
       "updatedAt": "2026-12-31 02:16:57"
+    },
+    {
+      "id": 12873814,
+      "branchId": 2,
+      "liquorItemId": 44,
+      "date": "2026-12-31",
+      "type": "IN",
+      "quantity": "5.00",
+      "unitCost": "90000",
+      "totalCost": "450000",
+      "memo": null,
+      "createdBy": 6,
+      "createdAt": "2026-12-31 07:56:01",
+      "updatedAt": "2026-12-31 07:56:01"
     }
   ],
   "liquorHiddenItems": [
