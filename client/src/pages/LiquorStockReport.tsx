@@ -816,8 +816,6 @@ function NavTabs({ tab, setTab, isAdmin }: any) {
 }
 
 function HomePanel({ openNewProduct, openAction, setTab }: any) {
-  const [, navigatePurchase] = useLocation();
-  const purchaseStatus = trpc.purchaseInvoice.status.useQuery(undefined, { retry: false });
   return <div className="space-y-4">
     <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
       <button onClick={() => setTab("items")} className="w-full flex items-center gap-3 h-12 px-2 rounded-xl bg-slate-50 text-left"><Search size={22} className="text-slate-400" /><span className="text-slate-400 text-lg">제품 검색</span></button>
@@ -829,7 +827,6 @@ function HomePanel({ openNewProduct, openAction, setTab }: any) {
     <div className="bg-white rounded-2xl p-5 shadow-sm border border-slate-100">
       <div className="text-2xl font-black mb-5">입고 / 출고</div>
       <ActionMenuButton type="IN" label="입고하기" onClick={() => openAction("IN")} />
-      {purchaseStatus.data?.enabled && <button onClick={() => navigatePurchase("/liquor-stock/purchase-invoice")} className="w-full flex items-center justify-between h-14"><span className="flex items-center gap-3 text-lg font-bold">📷 명세서 사진으로 입고 (시험)</span><span className="text-slate-400 text-2xl">›</span></button>}
       <ActionMenuButton type="OUT" label="출고하기" onClick={() => openAction("OUT")} />
       <ActionMenuButton type="ADJUST" label="조정하기" onClick={() => openAction("ADJUST")} />
     </div>
@@ -956,6 +953,8 @@ function SortSelect({ sortMode, setSortMode }: any) {
 
 function TransactionScreen(props: any) {
   const { mode, setMode, close, date, setDate, selectedBranch, branches, isAdmin, effectiveBranchId, setSelectedBranchId, search, setSearch, category, setCategory, items, stockByItem, getCartQty, changeCartQty, setCartQty, previewStock, cart, cartItemName, removeCartItem, memo, setMemo, submitCart, isSaving } = props;
+  const [, navigatePurchase] = useLocation();
+  const purchaseStatus = trpc.purchaseInvoice.status.useQuery({ branchId: effectiveBranchId }, { enabled: mode === "IN", retry: false });
   const title = mode === "OUT" ? "출고" : mode === "IN" ? "입고" : "조정";
   const accentClass = mode === "OUT" ? "text-red-500" : mode === "IN" ? "text-emerald-600" : "text-slate-700";
   const lineClass = mode === "OUT" ? "bg-red-400" : mode === "IN" ? "bg-emerald-500" : "bg-slate-400";
@@ -966,6 +965,9 @@ function TransactionScreen(props: any) {
       <div className="max-w-3xl mx-auto px-4 py-5 space-y-4">
         <div className={`text-4xl font-black ${accentClass}`}>{title}</div>
         <div className={`h-1 rounded-full ${lineClass}`} />
+        {mode === "IN" && purchaseStatus.data?.enabled && (
+          <button onClick={() => navigatePurchase(`/liquor-stock/purchase-invoice${effectiveBranchId ? `?branchId=${effectiveBranchId}` : ""}`)} className="w-full h-14 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-700 font-black text-lg">📷 명세서 사진으로 입고 (시험)</button>
+        )}
 
         <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
           <InfoRow
