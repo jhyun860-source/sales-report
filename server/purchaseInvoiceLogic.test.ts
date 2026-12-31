@@ -56,6 +56,33 @@ const ok: InvoiceDraft = {
   grandTotal: 858000,
 };
 
+describe("맥주 이름 맞추기 (실제 품목 이름 기준)", () => {
+  const beer = [
+    { id: 10, name: "한맥 (생맥주)" },
+    { id: 11, name: "한맥 생맥주" },
+    { id: 12, name: "켈리(생맥주)" },
+    { id: 13, name: "켈리" },
+    { id: 14, name: "버드와이저(생맥주)" },
+    { id: 15, name: "카스 논알콜맥주" },
+    { id: 16, name: "하이네켄" },
+  ];
+  it("'생맥'처럼 줄여 적어도 생맥주로 맞춘다", () => {
+    expect(pickAutoMatch(matchCandidates("켈리 생맥 20L", 20000, beer))?.id).toBe(12);
+  });
+  it("브랜드만 적혀 있으면 후보를 보여주되, 같은 이름이 둘이면 자동 선택하지 않는다", () => {
+    const c = matchCandidates("한맥 20L", 20000, beer);
+    expect(c.map((x) => x.id).sort()).toEqual([10, 11]);
+    expect(pickAutoMatch(c)).toBeNull();
+  });
+  it("논알콜 맥주와 일반 맥주를 섞지 않는다", () => {
+    expect(matchCandidates("카스 생맥주 20L", 20000, beer).some((x) => x.id === 15)).toBe(false);
+    expect(matchCandidates("카스 논알콜", 0, beer).map((x) => x.id)).toEqual([15]);
+  });
+  it("브랜드가 다르면 자동 선택하지 않는다", () => {
+    expect(pickAutoMatch(matchCandidates("카스 생맥주 20L", 20000, beer))).toBeNull();
+  });
+});
+
 describe("검산", () => {
   it("맞는 명세서는 경고가 없다", () => {
     expect(validateInvoice(ok, "2026-12-31")).toEqual([]);

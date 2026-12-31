@@ -185,7 +185,7 @@ export default function PurchaseInvoiceRegister() {
             <div key={i} className="bg-white rounded-2xl p-3 shadow-sm border border-slate-100 space-y-2">
               <div className="text-xs text-slate-400">{i + 1}번째 줄 · 명세서에 적힌 이름: {l.rawName || "(읽지 못함)"}</div>
               <label className="text-xs text-slate-500 block">입고할 품목
-                <select className={inputCls} disabled={!editing} value={l.matchedItemId ?? ""}
+                <select className={inputCls} value={l.matchedItemId ?? ""}
                   onChange={(e) => setLine(i, { matchedItemId: e.target.value ? Number(e.target.value) : null })}>
                   <option value="">(선택 안 됨)</option>
                   {l.candidates.length > 0 && (
@@ -198,6 +198,18 @@ export default function PurchaseInvoiceRegister() {
                   </optgroup>
                 </select>
               </label>
+              {l.matchedItemId ? (
+                <div className="text-xs text-emerald-600 font-bold">✓ 맞춘 품목입니다. 다르면 위에서 바꿔주세요.</div>
+              ) : l.candidates.length > 0 ? (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-xs text-red-500 font-bold">품목을 골라주세요:</span>
+                  {l.candidates.map((cd) => (
+                    <button key={cd.id} onClick={() => setLine(i, { matchedItemId: cd.id })} className="h-8 px-2.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-black">{cd.name}</button>
+                  ))}
+                </div>
+              ) : (
+                <div className="text-xs text-red-500 font-bold">비슷한 품목을 찾지 못했습니다. 위 목록에서 직접 골라주세요.</div>
+              )}
               <label className="text-xs text-slate-500 block">수량
                 <input className={inputCls} inputMode="decimal" disabled={!editing} value={l.quantity} onChange={(e) => setLine(i, { quantity: Number(e.target.value) || 0 })} />
               </label>

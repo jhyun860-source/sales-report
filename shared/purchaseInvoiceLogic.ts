@@ -41,7 +41,8 @@ export function normalizeName(text: string): string {
     .replace(/\d{2,4}\s*(ml|cc|㎖)/g, "")
     .replace(/\d+(\.\d+)?\s*(l|ℓ|리터)(?![a-z])/g, "")
     .replace(/[()\[\]{}·・.,_\-/\\'"`~!@#$%^&*+=|:;<>?]/g, "")
-    .replace(/\s+/g, "");
+    .replace(/\s+/g, "")
+    .replace(/생맥(?!주)/g, "생맥주");
 }
 
 function bigrams(s: string): string[] {
@@ -71,6 +72,17 @@ export function similarity(a: string, b: string): number {
   return (2 * hit) / (A.length + B.length);
 }
 
+function isNonAlcohol(text: string): boolean {
+  return /논알콜|논알코올|무알콜|무알코올|0\.0/.test(String(text || "").toLowerCase().replace(/\s+/g, ""));
+}
+
+/** 한쪽 이름이 다른 쪽 안에 들어 있으면(예: "한맥" ⊂ "한맥생맥주") 0.6~1 점수 */
+function containment(a: string, b: string): number {
+  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+  if (short.length < 2 || !long.includes(short)) return 0;
+  return 0.6 + 0.4 * (short.length / long.length);
+}
+
 /**
  * 명세서 품명 → 우리 품목 후보(점수 높은 순, 최대 3개).
  * 용량이 양쪽에 다 있고 서로 다르면 후보에서 제외한다(500ml와 700ml를 섞지 않기 위해).
@@ -86,18 +98,20 @@ export function matchCandidates(
   for (const it of items) {
     const itVol = extractVolumeMl(it.name);
     if (rawVol && itVol && rawVol !== itVol) continue;
-    const s = similarity(rawNorm, normalizeName(it.name));
-    if (s >= 0.45) scored.push({ id: it.id, name: it.name, score: Math.round(s * 1000) / 1000 });
+    const itNorm = normalizeName(it.name);
+    if (isNonAlcohol(rawName) !== isNonAlcohol(it.name)) continue; // 논알콜과 일반 맥주는 섞지 않는다
+    const s = Math.max(similarity(rawNorm, itNorm), containment(rawNorm, itNorm));
+    if (s >= 0.55) scored.push({ id: it.id, name: it.name, score: Math.round(s * 1000) / 1000 });
   }
   scored.sort((x, y) => y.score - x.score);
   return scored.slice(0, 3);
 }
 
-/** 자동 선택은 1등이 충분히 높고 2등과 차이가 클 때만. 아니면 점장이 직접 고른다. */
+/** 자동 선택은 1등이 0.7 이상이고 2등과 0.1 이상 차이날 때만. 아니면 점장이 추천 후보 중에서 고른다. */
 export function pickAutoMatch(cands: MatchCandidate[]): MatchCandidate | null {
   if (!cands.length) return null;
   const [first, second] = cands;
-  if (first.score < 0.85) return null;
+  if (first.score < 0.7) return null;
   if (second && first.score - second.score < 0.1) return null;
   return first;
 }
