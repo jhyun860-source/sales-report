@@ -39,11 +39,16 @@ export function extractVolumeMl(text: string): number {
 export function normalizeName(text: string): string {
   return String(text || "")
     .toLowerCase()
+    // 숙성 연수 표기 통일: 12년 / 12년산 / 12yo / 12 years → 12y
+    .replace(/(\d+)\s*(년산|년|yo|years?)/g, "$1y")
     .replace(/\d{2,4}\s*(ml|cc|㎖)/g, "")
     .replace(/\d+(\.\d+)?\s*(l|ℓ|리터)(?![a-z])/g, "")
     .replace(/[()\[\]{}·・.,_\-/\\'"`~!@#$%^&*+=|:;<>?]/g, "")
     .replace(/\s+/g, "")
-    .replace(/생맥(?!주)/g, "생맥주");
+    .replace(/생맥(?!주)/g, "생맥주")
+    // 외래어 표기 차이 통일: 글렌/글랜, 맥켈란/맥캘란
+    .replace(/[렌랜]/g, "랜")
+    .replace(/[켈캘]/g, "캘");
 }
 
 function bigrams(s: string): string[] {

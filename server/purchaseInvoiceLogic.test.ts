@@ -24,7 +24,7 @@ describe("용량 추출", () => {
     expect(extractVolumeMl("발렌타인 17년")).toBe(0);
   });
   it("비교용 이름에서 용량·기호를 뺀다", () => {
-    expect(normalizeName("글렌피딕 12년 (700ml)")).toBe("글렌피딕12년");
+    expect(normalizeName("글렌피딕 12년 (700ml)")).toBe("글랜피딕12y");
   });
 });
 
@@ -81,6 +81,33 @@ describe("맥주 이름 맞추기 (실제 품목 이름 기준)", () => {
   });
   it("브랜드가 다르면 자동 선택하지 않는다", () => {
     expect(pickAutoMatch(matchCandidates("카스 생맥주 20L", 20000, beer))).toBeNull();
+  });
+});
+
+describe("위스키 이름 맞추기 (실제 품목 표기: 글랜피딕 12y)", () => {
+  const w = [
+    { id: 9, name: "글랜피딕 12y (500ml)" },
+    { id: 11, name: "글랜피딕 12y (700ml)" },
+    { id: 12, name: "글랜피딕 15y (700ml)" },
+    { id: 15, name: "글랜모렌지 시그넷" },
+    { id: 16, name: "글랜모렌지 오리지널" },
+    { id: 30, name: "맥켈란 12y (700ml)" },
+  ];
+  it("글렌/글랜, 12년/12y 표기가 달라도 같은 품목으로 맞춘다", () => {
+    expect(pickAutoMatch(matchCandidates("글렌피딕 12년 700ml", 700, w))?.id).toBe(11);
+    expect(pickAutoMatch(matchCandidates("글렌피딕 12년", 500, w))?.id).toBe(9);
+  });
+  it("시그넷만 적혀 있어도 글랜모렌지 시그넷을 찾는다", () => {
+    expect(pickAutoMatch(matchCandidates("글렌모렌지 시그넷 700ml", 700, w))?.id).toBe(15);
+    expect(matchCandidates("시그넷", 0, w)[0]?.id).toBe(15);
+  });
+  it("맥캘란/맥켈란 표기 차이도 맞춘다", () => {
+    expect(pickAutoMatch(matchCandidates("맥캘란 12년 700ml", 700, w))?.id).toBe(30);
+  });
+  it("용량을 모르면 500/700을 자동으로 고르지 않고 후보로 보여준다", () => {
+    const c = matchCandidates("글렌피딕 12년", 0, w);
+    expect(c.slice(0, 2).map((x) => x.id).sort((p, q) => p - q)).toEqual([9, 11]);
+    expect(pickAutoMatch(c)).toBeNull();
   });
 });
 
