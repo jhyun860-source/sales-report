@@ -176,24 +176,15 @@ export default function PurchaseInvoiceRegister() {
       {lines && (
         <div className="space-y-3">
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-100 space-y-2">
-            <div className="grid grid-cols-2 gap-2">
-              <label className="text-xs text-slate-500">거래처
-                <input className={inputCls} disabled={!editing} value={header.supplierName} onChange={(e) => setHeader({ ...header, supplierName: e.target.value })} />
-              </label>
-              <label className="text-xs text-slate-500">거래일 (YYYY-MM-DD)
-                <input className={inputCls} disabled={!editing} value={header.invoiceDate} onChange={(e) => setHeader({ ...header, invoiceDate: e.target.value })} />
-              </label>
-              <label className="text-xs text-slate-500 col-span-2">전표번호
-                <input className={inputCls} disabled={!editing} value={header.invoiceNo} onChange={(e) => setHeader({ ...header, invoiceNo: e.target.value })} />
-              </label>
-            </div>
+            <label className="text-xs text-slate-500 block">입고 날짜 (YYYY-MM-DD)
+              <input className={inputCls} disabled={!editing} value={header.invoiceDate} onChange={(e) => setHeader({ ...header, invoiceDate: e.target.value })} />
+            </label>
           </div>
 
           {lines.map((l, i) => (
             <div key={i} className="bg-white rounded-2xl p-3 shadow-sm border border-slate-100 space-y-2">
-              <div className="text-xs text-slate-400">{i + 1}번째 줄 · 명세서 품명</div>
-              <input className={inputCls} disabled={!editing} value={l.rawName} onChange={(e) => setLine(i, { rawName: e.target.value })} />
-              <label className="text-xs text-slate-500 block">우리 품목
+              <div className="text-xs text-slate-400">{i + 1}번째 줄 · 명세서에 적힌 이름: {l.rawName || "(읽지 못함)"}</div>
+              <label className="text-xs text-slate-500 block">입고할 품목
                 <select className={inputCls} disabled={!editing} value={l.matchedItemId ?? ""}
                   onChange={(e) => setLine(i, { matchedItemId: e.target.value ? Number(e.target.value) : null })}>
                   <option value="">(선택 안 됨)</option>
