@@ -3,16 +3,12 @@ import { useLocation } from "wouter";
 import { toast } from "sonner";
 import { trpc } from "@/lib/trpc";
 import { useStoreAuth } from "@/hooks/useStoreAuth";
-import { validateInvoice, type InvoiceDraft, type MatchCandidate } from "@shared/purchaseInvoiceLogic";
+import type { InvoiceDraft, MatchCandidate } from "@shared/purchaseInvoiceLogic";
 
 // 주류 입고 거래명세서 (개발 1단계): 사진 → AI가 읽은 결과 확인·수정. 아직 재고에 반영하거나 저장하지 않는다.
 
 type Line = InvoiceDraft["lines"][number] & { candidates: MatchCandidate[]; matchedItemId: number | null };
 
-function todayString() {
-  const d = new Date(Date.now() + 9 * 3600 * 1000);
-  return d.toISOString().slice(0, 10);
-}
 function getQueryParam(name: string) {
   return new URLSearchParams(window.location.search).get(name);
 }
@@ -42,8 +38,6 @@ function resizeToBase64(file: File): Promise<string> {
   });
 }
 
-const fmt = (n: number) => Number(n || 0).toLocaleString("ko-KR");
-
 export default function PurchaseInvoiceRegister() {
   const [, navigate] = useLocation();
   const { user, loading } = useStoreAuth();
@@ -62,7 +56,6 @@ export default function PurchaseInvoiceRegister() {
   const [busy, setBusy] = useState(false);
   const [header, setHeader] = useState({ supplierName: "", invoiceDate: "", invoiceNo: "" });
   const [lines, setLines] = useState<Line[] | null>(null);
-  const [totals, setTotals] = useState({ supplyTotal: 0, vatTotal: 0, grandTotal: 0 });
   const [serverWarnings, setServerWarnings] = useState<string[]>([]);
   const [editing, setEditing] = useState(false);
 
@@ -91,7 +84,6 @@ export default function PurchaseInvoiceRegister() {
       });
       setHeader({ supplierName: res.draft.supplierName, invoiceDate: res.draft.invoiceDate, invoiceNo: res.draft.invoiceNo });
       setLines(res.draft.lines as Line[]);
-      setTotals({ supplyTotal: res.draft.supplyTotal, vatTotal: res.draft.vatTotal, grandTotal: res.draft.grandTotal });
       setServerWarnings(res.warnings);
       setEditing(false);
     } catch (e: any) {
@@ -99,15 +91,18 @@ export default function PurchaseInvoiceRegister() {
     }
   }
 
-  // 수정하면 검산을 화면에서 바로 다시 한다
+  // 화면에서 바로 확인하는 것: 날짜, 품목 맞춤, 수량
   const liveWarnings = useMemo(() => {
     if (!lines) return [];
-    const draft: InvoiceDraft = { ...header, lines, ...totals };
-    const w = validateInvoice(draft, todayString());
+    const w: string[] = [];
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(header.invoiceDate)) w.push("거래일을 입력해주세요 (YYYY-MM-DD).");
+    if (!lines.length) w.push("입고할 품목이 없습니다.");
     if (lines.some((l) => !l.matchedItemId)) w.push("우리 품목과 맞추지 못한 줄이 있습니다. 품목을 직접 골라주세요.");
-    if (serverWarnings.some((s) => s.includes("부가세 포함"))) w.push("인쇄된 단가가 부가세 포함으로 보입니다. 단가 기준(공급가)과 맞는지 확인해주세요.");
+    if (lines.some((l) => !(l.quantity > 0))) w.push("수량이 0인 줄이 있습니다.");
     return w;
-  }, [lines, header, totals, serverWarnings]);
+  }, [lines, header]);
+  // 사진을 읽을 때 금액 검산에서 나온 확인 사항 (금액은 화면에 보이지 않지만 수량이 잘못 읽혔는지 알려준다)
+  const readWarnings = useMemo(() => serverWarnings.filter((x) => !x.includes("자동으로 맞추지 못한")), [serverWarnings]);
 
   const setLine = (i: number, patch: Partial<Line>) => setLines((ls) => (ls ? ls.map((l, k) => (k === i ? { ...l, ...patch } : l)) : ls));
   const reset = () => {
@@ -212,43 +207,26 @@ export default function PurchaseInvoiceRegister() {
                   </optgroup>
                 </select>
               </label>
-              <div className="grid grid-cols-3 gap-2">
-                <label className="text-xs text-slate-500">수량
-                  <input className={inputCls} inputMode="decimal" disabled={!editing} value={l.quantity} onChange={(e) => setLine(i, { quantity: Number(e.target.value) || 0 })} />
-                </label>
-                <label className="text-xs text-slate-500">단가(공급가)
-                  <input className={inputCls} inputMode="numeric" disabled={!editing} value={l.unitPrice} onChange={(e) => setLine(i, { unitPrice: Number(e.target.value) || 0 })} />
-                </label>
-                <label className="text-xs text-slate-500">공급가액
-                  <input className={inputCls} inputMode="numeric" disabled={!editing} value={l.supplyAmount} onChange={(e) => setLine(i, { supplyAmount: Number(e.target.value) || 0 })} />
-                </label>
-              </div>
+              <label className="text-xs text-slate-500 block">수량
+                <input className={inputCls} inputMode="decimal" disabled={!editing} value={l.quantity} onChange={(e) => setLine(i, { quantity: Number(e.target.value) || 0 })} />
+              </label>
               {editing && <button className="text-xs text-red-500 font-bold" onClick={() => setLines((ls) => (ls ? ls.filter((_, k) => k !== i) : ls))}>이 줄 삭제</button>}
             </div>
           ))}
 
-          <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-100 space-y-2">
-            <div className="grid grid-cols-3 gap-2">
-              <label className="text-xs text-slate-500">공급가액 합계
-                <input className={inputCls} inputMode="numeric" disabled={!editing} value={totals.supplyTotal} onChange={(e) => setTotals({ ...totals, supplyTotal: Number(e.target.value) || 0 })} />
-              </label>
-              <label className="text-xs text-slate-500">부가세
-                <input className={inputCls} inputMode="numeric" disabled={!editing} value={totals.vatTotal} onChange={(e) => setTotals({ ...totals, vatTotal: Number(e.target.value) || 0 })} />
-              </label>
-              <label className="text-xs text-slate-500">합계금액
-                <input className={inputCls} inputMode="numeric" disabled={!editing} value={totals.grandTotal} onChange={(e) => setTotals({ ...totals, grandTotal: Number(e.target.value) || 0 })} />
-              </label>
+          {readWarnings.length > 0 && (
+            <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 text-sm text-amber-800 space-y-1">
+              <div className="font-black">사진을 읽을 때 확인된 점 (수정했다면 무시해도 됩니다)</div>
+              {readWarnings.map((w, i) => <div key={i}>• {w}</div>)}
             </div>
-            <div className="text-sm text-slate-500">읽은 합계 {fmt(totals.grandTotal)}원</div>
-          </div>
-
+          )}
           {liveWarnings.length > 0 ? (
             <div className="rounded-xl bg-red-50 border border-red-200 p-3 text-sm text-red-700 space-y-1">
               <div className="font-black">확인이 필요합니다</div>
               {liveWarnings.map((w, i) => <div key={i}>• {w}</div>)}
             </div>
           ) : (
-            <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-sm text-emerald-700 font-bold">검산 결과 이상이 없습니다</div>
+            <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-sm text-emerald-700 font-bold">날짜·품목·수량 확인 결과 이상이 없습니다</div>
           )}
 
           <div className="grid grid-cols-3 gap-2">
