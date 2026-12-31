@@ -10,6 +10,7 @@ import AdminDashboard from "./pages/AdminDashboard";
 import AdminManage from "./pages/AdminManage";
 import Login from "./pages/Login";
 import TableReport from "./pages/TableReport";
+import PurchaseInvoiceRegister from "./pages/PurchaseInvoiceRegister";
 import StaffIncentiveStats from "./pages/StaffIncentiveStats";
 import AttendanceSheet from "./pages/AttendanceSheet";
 import LiquorStockReport from "./pages/LiquorStockReport";
@@ -26,6 +27,7 @@ function Router() {
       {/* 직원(주류 전용) 계정도 접근 가능한 페이지 */}
       <Route path={"/login"} component={Login} />
       <Route path={"/liquor-stock"} component={LiquorStockReport} />
+      <Route path={"/liquor-stock/purchase-invoice"} component={PurchaseInvoiceRegister} />
 
       {/* 아래는 매니저/관리자 전용 — 직원 계정은 주류 화면으로 되돌립니다 */}
       <Route path={"/"}>

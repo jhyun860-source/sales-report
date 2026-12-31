@@ -41,6 +41,7 @@ import { calculateDailySettlement, saveDailySettlementRecord, calculateLiquorCos
 import { settlementRouter } from "./settlementRouter";
 import { branchSettingsRouter } from "./branchSettingsRouter";
 import { staffAdminRouter } from "./staffAdminRouter";
+import { purchaseInvoiceRouter } from "./purchaseInvoiceRouter";
 import { attendanceRouter } from "./attendanceRouter";
 
 
@@ -5795,6 +5796,7 @@ ${pinkGuide}${userExcludeNote}${examplesGuide}`,
       }),
   }),
   settlement: settlementRouter,
+  purchaseInvoice: purchaseInvoiceRouter,
   branchSettings: branchSettingsRouter,
   staffAdmin: staffAdminRouter,
   attendance: attendanceRouter,

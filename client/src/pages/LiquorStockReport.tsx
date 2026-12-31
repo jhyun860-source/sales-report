@@ -816,6 +816,8 @@ function NavTabs({ tab, setTab, isAdmin }: any) {
 }
 
 function HomePanel({ openNewProduct, openAction, setTab }: any) {
+  const [, navigatePurchase] = useLocation();
+  const purchaseStatus = trpc.purchaseInvoice.status.useQuery(undefined, { retry: false });
   return <div className="space-y-4">
     <div className="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
       <button onClick={() => setTab("items")} className="w-full flex items-center gap-3 h-12 px-2 rounded-xl bg-slate-50 text-left"><Search size={22} className="text-slate-400" /><span className="text-slate-400 text-lg">제품 검색</span></button>
@@ -827,6 +829,7 @@ function HomePanel({ openNewProduct, openAction, setTab }: any) {
     <div className="bg-white rounded-2xl p-5 shadow-sm border border-slate-100">
       <div className="text-2xl font-black mb-5">입고 / 출고</div>
       <ActionMenuButton type="IN" label="입고하기" onClick={() => openAction("IN")} />
+      {purchaseStatus.data?.enabled && <button onClick={() => navigatePurchase("/liquor-stock/purchase-invoice")} className="w-full flex items-center justify-between h-14"><span className="flex items-center gap-3 text-lg font-bold">📷 명세서 사진으로 입고 (시험)</span><span className="text-slate-400 text-2xl">›</span></button>}
       <ActionMenuButton type="OUT" label="출고하기" onClick={() => openAction("OUT")} />
       <ActionMenuButton type="ADJUST" label="조정하기" onClick={() => openAction("ADJUST")} />
     </div>
