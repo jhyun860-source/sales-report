@@ -25,7 +25,9 @@ function featureState() {
   const enabled = process.env.PURCHASE_INVOICE_ENABLED === "1";
   const raw = (process.env.PURCHASE_INVOICE_BRANCHES || "3").split(",");
   const branches = raw.map((s) => Number(s.trim())).filter((n) => Number.isInteger(n) && n > 0);
-  return { enabled, branches };
+  // 기본은 관리자 계정만. PURCHASE_INVOICE_ADMIN_ONLY=0 으로 지점 점장에게도 열 수 있다.
+  const adminOnly = process.env.PURCHASE_INVOICE_ADMIN_ONLY !== "0";
+  return { enabled, branches, adminOnly };
 }
 
 async function parseStoreCookie(cookieHeader: string | undefined, authHeader?: string) {
@@ -76,6 +78,7 @@ export const purchaseInvoiceRouter = router({
       const st = featureState();
       if (!st.enabled) return { enabled: false, maxPages: MAX_PAGES };
       const account = await requireAccount(ctx);
+      if (st.adminOnly && account.role !== "admin") return { enabled: false, maxPages: MAX_PAGES };
       const branchId = effectiveBranch(account, input?.branchId);
       // 관리자가 지점을 아직 안 골랐으면 켜진 기능만 알려주고, 실제 사용은 지점 선택 후 판단
       if (account.role === "admin" && !branchId) return { enabled: true, maxPages: MAX_PAGES };
@@ -97,6 +100,9 @@ export const purchaseInvoiceRouter = router({
       const st = featureState();
       if (!st.enabled) throw new TRPCError({ code: "FORBIDDEN", message: "아직 사용할 수 없는 기능입니다" });
       const account = await requireAccount(ctx);
+      if (st.adminOnly && account.role !== "admin") {
+        throw new TRPCError({ code: "FORBIDDEN", message: "아직 사용할 수 없는 기능입니다" });
+      }
       const branchId = effectiveBranch(account, input.branchId);
       if (!branchId) throw new TRPCError({ code: "BAD_REQUEST", message: "지점을 선택해주세요" });
       if (!st.branches.includes(branchId)) {

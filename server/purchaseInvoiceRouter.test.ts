@@ -34,6 +34,21 @@ beforeEach(() => {
   llm.mockResolvedValue({ choices: [{ message: { content: JSON.stringify(aiReply) } }] });
   delete process.env.PURCHASE_INVOICE_BRANCHES;
   process.env.PURCHASE_INVOICE_ENABLED = "1";
+  process.env.PURCHASE_INVOICE_ADMIN_ONLY = "0"; // 기존 시험은 점장 사용을 전제로 하므로 끔
+});
+
+describe("기본값: 관리자 계정만", () => {
+  it("관리자 전용 값이 없으면 삼성점 점장도 막히고 관리자만 쓴다", async () => {
+    delete process.env.PURCHASE_INVOICE_ADMIN_ONLY;
+    const mgr = purchaseInvoiceRouter.createCaller(await ctxFor(1));
+    expect((await mgr.status()).enabled).toBe(false);
+    await expect(mgr.recognize({ images: [img] })).rejects.toThrow("아직 사용할 수 없는");
+    expect(llm).not.toHaveBeenCalled();
+    const admin = purchaseInvoiceRouter.createCaller(await ctxFor(3));
+    expect((await admin.status({ branchId: 3 })).enabled).toBe(true);
+    expect((await admin.status({ branchId: 2 })).enabled).toBe(false);
+    expect((await admin.recognize({ branchId: 3, images: [img] })).saved).toBe(false);
+  });
 });
 
 describe("명세서 인식 (1단계: 저장 없음)", () => {
