@@ -3,11 +3,11 @@ import { useLocation } from "wouter";
 import { toast } from "sonner";
 import { trpc } from "@/lib/trpc";
 import { useStoreAuth } from "@/hooks/useStoreAuth";
-import type { InvoiceDraft, MatchCandidate } from "@shared/purchaseInvoiceLogic";
+import { convertQuantity, type InvoiceDraft, type MatchCandidate } from "@shared/purchaseInvoiceLogic";
 
 // 주류 입고 거래명세서 (개발 1단계): 사진 → AI가 읽은 결과 확인·수정. 아직 재고에 반영하거나 저장하지 않는다.
 
-type Line = InvoiceDraft["lines"][number] & { candidates: MatchCandidate[]; matchedItemId: number | null };
+type Line = InvoiceDraft["lines"][number] & { candidates: MatchCandidate[]; matchedItemId: number | null; qtyOverride?: number };
 
 function getQueryParam(name: string) {
   return new URLSearchParams(window.location.search).get(name);
@@ -57,6 +57,7 @@ export default function PurchaseInvoiceRegister() {
   const [header, setHeader] = useState({ supplierName: "", invoiceDate: "", invoiceNo: "" });
   const [lines, setLines] = useState<Line[] | null>(null);
   const [serverWarnings, setServerWarnings] = useState<string[]>([]);
+  const [itemCount, setItemCount] = useState<number | null>(null);
   const [editing, setEditing] = useState(false);
 
   const maxPages = status.data?.maxPages ?? 5;
@@ -85,6 +86,7 @@ export default function PurchaseInvoiceRegister() {
       setHeader({ supplierName: res.draft.supplierName, invoiceDate: res.draft.invoiceDate, invoiceNo: res.draft.invoiceNo });
       setLines(res.draft.lines as Line[]);
       setServerWarnings(res.warnings);
+      setItemCount((res as any).itemCount ?? null);
       setEditing(false);
     } catch (e: any) {
       toast.error(e?.message || "읽기에 실패했습니다. 다시 시도해주세요");
@@ -98,12 +100,20 @@ export default function PurchaseInvoiceRegister() {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(header.invoiceDate)) w.push("거래일을 입력해주세요 (YYYY-MM-DD).");
     if (!lines.length) w.push("입고할 품목이 없습니다.");
     if (lines.some((l) => !l.matchedItemId)) w.push("우리 품목과 맞추지 못한 줄이 있습니다. 품목을 직접 골라주세요.");
-    if (lines.some((l) => !(l.quantity > 0))) w.push("수량이 0인 줄이 있습니다.");
+    if (lines.some((l) => !(finalQty(l) > 0))) w.push("수량이 0인 줄이 있습니다.");
+    if (lines.some((l) => l.qtyOverride === undefined && convOf(l).check)) w.push("박스 수량 변환을 확인해야 하는 줄이 있습니다. 노란 안내를 봐주세요.");
     return w;
   }, [lines, header]);
   // 사진을 읽을 때 금액 검산에서 나온 확인 사항 (금액은 화면에 보이지 않지만 수량이 잘못 읽혔는지 알려준다)
   const readWarnings = useMemo(() => serverWarnings.filter((x) => !x.includes("자동으로 맞추지 못한")), [serverWarnings]);
 
+  // 병 단위 최종 수량: 직접 고친 값이 있으면 그 값, 없으면 박스 규칙으로 변환한 값
+  const itemNameOf = (l: Line) =>
+    (branchItems.data?.items ?? []).find((it: any) => it.id === l.matchedItemId)?.name ??
+    l.candidates.find((cd) => cd.id === l.matchedItemId)?.name ??
+    l.rawName;
+  const convOf = (l: Line) => convertQuantity(l.quantityText, l.quantity, itemNameOf(l));
+  const finalQty = (l: Line) => (l.qtyOverride !== undefined ? l.qtyOverride : convOf(l).quantity);
   const setLine = (i: number, patch: Partial<Line>) => setLines((ls) => (ls ? ls.map((l, k) => (k === i ? { ...l, ...patch } : l)) : ls));
   const reset = () => {
     setPages([]);
@@ -211,12 +221,18 @@ export default function PurchaseInvoiceRegister() {
                 <div className="text-xs text-red-500 font-bold">비슷한 품목을 찾지 못했습니다. 위 목록에서 직접 골라주세요.</div>
               )}
               <label className="text-xs text-slate-500 block">수량
-                <input className={inputCls} inputMode="decimal" disabled={!editing} value={l.quantity} onChange={(e) => setLine(i, { quantity: Number(e.target.value) || 0 })} />
+                <input className={inputCls} inputMode="decimal" disabled={!editing} value={finalQty(l)} onChange={(e) => setLine(i, { qtyOverride: Number(e.target.value) || 0 })} />
               </label>
+              {l.qtyOverride === undefined && convOf(l).note && (
+                <div className={`text-xs font-bold ${convOf(l).check ? "text-amber-600" : "text-slate-500"}`}>{convOf(l).note}{convOf(l).check ? " (확인해주세요)" : ""}</div>
+              )}
               {editing && <button className="text-xs text-red-500 font-bold" onClick={() => setLines((ls) => (ls ? ls.filter((_, k) => k !== i) : ls))}>이 줄 삭제</button>}
             </div>
           ))}
 
+          {itemCount !== null && (
+            <div className="text-xs text-slate-400 text-center">비교한 우리 품목 {itemCount}개 · 읽은 줄 {lines.length}개</div>
+          )}
           {readWarnings.length > 0 && (
             <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 text-sm text-amber-800 space-y-1">
               <div className="font-black">사진을 읽을 때 확인된 점 (수정했다면 무시해도 됩니다)</div>

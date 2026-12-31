@@ -5,6 +5,7 @@ import {
   matchCandidates,
   pickAutoMatch,
   validateInvoice,
+  convertQuantity,
   type InvoiceDraft,
 } from "../shared/purchaseInvoiceLogic";
 
@@ -80,6 +81,33 @@ describe("맥주 이름 맞추기 (실제 품목 이름 기준)", () => {
   });
   it("브랜드가 다르면 자동 선택하지 않는다", () => {
     expect(pickAutoMatch(matchCandidates("카스 생맥주 20L", 20000, beer))).toBeNull();
+  });
+});
+
+describe("맥주 박스 수량 변환", () => {
+  it("2.0 = 2박스 = 48병 (호가든·기네스·하이네켄·카스 24병)", () => {
+    expect(convertQuantity("2.0", 2, "호가든").quantity).toBe(48);
+    expect(convertQuantity("1.0", 1, "하이네켄").quantity).toBe(24);
+    expect(convertQuantity("1.0", 1, "카스 맥주").quantity).toBe(24);
+  });
+  it("카프리는 박스당 30병", () => {
+    expect(convertQuantity("1.0", 1, "카프리").quantity).toBe(30);
+    expect(convertQuantity("2.0", 2, "카프리").quantity).toBe(60);
+  });
+  it("0.2 = 2병", () => {
+    const r = convertQuantity("0.2", 0.2, "기네스");
+    expect(r.quantity).toBe(2);
+    expect(r.check).toBe(false);
+  });
+  it("소수점 아래가 두 자리 이상이면 확인 표시", () => {
+    const r = convertQuantity("1.12", 1.12, "호가든");
+    expect(r.quantity).toBe(36);
+    expect(r.check).toBe(true);
+  });
+  it("대상이 아닌 품목·논알콜은 변환하지 않는다", () => {
+    expect(convertQuantity("2.0", 2, "글렌피딕 12년").quantity).toBe(2);
+    expect(convertQuantity("2.0", 2, "카스 논알콜맥주").quantity).toBe(2);
+    expect(convertQuantity("2.0", 2, "버드와이저(생맥주)").quantity).toBe(2);
   });
 });
 

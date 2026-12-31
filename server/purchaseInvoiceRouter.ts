@@ -131,7 +131,7 @@ export const purchaseInvoiceRouter = router({
           "거래처(공급자), 거래일자, 전표번호, 품목별 줄(품명·용량·수량·단가·공급가액·부가세·줄 합계), 전체 공급가액 합계·부가세 합계·합계금액을 있는 그대로 옮겨 적어주세요.\n" +
           "규칙: 1) 보이는 숫자를 그대로 쓰고 계산해서 만들지 마세요. 읽을 수 없으면 0 또는 빈 문자열로 두세요. " +
           "2) 금액은 쉼표·원 표시 없는 정수. 3) 거래일은 YYYY-MM-DD. 4) 용량은 품명에 보이는 ml 값(0.7L는 700)이고 없으면 0. " +
-          "5) 인쇄된 단가가 부가세 포함 금액으로 보이면 priceIncludesVat를 true로. 6) 여러 장에 걸친 같은 줄을 중복해서 쓰지 마세요.",
+          "5) quantityText에는 수량을 인쇄된 모양 그대로(예: 2.0, 0.2, 12) 문자열로 쓰세요. 6) 인쇄된 단가가 부가세 포함 금액으로 보이면 priceIncludesVat를 true로. 7) 여러 장에 걸친 같은 줄을 중복해서 쓰지 마세요.",
       });
 
       const response = await invokeLLM({
@@ -159,12 +159,13 @@ export const purchaseInvoiceRouter = router({
                       rawName: { type: "string" },
                       volumeMl: { type: "integer" },
                       quantity: { type: "number" },
+                      quantityText: { type: "string" },
                       unitPrice: { type: "integer" },
                       supplyAmount: { type: "integer" },
                       vatAmount: { type: "integer" },
                       lineTotal: { type: "integer" },
                     },
-                    required: ["rawName", "volumeMl", "quantity", "unitPrice", "supplyAmount", "vatAmount", "lineTotal"],
+                    required: ["rawName", "volumeMl", "quantity", "quantityText", "unitPrice", "supplyAmount", "vatAmount", "lineTotal"],
                     additionalProperties: false,
                   },
                 },
@@ -199,6 +200,7 @@ export const purchaseInvoiceRouter = router({
           rawName: String(l.rawName || "").trim(),
           volumeMl: num(l.volumeMl),
           quantity: num(l.quantity),
+          quantityText: String(l.quantityText ?? "").trim(),
           unitPrice: num(l.unitPrice),
           supplyAmount: num(l.supplyAmount),
           vatAmount: num(l.vatAmount),
@@ -235,6 +237,7 @@ export const purchaseInvoiceRouter = router({
       return {
         draft: { ...draft, lines },
         warnings,
+        itemCount: items.length, // 비교에 쓴 우리 품목 수 (0이면 목록을 못 불러온 것)
         ai: { provider: "invokeLLM", confidence: String(ai.confidence || ""), note: String(ai.note || ""), priceIncludesVat: !!ai.priceIncludesVat },
         saved: false as const, // 1단계는 저장하지 않음
       };

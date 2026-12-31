@@ -4,6 +4,7 @@ export type InvoiceLine = {
   rawName: string;
   volumeMl: number; // 0 = 모름
   quantity: number;
+  quantityText?: string; // 명세서에 인쇄된 수량 그대로 (예: "2.0", "0.2")
   unitPrice: number; // 공급가 기준 단가
   supplyAmount: number;
   vatAmount: number;
@@ -155,4 +156,37 @@ export function validateInvoice(d: InvoiceDraft, todayYmd: string): string[] {
   }
   if (d.grandTotal <= 0) w.push("합계금액을 읽지 못했습니다. 마지막 장까지 찍었는지 확인해주세요.");
   return w;
+}
+
+// ---- 맥주 박스 수량 변환 ----
+// 명세서 수량은 박스 기준: "2.0" = 2박스, 소수점 아래 숫자는 낱병 수("0.2" = 2병). 재고는 병 단위.
+// 박스당 병 수: 카프리 30, 호가든·기네스·하이네켄·카스 24 (사장님 확인). 그 외 품목은 변환하지 않는다.
+const BEER_BOX_SIZES: { test: RegExp; size: number }[] = [
+  { test: /카프리/, size: 30 },
+  { test: /호가든|기네스|하이네켄|카스/, size: 24 },
+];
+
+export function boxSizeFor(itemName: string): number {
+  if (isNonAlcohol(itemName)) return 0;
+  for (const b of BEER_BOX_SIZES) if (b.test.test(String(itemName || ""))) return b.size;
+  return 0;
+}
+
+export function convertQuantity(
+  quantityText: string | undefined,
+  fallbackQty: number,
+  itemName: string,
+): { quantity: number; note: string; check: boolean } {
+  const size = boxSizeFor(itemName);
+  if (!size) return { quantity: fallbackQty, note: "", check: false };
+  const t = String(quantityText ?? fallbackQty).trim().replace(/,/g, "");
+  const m = t.match(/^(\d+)(?:\.(\d+))?$/);
+  if (!m) return { quantity: fallbackQty, note: `수량 "${t}"를 박스 표기로 해석하지 못했습니다. 병 수를 직접 입력해주세요.`, check: true };
+  const boxes = Number(m[1]);
+  const frac = m[2];
+  const bottles = frac === undefined ? 0 : Number(frac);
+  const total = boxes * size + bottles;
+  const note = `명세서 ${t} → ${boxes}박스 × ${size}병${bottles ? ` + ${bottles}병` : ""} = ${total}병`;
+  const check = frac !== undefined && (frac.length > 1 || bottles >= size);
+  return { quantity: total, note, check };
 }
