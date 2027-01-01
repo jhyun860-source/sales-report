@@ -48487,6 +48487,41 @@
       "netProfit": "311853",
       "staffCount": 0,
       "partTimeCount": 0
+    },
+    {
+      "id": 10410898,
+      "branchId": 4,
+      "date": "2027-01-01",
+      "posStartAmount": "50000",
+      "cash": "0",
+      "card": "604000",
+      "cashTotal": "0",
+      "cardTotal": "604000",
+      "posEndAmount": "0",
+      "cashDeposit": "0",
+      "paymentChangeNote": null,
+      "paymentChangeDate": null,
+      "paymentChangeAmount": "0",
+      "expenses": [],
+      "submittedBy": null,
+      "submittedAt": "2027-01-01 16:59:08",
+      "createdAt": "2027-01-01 16:11:58",
+      "updatedAt": "2027-01-01 16:59:08",
+      "totalRevenue": "604000",
+      "commissionExpense": "102680",
+      "rentExpense": "173077",
+      "managementFeeExpense": "0",
+      "staffWageExpense": "0",
+      "managerWageExpense": "204545",
+      "partTimeWageExpense": "0",
+      "liquorCostExpense": "27000",
+      "staffDrinkExpense": "0",
+      "salesIncentiveExpense": "0",
+      "otherExpense": "0",
+      "totalExpenses": "507302",
+      "netProfit": "96698",
+      "staffCount": 0,
+      "partTimeCount": 0
     }
   ],
   "tableReports": [
@@ -62426,6 +62461,17 @@
       "notes": null,
       "createdAt": "2026-12-31 18:52:34",
       "updatedAt": "2026-12-31 18:52:35"
+    },
+    {
+      "id": 10380826,
+      "branchId": 4,
+      "date": "2027-01-01",
+      "teamCount": 0,
+      "cashAmount": "0",
+      "cardAmount": "604000",
+      "notes": null,
+      "createdAt": "2027-01-01 16:11:58",
+      "updatedAt": "2027-01-01 16:59:03"
     }
   ],
   "tableItems": [
@@ -145098,6 +145144,90 @@
       "createdAt": "2026-12-31 18:52:42",
       "updatedAt": "2026-12-31 18:52:42",
       "designatedStaff": null
+    },
+    {
+      "id": 16264047,
+      "tableReportId": 10380826,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "115000",
+      "paymentMethod": "card",
+      "memo": "육포 &amp; 모듬안주(1), 맥주, 칵테일, 위스키 무제한(2), 준벅 (June Bug)(1), 화이트 러시아 (White Russian)(1), 피냐 콜라다 (Piña Colada)(2)",
+      "sortOrder": 0,
+      "createdAt": "2027-01-01 16:11:58",
+      "updatedAt": "2027-01-01 16:12:37",
+      "designatedStaff": null
+    },
+    {
+      "id": 16264048,
+      "tableReportId": 10380826,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "84000",
+      "paymentMethod": "card",
+      "memo": "호세쿠엘보 1800 아네호 데킬라 (700ml)(1)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button>, 맥주, 칵테일, 위스키 무제한(1), 발렌타인 17y Glass(1)",
+      "sortOrder": 1,
+      "createdAt": "2027-01-01 16:12:37",
+      "updatedAt": "2027-01-01 16:13:02",
+      "designatedStaff": null
+    },
+    {
+      "id": 16264049,
+      "tableReportId": 10380826,
+      "tableNumber": "",
+      "guestType": "named",
+      "guestName": "마이크",
+      "amount": "150000",
+      "paymentMethod": "card",
+      "memo": "바탑 1시간 무제한(1), 바탑 연장 30분(1), 스템음료(6)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button>, 외부음식 세팅비(1)",
+      "sortOrder": 2,
+      "createdAt": "2027-01-01 16:12:37",
+      "updatedAt": "2027-01-01 16:13:31",
+      "designatedStaff": "[\"보라(김보라)\"]"
+    },
+    {
+      "id": 16264050,
+      "tableReportId": 10380826,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "98000",
+      "paymentMethod": "card",
+      "memo": "맥주, 칵테일, 위스키 무제한(2), 과일 &amp; 치즈(1)",
+      "sortOrder": 3,
+      "createdAt": "2027-01-01 16:12:37",
+      "updatedAt": "2027-01-01 16:13:56",
+      "designatedStaff": null
+    },
+    {
+      "id": 16264051,
+      "tableReportId": 10380826,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "60000",
+      "paymentMethod": "card",
+      "memo": "바탑 1시간 무제한(1), 스탭음료(2)<button class=\"hl-remove-btn\" type=\"button\" contenteditable=\"false\" data-no-input=\"true\" style=\"display: inline-flex; align-items: center; justify-content: center; width: 13px; height: 13px; margin-left: 1px; font-size: 10px; line-height: 1; background: rgba(0, 0, 0, 0.18); color: rgb(51, 51, 51); border: medium; border-radius: 50%; cursor: pointer; padding: 0px; vertical-align: middle; flex-shrink: 0;\">×</button>",
+      "sortOrder": 4,
+      "createdAt": "2027-01-01 16:12:37",
+      "updatedAt": "2027-01-01 16:54:25",
+      "designatedStaff": null
+    },
+    {
+      "id": 16264052,
+      "tableReportId": 10380826,
+      "tableNumber": "",
+      "guestType": "walking",
+      "guestName": null,
+      "amount": "97000",
+      "paymentMethod": "card",
+      "memo": "아드벡 10y Glass(1), 탈리스커 10y Glass(1), 맥켈란 12y Glass(1)",
+      "sortOrder": 5,
+      "createdAt": "2027-01-01 16:54:25",
+      "updatedAt": "2027-01-01 16:59:03",
+      "designatedStaff": null
     }
   ],
   "staffIncentives": [
@@ -200428,6 +200558,22 @@
       "createdAt": "2027-01-01 10:35:33",
       "updatedAt": "2027-01-01 10:37:15",
       "wageExempt": 0
+    },
+    {
+      "id": 11312422,
+      "tableReportId": 10380826,
+      "staffName": "보라(김보라)",
+      "glassCount": 0,
+      "bottleCount": 0,
+      "beerBottleCount": 0,
+      "salesIncentive": "0",
+      "staffType": "manager",
+      "workStart": null,
+      "workEnd": null,
+      "sortOrder": 0,
+      "createdAt": "2027-01-01 16:11:58",
+      "updatedAt": "2027-01-01 16:11:58",
+      "wageExempt": 0
     }
   ],
   "liquorItems": [
@@ -202842,8 +202988,8 @@
       "id": 30136,
       "branchId": 4,
       "liquorItemId": 35,
-      "currentStock": "3.00",
-      "updatedAt": "2026-12-31 09:59:45"
+      "currentStock": "2.00",
+      "updatedAt": "2027-01-01 16:47:49"
     },
     {
       "id": 30137,
@@ -202863,8 +203009,8 @@
       "id": 30139,
       "branchId": 4,
       "liquorItemId": 57,
-      "currentStock": "3.00",
-      "updatedAt": "2026-12-23 10:11:02"
+      "currentStock": "2.00",
+      "updatedAt": "2027-01-01 16:47:49"
     },
     {
       "id": 30140,
@@ -286363,6 +286509,34 @@
       "createdBy": 2,
       "createdAt": "2027-01-01 14:48:35",
       "updatedAt": "2027-01-01 14:48:35"
+    },
+    {
+      "id": 12873855,
+      "branchId": 4,
+      "liquorItemId": 35,
+      "date": "2027-01-01",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "20000",
+      "totalCost": "20000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2027-01-01 16:47:49",
+      "updatedAt": "2027-01-01 16:47:49"
+    },
+    {
+      "id": 12873856,
+      "branchId": 4,
+      "liquorItemId": 57,
+      "date": "2027-01-01",
+      "type": "OUT",
+      "quantity": "-1.00",
+      "unitCost": "7000",
+      "totalCost": "7000",
+      "memo": null,
+      "createdBy": 4,
+      "createdAt": "2027-01-01 16:47:49",
+      "updatedAt": "2027-01-01 16:47:49"
     }
   ],
   "liquorHiddenItems": [
