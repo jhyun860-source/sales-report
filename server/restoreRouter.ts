@@ -389,6 +389,72 @@ export function registerRestoreRoutes(app: Express) {
         });
       }
 
+      if (mode === "fixmanagerwage") {
+        // 점장/부점장 인건비를 "지금 저장된 지점설정" 기준으로 특정 월 전체 다시 계산
+        // 사용: &mode=fixmanagerwage&month=2026-12&branchId=2&key=...   (branchId 생략 시 1~6 전체)
+        // 기본은 미리보기. 실제로 고치려면 &dryrun=0 을 붙인다.
+        // 개인 단가(직원관리)가 있는 사람은 그 단가가 우선 (지점설정 저장 시 계산과 같은 규칙)
+        const month = String(req.query.month || "");
+        const dryrun = String(req.query.dryrun ?? "1") !== "0";
+        const branchIdParam = Number(req.query.branchId || 0);
+        if (!/^\d{4}-\d{2}$/.test(month)) {
+          return res.status(400).json({ error: "month(YYYY-MM) 필요" });
+        }
+        const branchIds = branchIdParam ? [branchIdParam] : [1, 2, 3, 4, 5, 6];
+        const report: any[] = [];
+        for (const bid of branchIds) {
+          const [bsRows]: any = await conn.query(
+            `SELECT managerMonthlySalary, managerDailyWage, deputyMonthlySalary, deputyDailyWage FROM branchSettings WHERE branchId=? LIMIT 1`,
+            [bid]
+          );
+          const bs = bsRows[0];
+          if (!bs) { report.push({ branchId: bid, result: "branchSettings 없음" }); continue; }
+          const managerDaily = Number(bs.managerMonthlySalary || 0) > 0
+            ? Math.round(Number(bs.managerMonthlySalary) / 22) : Number(bs.managerDailyWage || 0);
+          const deputyDaily = Number(bs.deputyMonthlySalary || 0) > 0
+            ? Math.round(Number(bs.deputyMonthlySalary) / 22) : Number(bs.deputyDailyWage || 0);
+          if (managerDaily <= 0) {
+            report.push({ branchId: bid, result: "점장 일급이 0원이라 건너뜀(지점설정 확인 필요)" });
+            continue;
+          }
+          const personalWage = `(SELECT bs2.personalWage FROM branchStaff bs2
+              WHERE bs2.branchId = tr.branchId AND bs2.personalWage > 0 AND bs2.staffType <> 'parttime'
+                AND (REPLACE(si.staffName, ' ', '') = CONCAT(REPLACE(bs2.alias, ' ', ''), '(', REPLACE(bs2.realName, ' ', ''), ')')
+                  OR SUBSTRING_INDEX(REPLACE(si.staffName, ' ', ''), '(', 1) = REPLACE(bs2.alias, ' ', ''))
+              ORDER BY bs2.id DESC LIMIT 1)`;
+          const [rows]: any = await conn.query(
+            `SELECT d.id, d.date, d.managerWageExpense, d.totalExpenses, d.totalRevenue,
+                    (SELECT COALESCE(SUM(CASE
+                        WHEN si.staffType = 'manager' THEN COALESCE(${personalWage}, ?)
+                        WHEN si.staffType = 'deputy' THEN COALESCE(${personalWage}, ?)
+                        ELSE 0 END), 0)
+                       FROM staffIncentives si JOIN tableReports tr ON si.tableReportId = tr.id
+                      WHERE tr.branchId = d.branchId AND tr.date = d.date) AS expected
+               FROM dailySalesRecords d
+              WHERE d.branchId = ? AND d.date BETWEEN ? AND ? AND d.totalRevenue > 0
+              ORDER BY d.date`,
+            [managerDaily, deputyDaily, bid, `${month}-01`, `${month}-31`]
+          );
+          const changed: any[] = [];
+          for (const r of rows) {
+            const current = Number(r.managerWageExpense || 0);
+            const expected = Number(r.expected || 0);
+            if (expected === current) continue;
+            const totalExpenses = Number(r.totalExpenses || 0) - current + expected;
+            const netProfit = Number(r.totalRevenue || 0) - totalExpenses;
+            if (!dryrun) {
+              await conn.query(
+                `UPDATE dailySalesRecords SET managerWageExpense=?, totalExpenses=?, netProfit=? WHERE id=?`,
+                [String(expected), String(totalExpenses), String(netProfit), r.id]
+              );
+            }
+            changed.push({ date: r.date, 점장인건비: `${current} → ${expected}`, 순이익: `${Number(r.totalRevenue || 0) - Number(r.totalExpenses || 0)} → ${netProfit}` });
+          }
+          report.push({ branchId: bid, 점장일급: managerDaily, 부점장일급: deputyDaily, 대상일수: rows.length, 고칠건수: changed.length, rows: changed });
+        }
+        return res.json({ mode, dryrun, month, report });
+      }
+
       if (mode === "movestaffrow") {
         // 테이블기록의 직원 한 줄(근무시간 포함)을 다른 테이블기록으로 이동. 기본은 미리보기(dryrun=1).
         // 사용: &staffRowId=11311576&toReportId=10380541&newName=윤서(이세윤)&dryrun=1  (실제 이동은 dryrun=0)
