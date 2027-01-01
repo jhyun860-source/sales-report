@@ -6,6 +6,8 @@
 import { getDb } from '../db';
 import { dailySalesRecords, staffIncentives, liquorStockMovements, branches, branchSettings, branchStaff } from '../../drizzle/schema';
 import { eq, and, gte, lte } from 'drizzle-orm';
+import { sql as rawSql } from 'drizzle-orm';
+import { getSalaryRowForMonth, normalizeRows } from './managerSalary';
 
 /**
  * 지점별 고정 설정값 (DB 마이그레이션 없이 코드에서 관리)
@@ -270,8 +272,14 @@ otherExpense: 0, totalExpenses: 0, netProfit: 0,
   let staffWageExpense = staffCount * staffDailyWage;
 
   // 6. 점장/매니저 인건비 - 월급 ÷ 고정 22일
-  const managerMonthlySalary = bsData ? Number(bsData.managerMonthlySalary || 0) : (hardConfig?.monthlyRent ?? 0);
-  const deputyMonthlySalary = bsData ? Number(bsData.deputyMonthlySalary || 0) : managerMonthlySalary;
+  // [적용 시작 월] 월급 변경 이력이 있으면 그 달에 해당하는 월급을 쓰고, 이력이 없으면 예전처럼 지점설정 값을 쓴다.
+  const salaryHist = await getSalaryRowForMonth(
+    async (q) => normalizeRows(await db.execute(rawSql.raw(q))), branchId, date.slice(0, 7)
+  );
+  const managerMonthlySalary = salaryHist ? salaryHist.managerMonthlySalary
+    : (bsData ? Number(bsData.managerMonthlySalary || 0) : (hardConfig?.monthlyRent ?? 0));
+  const deputyMonthlySalary = salaryHist ? salaryHist.deputyMonthlySalary
+    : (bsData ? Number(bsData.deputyMonthlySalary || 0) : managerMonthlySalary);
   
   // 점장/매니저 일급은 고정 22일 기준 (지점 workType·달력 영업일수와 무관)
   const MANAGER_WAGE_DIVISOR = 22;

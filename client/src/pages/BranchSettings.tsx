@@ -73,6 +73,9 @@ export default function BranchSettings() {
   const [monthlyFixedExpense, setMonthlyFixedExpense] = useState(0);
   const [commissionRate, setCommissionRate] = useState(17);
   const [workType, setWorkType] = useState<'MON_FRI' | 'MON_SAT'>('MON_FRI');
+  // 점장·매니저 월급을 바꿀 때 "몇 월부터 적용할지" (기본: 이번 달)
+  const thisMonthKey = `${new Date().getFullYear()}-${String(new Date().getMonth() + 1).padStart(2, '0')}`;
+  const [salaryEffectiveMonth, setSalaryEffectiveMonth] = useState(thisMonthKey);
   
   // Toast 상태
   const [toastMessage, setToastMessage] = useState('');
@@ -143,12 +146,22 @@ export default function BranchSettings() {
     }
   }, [selectedBranchId, allSettings]);
 
+  // 지점을 바꾸면 적용 시작 월은 다시 이번 달로
+  useEffect(() => { setSalaryEffectiveMonth(thisMonthKey); }, [selectedBranchId]);
+
+  // 점장·매니저 월급 변경 기록
+  const { data: salaryHistory = [] } = trpc.branchSettings.getSalaryHistory.useQuery(
+    { branchId: selectedBranchId ?? 0 },
+    { enabled: !authLoading && !!user && !!selectedBranchId, retry: false }
+  );
+
   // Mutation
   const utils = trpc.useUtils();
   const upsertMutation = trpc.branchSettings.upsert.useMutation({
     onSuccess: async () => {
       // 저장 성공 시, 모든 설정 데이터와 매출 데이터를 다시 불러옴
       await utils.branchSettings.getAll.invalidate();
+      await utils.branchSettings.getSalaryHistory.invalidate();
       await utils.dailySales.invalidate();
       
       // Toast 표시
@@ -177,6 +190,17 @@ export default function BranchSettings() {
   const handleSave = () => {
     // 🛡️ 방어 가드: selectedBranchId가 null이면 조기 반환
     if (!selectedBranchId) return;
+    // 점장·매니저 월급을 바꿨고, 적용 시작 월이 이번 달보다 앞서면 지난 정산이 다시 계산되므로 한 번 더 확인
+    const saved = (Array.isArray(allSettings) ? allSettings : []).find((x: any) => Number(x.branchId) === Number(selectedBranchId));
+    const salaryEdited = !!saved && (
+      managerMonthlySalary !== Number(saved.managerMonthlySalary ?? 0) || deputyMonthlySalary !== Number(saved.deputyMonthlySalary ?? 0)
+    );
+    if (salaryEdited && salaryEffectiveMonth && salaryEffectiveMonth < thisMonthKey) {
+      const ok = window.confirm(
+        `점장·매니저 월급을 ${salaryEffectiveMonth}부터 적용합니다.\n${salaryEffectiveMonth}부터 지난달까지의 점장·매니저 인건비가 새 월급으로 다시 계산됩니다.\n그 전 달은 그대로입니다. 계속할까요?`
+      );
+      if (!ok) return;
+    }
     upsertMutation.mutate({
       branchId: selectedBranchId,
       monthlyRent,
@@ -190,6 +214,7 @@ export default function BranchSettings() {
       monthlyFixedExpense,
       commissionRate: commissionRate / 100,
       workType,
+      salaryEffectiveMonth: salaryEffectiveMonth || undefined,
     });
   };
 
@@ -278,6 +303,31 @@ export default function BranchSettings() {
           {/* 인건비 설정 */}
           <div className="mb-6">
             <h2 className="text-lg font-semibold text-gray-800 mb-4">인건비 설정</h2>
+
+            {/* 점장·매니저 월급 적용 시작 월 */}
+            <div className="mb-4 p-4 bg-blue-50 rounded-lg border border-blue-100">
+              <label className="block text-sm font-semibold text-gray-700 mb-1">점장·매니저 월급 적용 시작 월</label>
+              <input
+                type="month"
+                value={salaryEffectiveMonth}
+                onChange={e => setSalaryEffectiveMonth(e.target.value)}
+                className="border border-gray-200 rounded-lg px-3 py-2 text-sm bg-white"
+              />
+              <div className="text-xs text-gray-600 mt-2 leading-relaxed">
+                아래 점장·매니저 월급을 바꿔서 저장할 때만 쓰입니다. 고른 달부터 새 월급으로 계산하고, 그 전 달은 옛 월급 그대로입니다.
+                (월급을 바꾸지 않으면 이 칸은 무시됩니다)
+              </div>
+              {Array.isArray(salaryHistory) && salaryHistory.length > 0 && (
+                <div className="mt-3 text-xs text-gray-700">
+                  <div className="font-semibold mb-1">월급 변경 기록</div>
+                  {salaryHistory.map((h: any) => (
+                    <div key={h.effectiveMonth}>
+                      {h.effectiveMonth === '0000-00' ? '처음부터' : `${h.effectiveMonth}부터`} · 점장 {Number(h.managerMonthlySalary).toLocaleString()}원 · 매니저 {Number(h.deputyMonthlySalary).toLocaleString()}원
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
 
             {/* 점장 */}
             <div className="mb-4 p-4 bg-gray-50 rounded-lg">

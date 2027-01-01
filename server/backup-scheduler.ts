@@ -139,6 +139,12 @@ async function takeSnapshot(): Promise<Record<string, unknown[]>> {
     const data = Array.isArray(rows) && Array.isArray(rows[0]) ? rows[0] : rows;
     snapshot[table] = (data as unknown[]);
   }
+  // 점장·매니저 월급 변경 이력: 표가 아직 없을 수 있으므로 없으면 건너뛴다(백업 전체가 실패하지 않게)
+  try {
+    const rows = await db.execute(sql.raw('SELECT * FROM `branchSalaryHistory`'));
+    const data = Array.isArray(rows) && Array.isArray(rows[0]) ? rows[0] : rows;
+    snapshot['branchSalaryHistory'] = (data as unknown[]);
+  } catch { /* 표 없음 */ }
   return snapshot;
 }
 

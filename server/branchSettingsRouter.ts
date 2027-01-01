@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { eq } from 'drizzle-orm';
+import { eq, sql } from 'drizzle-orm';
 import { router, publicProcedure } from './_core/trpc';
 import { getDb } from './db';
 import { branchSettings } from '../drizzle/schema';
@@ -7,6 +7,10 @@ import { TRPCError } from '@trpc/server';
 import { jwtVerify } from 'jose';
 import { ENV } from './_core/env';
 import { getBusinessDaysInMonth } from './_core/settlementCalculations';
+import {
+  BASELINE_MONTH, CREATE_SALARY_HISTORY_SQL, dailyFromMonthly, getSalaryRowForMonth, loadSalaryRows,
+  monthsBetween, normalizeRows, recalcManagerWageForMonth, shiftMonth,
+} from './_core/managerSalary';
 
 const COOKIE_NAME = 'app_session_id';
 
@@ -77,6 +81,23 @@ export const branchSettingsRouter = router({
       return setting ?? null;
     }),
 
+  // 점장·매니저 월급 변경 이력 (관리자만)
+  getSalaryHistory: publicProcedure
+    .input(z.object({ branchId: z.number() }))
+    .query(async ({ ctx, input }) => {
+      const storePayload = await parseStoreCookie(
+        ctx.req.headers.cookie,
+        ctx.req.headers.authorization as string | undefined
+      );
+      if (storePayload?.role !== 'admin' && ctx.user?.role !== 'admin') {
+        throw new TRPCError({ code: 'FORBIDDEN', message: 'Admin access required' });
+      }
+      const db = await getDb();
+      if (!db) throw new TRPCError({ code: 'INTERNAL_SERVER_ERROR' });
+      const rows = await loadSalaryRows(async (q) => normalizeRows(await db.execute(sql.raw(q))), input.branchId);
+      return rows.sort((a, b) => (a.effectiveMonth < b.effectiveMonth ? 1 : -1));
+    }),
+
   upsert: publicProcedure
     .input(z.object({
       branchId: z.number(),
@@ -91,6 +112,8 @@ export const branchSettingsRouter = router({
       monthlyFixedExpense: z.number().min(0).default(0),
       commissionRate: z.number().min(0).max(1).default(0.17),
       workType: z.enum(['MON_FRI', 'MON_SAT']).default('MON_FRI'),
+      // 점장·매니저 월급이 바뀔 때 몇 월부터 적용할지 (YYYY-MM). 월급이 안 바뀌면 무시된다.
+      salaryEffectiveMonth: z.string().regex(/^\d{4}-\d{2}$/).optional(),
     }))
     .mutation(async ({ ctx, input }) => {
       // Store Account 권한 확인
@@ -128,6 +151,15 @@ export const branchSettingsRouter = router({
         ? Math.round(input.staffMonthlySalary / 22)
         : input.staffDailyWage;
 
+      // [적용 시작 월] 잘못된 달이면 아무것도 저장하기 전에 막는다 (최근 24개월 전 ~ 12개월 뒤)
+      const kstMonth = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 7);
+      if (input.salaryEffectiveMonth) {
+        const e = input.salaryEffectiveMonth;
+        if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(e) || e < shiftMonth(kstMonth, -24) || e > shiftMonth(kstMonth, 12)) {
+          throw new TRPCError({ code: 'BAD_REQUEST', message: `적용 시작 월(${e})은 최근 24개월 전부터 12개월 뒤 사이로 골라주세요` });
+        }
+      }
+
       const [existing] = await db.select().from(branchSettings)
         .where(eq(branchSettings.branchId, input.branchId)).limit(1);
 
@@ -162,6 +194,39 @@ export const branchSettingsRouter = router({
           workType: input.workType,
         });
       }
+      // [적용 시작 월] 점장·매니저 월급이 바뀌었으면 이력에 남기고, 지점설정에는 "가장 최근 월급"을 둔다.
+      //   (월급이 그대로면 아무것도 하지 않는다 → 예전 동작과 같음)
+      const salaryExec = async (q: string) => normalizeRows(await db.execute(sql.raw(q)));
+      const prevManagerSalary = Number(existing?.managerMonthlySalary ?? 0);
+      const prevDeputySalary = Number(existing?.deputyMonthlySalary ?? 0);
+      const salaryChanged = !!input.salaryEffectiveMonth
+        && (input.managerMonthlySalary !== prevManagerSalary || input.deputyMonthlySalary !== prevDeputySalary);
+      const effMonth = input.salaryEffectiveMonth ?? '';
+      if (salaryChanged) {
+        await salaryExec(CREATE_SALARY_HISTORY_SQL);
+        const bid = Number(input.branchId);
+        const already = await loadSalaryRows(salaryExec, bid);
+        if (already.length === 0) {
+          // 처음 이력을 만들 때는 "바꾸기 전 월급"을 기준 행으로 먼저 남긴다 (그 전 달 계산이 바뀌지 않게)
+          await salaryExec(`INSERT INTO branchSalaryHistory (branchId, effectiveMonth, managerMonthlySalary, deputyMonthlySalary)
+            VALUES (${bid}, '${BASELINE_MONTH}', ${prevManagerSalary}, ${prevDeputySalary})`);
+        }
+        await salaryExec(`INSERT INTO branchSalaryHistory (branchId, effectiveMonth, managerMonthlySalary, deputyMonthlySalary)
+          VALUES (${bid}, '${effMonth}', ${Number(input.managerMonthlySalary)}, ${Number(input.deputyMonthlySalary)})
+          ON DUPLICATE KEY UPDATE managerMonthlySalary = VALUES(managerMonthlySalary), deputyMonthlySalary = VALUES(deputyMonthlySalary)`);
+        // 지점설정에는 가장 늦은 적용 시작 월의 월급을 둔다 (화면에 "현재 월급"으로 보이는 값)
+        const allRows = await loadSalaryRows(salaryExec, bid);
+        const latest = allRows.reduce((a, b) => (b.effectiveMonth > a.effectiveMonth ? b : a));
+        if (latest.managerMonthlySalary !== input.managerMonthlySalary || latest.deputyMonthlySalary !== input.deputyMonthlySalary) {
+          await db.update(branchSettings).set({
+            managerMonthlySalary: String(latest.managerMonthlySalary),
+            managerDailyWage: String(dailyFromMonthly(latest.managerMonthlySalary, input.managerDailyWage)),
+            deputyMonthlySalary: String(latest.deputyMonthlySalary),
+            deputyDailyWage: String(dailyFromMonthly(latest.deputyMonthlySalary, input.deputyDailyWage)),
+          }).where(eq(branchSettings.branchId, input.branchId));
+        }
+      }
+
       // 1단계: tableItems에서 매출 재계산 및 dailySalesRecords 업데이트
       try {
         console.log('[매출 재계산 시작] branchId:', input.branchId);
@@ -206,6 +271,16 @@ export const branchSettingsRouter = router({
         // (기존엔 "이미 입력된 날짜 수"로 나눠서 월초엔 임대료가 비정상적으로 커지는 버그가 있었음)
         const rentBusinessDays = getBusinessDaysInMonth(year, Number(month), 'MON_SAT');
 
+        // 점장·매니저 일급: 월급 이력이 있으면 "이번 달에 해당하는 월급"으로 계산한다.
+        //   (미래 달부터 적용하기로 한 월급이 이번 달에 들어가지 않게 한다. 이력이 없으면 화면에 입력한 값 그대로)
+        let curManagerDaily = computedDailyWage;
+        let curDeputyDaily = computedDeputyDailyWage;
+        const curHist = await getSalaryRowForMonth(salaryExec, input.branchId, `${year}-${month}`);
+        if (curHist) {
+          curManagerDaily = dailyFromMonthly(curHist.managerMonthlySalary, input.managerDailyWage);
+          curDeputyDaily = dailyFromMonthly(curHist.deputyMonthlySalary, input.deputyDailyWage);
+        }
+
         // 여직원 인건비는 점장과 같은 방식으로, 그날 출근 기록에 있는 여직원을 세서 계산한다.
         // (예전엔 저장된 staffCount 칸을 곱했는데, 그 칸이 0으로 비어 있어 인건비가 0원으로 덮어써졌다)
         const staffCountSql = `(SELECT COUNT(*) FROM staffIncentives si2
@@ -225,8 +300,8 @@ export const branchSettingsRouter = router({
             WHERE tr2.branchId = d.branchId AND tr2.date = d.date
               AND si2.staffType = 'staff' AND si2.wageExempt = 0)`;
         const managerWageSql = `(SELECT COALESCE(SUM(CASE
-              WHEN si.staffType = 'manager' THEN COALESCE(${personalWageSub('si.staffName', 'tr.branchId')}, ${computedDailyWage})
-              WHEN si.staffType = 'deputy' THEN COALESCE(${personalWageSub('si.staffName', 'tr.branchId')}, ${computedDeputyDailyWage})
+              WHEN si.staffType = 'manager' THEN COALESCE(${personalWageSub('si.staffName', 'tr.branchId')}, ${curManagerDaily})
+              WHEN si.staffType = 'deputy' THEN COALESCE(${personalWageSub('si.staffName', 'tr.branchId')}, ${curDeputyDaily})
               ELSE 0 END), 0)
             FROM staffIncentives si JOIN tableReports tr ON si.tableReportId = tr.id
             WHERE tr.branchId = d.branchId AND tr.date = d.date)`;
@@ -251,6 +326,26 @@ export const branchSettingsRouter = router({
           AND d.totalRevenue > 0
         `);
         console.log('[설정 저장] 재계산 완료:', result);
+
+        // [적용 시작 월] 이번 달이 아닌 달(적용 시작 월 ~ 지난달)은 점장·매니저 인건비만 다시 계산한다.
+        //   (월세·수수료 등 다른 항목은 지난달 기록을 건드리지 않는다)
+        if (salaryChanged) {
+          const thisMonthKey = `${year}-${month}`;
+          const endMonth = kstMonth > thisMonthKey ? kstMonth : thisMonthKey;
+          try {
+            for (const mm of monthsBetween(effMonth, endMonth)) {
+              if (mm === thisMonthKey) continue;
+              const h = await getSalaryRowForMonth(salaryExec, input.branchId, mm);
+              const mgr = dailyFromMonthly(h ? h.managerMonthlySalary : input.managerMonthlySalary, input.managerDailyWage);
+              const dep = dailyFromMonthly(h ? h.deputyMonthlySalary : input.deputyMonthlySalary, input.deputyDailyWage);
+              const r = await recalcManagerWageForMonth(salaryExec, input.branchId, mm, mgr, dep, false);
+              console.log('[설정 저장] 점장·매니저 인건비 재계산', { branchId: input.branchId, month: mm, 대상: r.total, 변경: r.changes.length });
+            }
+          } catch (e) {
+            console.error('[설정 저장 후 지난달 점장 인건비 재계산 오류]', e);
+            throw new TRPCError({ code: 'INTERNAL_SERVER_ERROR', message: `월급 기록은 저장됐지만 지난달 점장·매니저 인건비 재계산 중 오류가 났습니다. 관리자에게 알려주세요(관리자 링크 fixmanagerwage 로 다시 계산할 수 있습니다). ${e instanceof Error ? e.message : String(e)}` });
+          }
+        }
       } catch (e) {
         console.error('[설정 저장 후 재계산 오류]', e);
         throw new TRPCError({ code: 'INTERNAL_SERVER_ERROR', message: `Failed to recalculate settlements: ${e instanceof Error ? e.message : String(e)}` });
